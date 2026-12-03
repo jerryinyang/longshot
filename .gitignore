@@ -1,0 +1,18 @@
+# environments / caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+.superpowers/
+
+# raw and bulky data stays out of git (re-pullable from public APIs)
+research/*/data/
+research/track_a/data_offload/
+*.parquet
+*.npz
+
+# third-party full texts (not ours to redistribute)
+research/*/stage1_literature/papers/
+research/*/stage1_literature/raw/fulltext/
+research/*/stage1_literature/raw/docs/

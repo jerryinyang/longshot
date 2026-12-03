@@ -1,0 +1,12 @@
+FAIL parlay betting HTTP Error 429: Too Many Requests
+FAIL same game parlay HTTP Error 429: Too Many Requests
+FAIL accumulator bets bookmaker margin HTTP Error 429: Too Many Requests
+FAIL parlay correlated outcomes pricing HTTP Error 429: Too Many Requests
+FAIL multiple bets Kelly criterion parlay HTTP Error 429: Too Many Requests
+FAIL teaser bets NFL efficiency HTTP Error 429: Too Many Requests
+FAIL optimistic oracle dispute HTTP Error 429: Too Many Requests
+FAIL UMA optimistic oracle HTTP Error 429: Too Many Requests
+FAIL prediction market resolution oracle manipulation HTTP Error 429: Too Many Requests
+FAIL decentralized oracle prediction market Augur HTTP Error 429: Too Many Requests
+FAIL prediction market interest rate time value of money long-dated contracts HTTP Error 429: Too Many Requests
+FAIL favorite-longshot bias heavy favorites returns prediction market HTTP Error 429: Too Many Requests

@@ -1,0 +1,12 @@
+top_cat,L (>$200k),M ($20k-200k),S (<$20k)
+crypto_other,2,21,8
+crypto_updown,0,5,1
+culture,0,1,1
+elections,2,9,3
+esports,0,2,0
+finance_econ,0,0,3
+geopolitics,3,15,13
+politics,4,28,13
+sports,2,12,5
+tech,0,1,1
+weather,0,8,10

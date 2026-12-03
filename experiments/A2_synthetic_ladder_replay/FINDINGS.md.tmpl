@@ -1,0 +1,69 @@
+# A2 — Synthetic long-shot ladder (sequential rolling of A1 legs)
+
+**Verdict: NOT ADVANCING.** A ladder adds no expectancy to its legs, converts a small uncertain per-leg edge into a
+slow, high-variance payoff, and needs more legs than the tape can supply inside a year for 3×–20× targets.
+Simulation only. Numbers from `results/*.csv` via `scripts/render_track_a.py`. Code: `src/longshot/track_a/a2.py`.
+
+## Leg pools (filled positions of the causal A1 replay)
+
+| Pool | Period | Legs | Events | Leg win rate | Dollar ROI | Mean win multiple | Median leg fill | Median lock d | Legs for 3× | 10× | 20× |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+@@POOL ;; taker_all_tts ;; all
+@@POOL ;; taker_all_tts ;; test
+@@POOL ;; taker_tts<=30d ;; all
+@@POOL ;; taker_tts<=7d ;; all
+@@POOL ;; passive_tts<=7d ;; all
+@@POOL ;; passive_all_tts ;; all
+
+A 95–97¢ leg multiplies the stake by about 1.03–1.045 when it wins, so a 3× payout needs roughly 25–40 consecutive
+wins and 20× needs 68–106. The median leg fill is tens of dollars for taker legs: the ladder must stay a micro-stake.
+
+## Ladders
+
+`iid` = 10,000 ladders per k with legs drawn with replacement (pure arithmetic of the pool). `chrono` = a ladder
+started every Monday that takes the first A1 fill after the previous leg became redeemable; ladders that run out of
+history are **censored** and reported, not dropped. `Singles` = the same k legs at a flat stake (sum of leg ROIs).
+
+| Pool | Period | k | iid P(complete) | iid payout if complete | iid EV per $ | (mean leg multiple)^k | Flat singles Σ ROI | Chrono ladders | Censored | Chrono P(complete), uncensored | Median days to complete |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+@@LAD ;; taker_all_tts ;; all ;; 10
+@@LAD ;; taker_all_tts ;; all ;; 25
+@@LAD ;; taker_all_tts ;; all ;; 45
+@@LAD ;; taker_all_tts ;; all ;; 75
+@@LAD ;; taker_tts<=7d ;; all ;; 10
+@@LAD ;; taker_tts<=7d ;; all ;; 25
+@@LAD ;; taker_tts<=7d ;; all ;; 45
+@@LAD ;; taker_tts<=7d ;; all ;; 75
+@@LAD ;; passive_tts<=7d ;; all ;; 25
+@@LAD ;; passive_tts<=7d ;; all ;; 45
+@@LAD ;; passive_all_tts ;; all ;; 25
+@@LAD ;; passive_all_tts ;; all ;; 45
+@@LAD ;; taker_all_tts ;; test ;; 45
+@@LAD ;; taker_all_tts ;; test ;; 75
+
+## Reading
+1. **Ladder EV = compounded leg EV, nothing more.** The iid mean multiple matches (mean leg multiple)^k in every row.
+   On the passive pools, whose legs have ≈ 0 or negative ROI, every ladder has EV ≤ 0 regardless of k.
+2. **Positive skew is bought with a high failure rate.** On the best all-period pool (selective taker), a 45-leg
+   ladder completes [[a2_ladders.csv ? pool=='taker_all_tts' and period=='all' and k==45 : iid_p_complete | pct1]] of the time and pays
+   [[a2_ladders.csv ? pool=='taker_all_tts' and period=='all' and k==45 : iid_payout_if_complete | x2]] when it does; 75 legs complete
+   [[a2_ladders.csv ? pool=='taker_all_tts' and period=='all' and k==75 : iid_p_complete | pct1]] of the time for
+   [[a2_ladders.csv ? pool=='taker_all_tts' and period=='all' and k==75 : iid_payout_if_complete | x2]]. The expected value per dollar
+   ([[a2_ladders.csv ? pool=='taker_all_tts' and period=='all' and k==45 : iid_ev_per_dollar | spct1]] at k = 45) rests entirely on the per-leg edge, whose
+   all-period CI includes zero (see A1 findings).
+3. **Calendar time kills the 3×–20× target.** Chronological 25-leg ladders on the all-horizon taker pool are
+   [[a2_ladders.csv ? pool=='taker_all_tts' and period=='all' and k==25 : censored_share | pct1]] censored (the tape ends first); even with ≤ 7-day legs a
+   25-leg ladder that completes takes a median [[a2_ladders.csv ? pool=='taker_tts<=7d' and period=='all' and k==25 : chrono_median_days_complete | int]] days
+   and a 45-leg one [[a2_ladders.csv ? pool=='taker_tts<=7d' and period=='all' and k==45 : chrono_median_days_complete | int]] days. Chronological completion
+   rates among uncensored ladders are biased (busts are observed immediately while slow successes are the ones
+   censored, so the uncensored set over-represents busts and fast completions) and must not be read as a win rate.
+4. **Versus flat singles.** The same k legs at a flat stake earn the sum of leg ROIs with a small fraction of the
+   variance; by the standard growth-optimality result (Stage 1, `parlay_math.md`) an all-in ladder is never
+   growth-superior to fractional Kelly on the same legs.
+5. **Correlated-combo module: not built.** Stage 2 found a joint-win lift over the product of marginals of a few
+   percent at most among simultaneous 90¢+ favorites, native RFQ combos pay the taker fee with no public quote data,
+   and packaged combo long-shots lost heavily (Stage 2 §3). There is no measured correlation edge larger than the vig.
+
+## Limits
+- Ladder stake assumed small relative to leg capacity (median leg fills are in the pool table).
+- Leg pools inherit every limit of the A1 replay (tape-based fills, 2,808-market sample).

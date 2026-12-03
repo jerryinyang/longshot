@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/GVRcGbq/Kes6R2GwRI/XH2k31mw</id>
+  <title>arXiv Query: search_query=&amp;id_list=2611.31866&amp;start=0&amp;max_results=10</title>
+  <updated>2026-12-03T12:10:13Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=10&amp;id_list=2611.31866" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2611.31866v1</id>
+    <title>The Oracle Is Not Enough: Secure Settlement for Prediction Markets</title>
+    <updated>2026-11-24T03:08:15Z</updated>
+    <link href="https://arxiv.org/abs/2611.31866v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.31866v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Prediction markets are becoming an important mechanism for aggregating information and forecasting uncertain real-world events. As they grow in scale and value, reliable settlement becomes critical because settlement determines the winning outcome and allocation of market collateral. Yet many heterogeneous markets require market-specific evidence and interpretation, and incorrect settlement can create direct financial incentives for manipulation. In this paper, we ask how to settle heterogeneous markets correctly and efficiently at scale. We first compare existing settlement designs in their support for heterogeneous markets, reliance on direct operator intervention, and resistance to manipulation, motivating a layered architecture that combines incentivized crowdsourcing with stake-backed voting and selective post-settlement review.
+  Building on this architecture, we develop a stake-backed settlement protocol that provides economic security and settlement liveness under market-specific verification costs. Specifically, we prove that manipulation is unprofitable for every settled market and give two constructions that support sufficient self-enforcing participation with controlled reward expenditure. Using historical Polymarket and UMA data, we evaluate the protocol under real-world conditions. We find that 99% of admitted markets can be settled with modest participation rewards even under high verification costs.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.GT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-24T03:08:15Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Jiayu Liu</name>
+    </author>
+    <author>
+      <name>Sen Yang</name>
+    </author>
+    <author>
+      <name>Xueyuan Zhao</name>
+    </author>
+    <author>
+      <name>Kartik Nayak</name>
+    </author>
+    <author>
+      <name>Fan Zhang</name>
+    </author>
+  </entry>
+</feed>

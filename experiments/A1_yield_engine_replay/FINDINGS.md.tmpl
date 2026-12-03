@@ -1,0 +1,127 @@
+# A1 — Standalone almost-surebet yield engine: causal replay + left-tail stress MC
+
+**Verdict: NOT ADVANCING (hold for live-book shadow evidence).** The ≥ 10% annualized-net-yield hurdle is not met
+with statistical support. Simulation only — no order routing, keys or capital anywhere in this repo.
+All numbers are read from `results/*.csv` by `scripts/render_track_a.py`.
+
+## What was run
+`src/longshot/track_a/replay.py` on the Cycle 1 tape (2,808 resolved markets, taker prints only), server-side.
+
+- **Decide at t0** (daily 00:00 UTC grid) from prints with `ts < t0`: favorite side, bid/ask proxies (last taker print
+  on each side), 72h price floor of the favorite token, cumulative share volume, distance to the *scheduled* clock,
+  expected-yield gate. **Fill** only from prints with `ts > t0`. Unit tests: `tests/test_track_a_replay.py`.
+- **Model A1 filter (ex ante):** no weather / crypto price markets; ≥ 24h before the scheduled clock; favorite never
+  below 85¢ in the prior 72h; ≥ 10k shares traded (Gamma-native unit); price 90–99.5¢; expected annualized yield ≥ 10%
+  using a train-only edge table (`results/a1_edge_table_train.csv`) and train-only median settlement lag per category.
+- **Passive:** bid at min(bid+tick, ask−tick), alive 24h, filled only by taker flow printed **strictly through** the
+  bid, 20% participation. **Taker:** marketable limit at ask(t0)+tick, alive 1h, 20% participation, fee r·p·(1−p).
+- **Sizing:** ¼-Kelly capped at 1% per order, 2% per event, 10% per (scheduled week × category) cluster, 100% open, on
+  a fixed $100k bankroll; capital released at realised resolution.
+- `train` = orders before 2026-03-01 (edge table fitted there → in-sample), `test` = after (out-of-sample).
+- CIs: two-way cluster bootstrap, canonical event × settlement week, 2,000 draws.
+
+## Results
+
+| Variant | Period | Orders | Fills | Share fill rate | Events | Cost | Avg px | Hit | Losing mkts | ROI net | 95% CI | P(>0) | Lock d | Settle-lag d | Yield on locked USDC | 95% CI | Bankroll return (ann.) | Utilization | Max DD |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+@@A1 ;; A1_base_passive ;; all
+@@A1 ;; A1_base_passive ;; train
+@@A1 ;; A1_base_passive ;; test
+@@A1 ;; A1_base_taker ;; all
+@@A1 ;; A1_base_taker ;; train
+@@A1 ;; A1_base_taker ;; test
+@@A1 ;; A1_passive_touch50 ;; all
+@@A1 ;; A1_passive_excl_types ;; all
+@@A1 ;; A1_passive_excl_types ;; test
+@@A1 ;; A1_passive_tts<=30d ;; all
+@@A1 ;; A1_passive_tts<=7d ;; all
+@@A1 ;; A1_taker_tts<=30d ;; all
+@@A1 ;; A1_taker_tts<=30d ;; test
+@@A1 ;; A1_taker_tts<=7d ;; all
+@@A1 ;; A1_passive_px<=0.98 ;; all
+@@A1 ;; A1_passive_no_hurdle ;; all
+@@A1 ;; A0_unfiltered_passive ;; all
+@@A1 ;; A0_unfiltered_taker ;; all
+
+## Reading
+
+1. **Passive entry is adversely selected.** With strictly-through fills, the base passive book bought at an average
+   [[a1_summary.csv ? variant=='A1_base_passive' and period=='all' : avg_price | f3]] and won
+   [[a1_summary.csv ? variant=='A1_base_passive' and period=='all' : hit_rate | pct1]] of shares: ROI
+   [[a1_summary.csv ? variant=='A1_base_passive' and period=='all' : roi_net | spct2]]
+   (CI [[a1_summary.csv ? variant=='A1_base_passive' and period=='all' : roi_lo | spct2]] … [[a1_summary.csv ? variant=='A1_base_passive' and period=='all' : roi_hi | spct2]]).
+   A resting bid just inside the spread on a 95¢ favorite is hit when the price is falling through it. Counting
+   at-touch flow at 50% does not change the picture
+   ([[a1_summary.csv ? variant=='A1_passive_touch50' and period=='all' : roi_net | spct2]]). The Stage 2 fill-level table (C2 filter:
+   positive) describes *all* historical buyers; it does not transfer to a new passive participant.
+2. **Selective taker entry is positive but unproven and tiny.** All-period ROI
+   [[a1_summary.csv ? variant=='A1_base_taker' and period=='all' : roi_net | spct2]]
+   (CI [[a1_summary.csv ? variant=='A1_base_taker' and period=='all' : roi_lo | spct2]] … [[a1_summary.csv ? variant=='A1_base_taker' and period=='all' : roi_hi | spct2]]);
+   train [[a1_summary.csv ? variant=='A1_base_taker' and period=='train' : roi_net | spct2]], test
+   [[a1_summary.csv ? variant=='A1_base_taker' and period=='test' : roi_net | spct2]]. The test half has only
+   [[a1_summary.csv ? variant=='A1_base_taker' and period=='test' : n_losing_markets | int]] losing markets in
+   [[a1_summary.csv ? variant=='A1_base_taker' and period=='test' : n_events | int]] events — its tight CI reflects a quiet left tail, not a
+   demonstrated edge; the train half, with [[a1_summary.csv ? variant=='A1_base_taker' and period=='train' : n_losing_markets | int]] losing markets, is flat.
+3. **Capacity binds long before risk does.** Only [[a1_summary.csv ? variant=='A1_base_taker' and period=='all' : fill_rate_shares | pct1]] of wanted
+   taker shares and [[a1_summary.csv ? variant=='A1_base_passive' and period=='all' : fill_rate_shares | pct1]] of wanted passive shares filled; average utilization
+   of the $100k bankroll was [[a1_summary.csv ? variant=='A1_base_taker' and period=='all' : avg_utilization | pct1]] (taker) /
+   [[a1_summary.csv ? variant=='A1_base_passive' and period=='all' : avg_utilization | pct1]] (passive). (The replay sees a 2,808-market sample of the
+   universe, so absolute opportunity count is understated by roughly the sampling fraction; the per-market fill rate is
+   not.)
+4. **The hurdle.** Yield on *locked* USDC for the taker book is
+   [[a1_summary.csv ? variant=='A1_base_taker' and period=='all' : yield_ann_locked | spct1]] annualized, CI
+   [[a1_summary.csv ? variant=='A1_base_taker' and period=='all' : yield_lo | spct1]] … [[a1_summary.csv ? variant=='A1_base_taker' and period=='all' : yield_hi | spct1]]
+   — the point estimate clears 10% but the interval includes large negative yields. On the *bankroll* the realised
+   annualized return is [[a1_summary.csv ? variant=='A1_base_taker' and period=='all' : bankroll_return_ann | spct1]] (taker) and
+   [[a1_summary.csv ? variant=='A1_base_passive' and period=='all' : bankroll_return_ann | spct1]] (passive): below the ~4–5% USDC risk-free rate.
+5. **The filter itself works** in the causal replay: the unfiltered passive book
+   ([[a1_summary.csv ? variant=='A0_unfiltered_passive' and period=='all' : roi_net | spct2]],
+   [[a1_summary.csv ? variant=='A0_unfiltered_passive' and period=='all' : n_losing_markets | int]] losing markets, max drawdown
+   [[a1_summary.csv ? variant=='A0_unfiltered_passive' and period=='all' : max_drawdown_pct_bankroll | f1]]% of bankroll) is clearly worse than the filtered one
+   ([[a1_summary.csv ? variant=='A1_base_passive' and period=='all' : n_losing_markets | int]] losing markets, max drawdown
+   [[a1_summary.csv ? variant=='A1_base_passive' and period=='all' : max_drawdown_pct_bankroll | f1]]%). Excluding price-path / measured-count market types on
+   top helps mainly in the test half; the train half stays negative.
+6. `ex-top-3-events` ROI is in `a1_summary.csv` as a diagnostic column only; for a 96%-hit book it removes the three
+   largest *winning* events, which says nothing about the left tail, and it is not used for any decision here.
+
+## Left-tail stress Monte Carlo (10,000 paths, 52 weeks)
+
+`src/longshot/track_a/stress.py`: weekly opportunity sets block-bootstrapped from the replay; outcomes re-drawn with
+upset probability = *m* × (the variant's realised upset rate), one-factor Gaussian copula inside each settlement
+week × category cluster (ρ = 0.30 shown; ρ = 0 and 0.05 are in the CSV), re-entries in one event perfectly dependent.
+`scale` multiplies every stake (4× = hypothetical 4× capacity). Columns per stress level: median 52-week return, 5th
+percentile return, 95th percentile max drawdown, P(drawdown ≥ 50%), P(ruin).
+
+| Variant | Period | Scale | 1×: median | p05 | DD p95 | P(DD≥50%) | P(ruin) | 2×: median | p05 | DD p95 | P(DD≥50%) | P(ruin) | 3×: median | p05 | DD p95 | P(DD≥50%) | P(ruin) |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+@@STRESS ;; A1_base_taker ;; all ;; 1.0
+@@STRESS ;; A1_base_taker ;; all ;; 4.0
+@@STRESS ;; A1_taker_ttsle30d ;; all ;; 1.0
+@@STRESS ;; A1_base_passive ;; all ;; 1.0
+@@STRESS ;; A1_base_passive ;; all ;; 4.0
+@@STRESS ;; A1_passive_excl_types ;; all ;; 1.0
+@@STRESS ;; A1_passive_excl_types ;; all ;; 4.0
+
+- **Survival is not the problem at realised sizing:** with the caps, no variant shows a meaningful probability of a
+  50% drawdown or ruin at 1× scale, even at 3× the historical upset rate.
+- **Return is the problem:** at realised sizing the median 52-week return of the taker book is
+  [[a1_stress_mc.csv ? variant=='A1_base_taker' and period=='all' and engine=='parametric' and scale==1.0 and rho==0.3 and upset_mult==1.0 : median_return_52w | spct1]]
+  at 1×, [[a1_stress_mc.csv ? variant=='A1_base_taker' and period=='all' and engine=='parametric' and scale==1.0 and rho==0.3 and upset_mult==2.0 : median_return_52w | spct1]]
+  at 2× and [[a1_stress_mc.csv ? variant=='A1_base_taker' and period=='all' and engine=='parametric' and scale==1.0 and rho==0.3 and upset_mult==3.0 : median_return_52w | spct1]]
+  at 3× upsets. **A doubling of the upset rate erases the edge**; no all-period variant reaches the 10% hurdle at any
+  stress level, and none beats the risk-free rate at 2×.
+- Scaling stakes 4× does not rescue it (4× taker, 1× upsets:
+  [[a1_stress_mc.csv ? variant=='A1_base_taker' and period=='all' and engine=='parametric' and scale==4.0 and rho==0.3 and upset_mult==1.0 : median_return_52w | spct1]])
+  and makes the passive book dangerous (4× passive, 3× upsets: P(DD ≥ 50%)
+  [[a1_stress_mc.csv ? variant=='A1_base_passive' and period=='all' and engine=='parametric' and scale==4.0 and rho==0.3 and upset_mult==3.0 : p_dd50 | pct1]]).
+- Test-period stress rows are in the CSV but are **not** meaningful stress tests: the taker test book realised an upset
+  ratio of [[a1_stress_mc.csv ? variant=='A1_base_taker' and period=='test' and engine=='empirical' : upset_ratio_c | f3]] of implied, so 3× of almost nothing is
+  still almost nothing.
+
+## Limits
+- Tape-based execution: no historical order book or queue. The live `books_favorites` recorder stream (started
+  2026-12-03) is what can replace the bid/ask proxies and the strictly-through fill model with real depth.
+- 2,808-market sample; several strata have < 30 losing markets, so left-tail estimates are wide.
+- Fees are the market's recorded schedule; markets created before fees were enabled paid none. Under the current 0.05
+  taker schedule the fee at 95¢ is about a quarter of a percent of stake — a large fraction of the measured edge.
+- Holding rewards on eligible long-dated markets are not modelled (they would add to yield).

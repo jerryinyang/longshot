@@ -1,0 +1,368 @@
+# Track A — Stage 2: Polymarket empirical study (80¢–99.5¢ favorites)
+
+Every number below is read from a CSV in `tables/` by `scripts/render_track_a.py` (edit the `.tmpl`, not this file).
+Data: Cycle 1 stratified tape — 2,808 resolved markets (12 categories × 6 volume tiers), 12.46M wallet-side fills,
+both feeds pulled in full, no truncated market; entries 2024-11 → 2026-12. Code: `src/longshot/track_a/`.
+
+**Definitions.** A *favorite fill* is a BUY fill at 80¢–99.5¢ held to resolution. `ROI net` = Σpnl / Σcost after the
+market's taker fee schedule (makers pay 0). `Yield` = 365 × Σpnl / Σ(cost × lock days): annualized net return per
+USDC-day locked, where lock runs from the fill to the realised resolution (`closedTime`). Lock is split into
+*pre-end* (before the scheduled `endDate`) and *settlement lag* (after it). Strata use only ex-ante clocks
+(`gameStartTime` for sports/esports, scheduled `endDate` otherwise). CIs: Owen two-way cluster bootstrap over
+canonical event × settlement week, 2,000 draws. `unweighted` = equal-quota sample; `stratum-weighted` = scaled to the
+497k-market universe.
+
+## 1. Population calibration
+
+Symmetric exclusions (applied before looking at outcomes): [[calibration_exclusions.csv ? filter=='fill_at_or_after_realised_close' : fills | int]]
+fills at/after the realised close ([[calibration_exclusions.csv ? filter=='fill_at_or_after_realised_close' : fills_won | int]] winners,
+[[calibration_exclusions.csv ? filter=='fill_at_or_after_realised_close' : fills_lost | int]] losers — a market cannot print after close on the
+losing side at ≥80¢, so this cut can only remove winners; it lowers measured ROI) and
+[[calibration_exclusions.csv ? filter=='no_scheduled_clock' : fills | int]] fills without a scheduled clock.
+
+### 1.1 By band (all categories, makers + takers)
+
+| Band | Weighting | Markets | USD | Avg price | Hit rate | ROI net | 95% CI | P(ROI>0) | Lock d | pre-end d | settle-lag d | Yield (ann.) | 95% CI | Yield, 1-day floor |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+@@ROW ;; band ;; 80-85c ;; unweighted ;; 80–85¢
+@@ROW ;; band ;; 85-90c ;; unweighted ;; 85–90¢
+@@ROW ;; band ;; 90-95c ;; unweighted ;; 90–95¢
+@@ROW ;; band ;; 95-98c ;; unweighted ;; 95–98¢
+@@ROW ;; band ;; 98-99.5c ;; unweighted ;; 98–99.5¢
+@@ROW ;; band ;; 80-85c ;; stratum_weighted ;; 80–85¢
+@@ROW ;; band ;; 85-90c ;; stratum_weighted ;; 85–90¢
+@@ROW ;; band ;; 90-95c ;; stratum_weighted ;; 90–95¢
+@@ROW ;; band ;; 95-98c ;; stratum_weighted ;; 95–98¢
+@@ROW ;; band ;; 98-99.5c ;; stratum_weighted ;; 98–99.5¢
+@@ROW ;; p90 ;; 80-90c ;; unweighted ;; **80–90¢**
+@@ROW ;; p90 ;; 80-90c ;; stratum_weighted ;; **80–90¢**
+@@ROW ;; p90 ;; 90-99.5c ;; unweighted ;; **90–99.5¢**
+@@ROW ;; p90 ;; 90-99.5c ;; stratum_weighted ;; **90–99.5¢**
+
+Reading: **the favorite edge starts at ~85–90¢ and is only statistically separated from zero for 90¢+ on the
+stratum-weighted table** (ROI [[calibration.csv ? table=='p90' and band=='90-99.5c' and weighting=='stratum_weighted' : roi_net | spct2]],
+CI [[calibration.csv ? table=='p90' and band=='90-99.5c' and weighting=='stratum_weighted' : roi_lo | spct2]] … [[calibration.csv ? table=='p90' and band=='90-99.5c' and weighting=='stratum_weighted' : roi_hi | spct2]]);
+unweighted it is [[calibration.csv ? table=='p90' and band=='90-99.5c' and weighting=='unweighted' : roi_net | spct2]] with a CI that includes zero.
+80–85¢ is negative on both tables. 98–99.5¢ carries almost no per-trade edge
+([[calibration.csv ? table=='band' and band=='98-99.5c' and weighting=='unweighted' : roi_net | spct2]]).
+Stratum-weighted annualized yields are dominated by 5-minute crypto up/down markets (lock of minutes); the
+"1-day floor" column, which charges at least one day of lock per trade, is the usable figure.
+Settlement lag is a minority of total lock: [[calibration.csv ? table=='p90' and band=='90-99.5c' and weighting=='unweighted' : settle_lag_days | f1]] of
+[[calibration.csv ? table=='p90' and band=='90-99.5c' and weighting=='unweighted' : lock_days | f1]] days (unweighted, 90¢+); removing it entirely would lift the
+90¢+ unweighted yield from [[calibration.csv ? table=='p90' and band=='90-99.5c' and weighting=='unweighted' : yield_ann | pct1]] to
+[[calibration.csv ? table=='p90' and band=='90-99.5c' and weighting=='unweighted' : yield_ann_no_settle_lag | pct1]].
+
+### 1.2 Maker vs taker (90¢+ bands)
+
+| Band | Role | Weighting | ROI net | 95% CI | Fee drag | Yield (ann.) |
+|---|---|---|---|---|---|---|
+@@ROLE ;; 90-95c ;; maker ;; unweighted
+@@ROLE ;; 90-95c ;; taker ;; unweighted
+@@ROLE ;; 95-98c ;; maker ;; unweighted
+@@ROLE ;; 95-98c ;; taker ;; unweighted
+@@ROLE ;; 98-99.5c ;; maker ;; unweighted
+@@ROLE ;; 98-99.5c ;; taker ;; unweighted
+@@ROLE ;; 90-95c ;; maker ;; stratum_weighted
+@@ROLE ;; 90-95c ;; taker ;; stratum_weighted
+@@ROLE ;; 95-98c ;; maker ;; stratum_weighted
+@@ROLE ;; 95-98c ;; taker ;; stratum_weighted
+
+Makers out-earn takers at 90–95¢, but the gap is inside the CIs; historical fee drag on these fills was small because
+most sampled fills pre-date fees (see §1.5).
+
+### 1.3 Category (90–99.5¢, unweighted | stratum-weighted)
+
+| Category | Markets | ROI net (unw.) | 95% CI | Yield 1-d floor (unw.) | Losing mkts | ROI net (weighted) | 95% CI |
+|---|---|---|---|---|---|---|---|
+@@CAT ;; crypto_other
+@@CAT ;; crypto_updown
+@@CAT ;; culture
+@@CAT ;; elections
+@@CAT ;; esports
+@@CAT ;; finance_econ
+@@CAT ;; geopolitics
+@@CAT ;; other
+@@CAT ;; politics
+@@CAT ;; sports
+@@CAT ;; tech
+@@CAT ;; weather
+
+**Weather and crypto price targets are negative at 90¢+ on both weightings**; these are continuously observed
+processes where a 95¢ favorite can still be crossed. No single category has a CI strictly above zero.
+
+### 1.4 Structure and ex-ante time to scheduled end (90–99.5¢)
+
+| Stratum | Weighting | Markets | ROI net | 95% CI | P(ROI>0) | Lock d | Yield (ann.) | 95% CI |
+|---|---|---|---|---|---|---|---|---|
+@@STR ;; p90_structure ;; binary ;; unweighted ;; Binary
+@@STR ;; p90_structure ;; negrisk ;; unweighted ;; NegRisk
+@@STR ;; p90_structure ;; binary ;; stratum_weighted ;; Binary
+@@STR ;; p90_structure ;; negrisk ;; stratum_weighted ;; NegRisk
+@@STR ;; p90_tts ;; post_sched ;; unweighted ;; After scheduled clock
+@@STR ;; p90_tts ;; <6h ;; unweighted ;; < 6h
+@@STR ;; p90_tts ;; 6-24h ;; unweighted ;; 6–24h
+@@STR ;; p90_tts ;; 1-3d ;; unweighted ;; 1–3d
+@@STR ;; p90_tts ;; 3-7d ;; unweighted ;; 3–7d
+@@STR ;; p90_tts ;; 7-30d ;; unweighted ;; 7–30d
+@@STR ;; p90_tts ;; >30d ;; unweighted ;; > 30d
+@@STR ;; p90_tts ;; post_sched ;; stratum_weighted ;; After scheduled clock
+@@STR ;; p90_tts ;; <6h ;; stratum_weighted ;; < 6h
+@@STR ;; p90_tts ;; 6-24h ;; stratum_weighted ;; 6–24h
+@@STR ;; p90_tts ;; 1-3d ;; stratum_weighted ;; 1–3d
+@@STR ;; p90_tts ;; 3-7d ;; stratum_weighted ;; 3–7d
+@@STR ;; p90_tts ;; 7-30d ;; stratum_weighted ;; 7–30d
+@@STR ;; p90_tts ;; >30d ;; stratum_weighted ;; > 30d
+
+NegRisk 90¢+ favorites (mostly NO on one leg of a multi-outcome event) are the cleanest positive stratum: CI strictly
+above zero on both weightings. By horizon, >30d and 3–7d are positive with CIs above zero (unweighted); buying
+*after* the scheduled clock (the settlement-window trade) and inside the last 24h is ≈ 0 with wide CIs on the unweighted table
+(the stratum-weighted < 6h row is positive only because it is dominated by minutes-long crypto up/down markets). The >30d edge
+is real per trade but, spread over a long lock, is among the lowest positive yields in the table — consistent with a
+time-value discount rather than mispricing.
+
+### 1.5 Fee regime and stability over time (90–99.5¢)
+
+| Stratum | Weighting | ROI net | 95% CI | Fee drag |
+|---|---|---|---|---|
+@@FEE ;; fee_free ;; unweighted
+@@FEE ;; fee_market ;; unweighted
+@@FEE ;; fee_free ;; stratum_weighted
+@@FEE ;; fee_market ;; stratum_weighted
+
+Quarter of entry (unweighted): 2025Q3 [[calibration.csv ? table=='p90_quarter' and band=='90-99.5c' and key=='2025Q3' and weighting=='unweighted' : roi_net | spct2]],
+2025Q4 [[calibration.csv ? table=='p90_quarter' and band=='90-99.5c' and key=='2025Q4' and weighting=='unweighted' : roi_net | spct2]],
+2026Q1 [[calibration.csv ? table=='p90_quarter' and band=='90-99.5c' and key=='2026Q1' and weighting=='unweighted' : roi_net | spct2]],
+2026Q2 [[calibration.csv ? table=='p90_quarter' and band=='90-99.5c' and key=='2026Q2' and weighting=='unweighted' : roi_net | spct2]],
+2026Q3 [[calibration.csv ? table=='p90_quarter' and band=='90-99.5c' and key=='2026Q3' and weighting=='unweighted' : roi_net | spct2]],
+2026Q4 [[calibration.csv ? table=='p90_quarter' and band=='90-99.5c' and key=='2026Q4' and weighting=='unweighted' : roi_net | spct2]].
+One of these six quarters is negative (2026Q3) and none of the six has a CI strictly above zero. The edge is small relative
+to its quarter-to-quarter variation.
+
+### 1.6 Market-level check at an ex-ante snapshot
+
+Equal-weighting one favorite per market at the last 3-hour price bucket ≥ 24h before the scheduled clock
+(7,200-market price-path sample, favorites priced 90–99.5¢): the realised upset rate **exceeds** the implied one in
+weather ([[fav_snapshot_calibration.csv ? category=='weather' : upset_rate | pct1]] vs [[fav_snapshot_calibration.csv ? category=='weather' : implied | pct1]]),
+sports ([[fav_snapshot_calibration.csv ? category=='sports' : upset_rate | pct1]] vs [[fav_snapshot_calibration.csv ? category=='sports' : implied | pct1]]),
+crypto targets ([[fav_snapshot_calibration.csv ? category=='crypto_other' : upset_rate | pct1]] vs [[fav_snapshot_calibration.csv ? category=='crypto_other' : implied | pct1]])
+and finance ([[fav_snapshot_calibration.csv ? category=='finance_econ' : upset_rate | pct1]] vs [[fav_snapshot_calibration.csv ? category=='finance_econ' : implied | pct1]]),
+and is below it in tech ([[fav_snapshot_calibration.csv ? category=='tech' : upset_rate | pct1]] vs [[fav_snapshot_calibration.csv ? category=='tech' : implied | pct1]]),
+culture ([[fav_snapshot_calibration.csv ? category=='culture' : upset_rate | pct1]] vs [[fav_snapshot_calibration.csv ? category=='culture' : implied | pct1]])
+and "other" ([[fav_snapshot_calibration.csv ? category=='other' : upset_rate | pct1]] vs [[fav_snapshot_calibration.csv ? category=='other' : implied | pct1]]).
+The dollar-weighted fill table and the market-equal snapshot table agree on the sign by domain: the favorite edge is a
+property of discrete-event markets, not of favorites in general.
+
+## 2. The 90¢+ left-tail autopsy
+
+Population (outcome-blind): [[autopsy_denominators.csv ? by=='all' : n_markets_with_90c_buy | int]] sampled markets with at least one BUY fill at ≥90¢.
+In [[autopsy_denominators.csv ? by=='all' : n_upset_any | int]] of them the eventual loser was bought at ≥90¢
+([[autopsy_denominators.csv ? by=='all' : n_upset_material_500usd | int]] with ≥ $500 at stake; stratum-weighted material upset rate
+[[autopsy_denominators.csv ? by=='all' : upset_rate_material_stratum_weighted | pct1]]). Dollars bought at ≥90¢ on a loser:
+[[autopsy_denominators.csv ? by=='all' : usd90_on_loser | usdm]] of [[autopsy_denominators.csv ? by=='all' : usd90 | usdm]]
+([[autopsy_denominators.csv ? by=='all' : loss_share_of_usd90 | pct2]]). Every upset market is listed with its features in
+`tables/autopsy_markets.csv`; classes are rule-based (thresholds in `autopsy.py`) and the 169 material
+non-sports rows were read individually.
+
+| Plan class | Failure mode | Markets | Loser USD at ≥90¢ | Share of loss | Removed by A1 ex-ante filter |
+|---|---|---|---|---|---|
+@@CLS ;; genuine_live_reversal ;; PRICE_PATH_REVERSAL ;; Price path crossed a barrier / strike (crypto, commodities, equities, "largest company")
+@@CLS ;; genuine_live_reversal ;; MEASURED_PROCESS_REVERSAL ;; Counted / measured process landed elsewhere (tweet counts, views, temperature, vote-share bins)
+@@CLS ;; genuine_live_reversal ;; LIVE_SPORTS_REVERSAL_INPLAY ;; In-play sports / esports comeback
+@@CLS ;; genuine_live_reversal ;; SPORTS_PREGAME_UPSET ;; Pre-game sports upset
+@@CLS ;; breaking_news_or_event_shock ;; NEWS_EVENT_SHOCK ;; Discrete news / event shock ("by date X" event happened, announcement, verdict)
+@@CLS ;; oracle_dispute_or_ambiguity ;; ORACLE_DISPUTE ;; UMA dispute recorded on the market
+@@CLS ;; oracle_dispute_or_ambiguity ;; POST_DEADLINE_RESOLUTION_SURPRISE ;; Bought after the scheduled end and still lost (late data, wording, resolution surprise) — no dispute flag
+@@CLS ;; thin_book_stale_print ;; THIN_STALE_PRINT ;; Thin / stale print (< $100, or ≤ 2 fills and < $500)
+
+Findings:
+1. **Oracle and post-deadline resolution risk is a quarter of the left tail** and it is concentrated in exactly the
+   trade the "settlement-delay arbitrage" archetype makes: buying 95–99¢ after the scheduled end. A pre-scheduled-only
+   entry rule removes essentially all of it.
+2. **Continuously observed processes** (price paths, counters, temperatures) are half of the loss dollars. They are not
+   "surprises": the favorite was priced on distance-to-barrier and the barrier was crossed.
+3. **Thin prints are numerous but economically irrelevant** (a third of upset markets, a rounding error in dollars).
+
+### 2.1 What is filterable ex ante (fill-level, applied identically to winners and losers)
+
+Rules use only ex-ante fields; `train` = entries before 2026-03-01, `test` = on/after. "Loss removed" and "win profit
+removed" are both shown so the cost of each rule is visible.
+
+| Rule (90–99.5¢ fills) | Period | USD kept | Losing mkts | Loss USD removed | Win profit removed | ROI net | 95% CI | Yield (ann.) | 95% CI |
+|---|---|---|---|---|---|---|---|---|---|
+@@RULE ;; R0_none(all 90-99.5c) ;; all
+@@RULE ;; R1_excl_weather_crypto ;; all
+@@RULE ;; R2_excl_price_path_and_measured_types ;; all
+@@RULE ;; R3_negrisk_only ;; all
+@@RULE ;; R6_no_post_sched ;; all
+@@RULE ;; R4_tts>=24h(pre-scheduled only) ;; all
+@@RULE ;; R7_stable72h(lo72>=0.85) ;; all
+@@RULE ;; R9_cumvol>=10k_shares ;; all
+@@RULE ;; R12_price>=0.95 ;; all
+@@RULE ;; R14_maker_only ;; all
+@@RULE ;; C2=R1+R4+R7+R9 ;; all
+@@RULE ;; C2=R1+R4+R7+R9 ;; train
+@@RULE ;; C2=R1+R4+R7+R9 ;; test
+@@RULE ;; C3=C2+R2 ;; train
+@@RULE ;; C3=C2+R2 ;; test
+@@RULE ;; C5=C2+R15(tts<=30d) ;; train
+@@RULE ;; C5=C2+R15(tts<=30d) ;; test
+@@RULE ;; C7=C2+R14(maker) ;; train
+@@RULE ;; C7=C2+R14(maker) ;; test
+
+**C2** — exclude weather and crypto price markets; enter only ≥ 24h before the scheduled clock; the bought token must
+not have traded below 85¢ in the previous 72h; ≥ 10k shares already traded — removes
+[[exclusion_rules.csv ? rule=='C2=R1+R4+R7+R9' and period=='all' : loss_usd_removed_share | pct1]] of 90¢+ loss dollars at the cost of
+[[exclusion_rules.csv ? rule=='C2=R1+R4+R7+R9' and period=='all' : win_profit_removed_share | pct1]] of winners' profit, and is positive in both halves, but the
+train-period CI still touches zero ([[exclusion_rules.csv ? rule=='C2=R1+R4+R7+R9' and period=='train' : roi_lo | spct2]]). This is a statement about
+**fills that happened** (any maker or taker); whether a new participant can obtain those fills is a separate question
+answered by the causal replay (`experiments/A1_yield_engine_replay/FINDINGS.md`) — and the answer there is materially
+worse. Caveat: the category exclusion in R1 was motivated by the full-sample table in §1.3, so only the *test-period
+rows of rules that do not depend on R1's choice* are strictly out-of-sample; R1 improves ROI in the train half alone
+([[exclusion_rules.csv ? rule=='R1_excl_weather_crypto' and period=='train' : roi_net | spct2]] vs [[exclusion_rules.csv ? rule=='R0_none(all 90-99.5c)' and period=='train' : roi_net | spct2]]).
+
+## 3. Parlay / synthetic long-shot audit
+
+### 3.1 Native combos
+Polymarket has two native multi-leg products. (a) The RFQ combo builder (`comboStatus` on single markets) has no
+public quote or fill feed and could not be audited. (b) Pre-packaged CLOB combo markets ("… Combo", "… Parlay",
+tags `parlay`/`parlays`): [[combo_calibration.csv ? by=='all' : n_markets | int]] resolved combo markets in
+[[combo_calibration.csv ? by=='all' : n_events | int]] events, [[combo_calibration.csv ? by=='all' : usd | usdm]] of BUY fills, all trades pulled untruncated.
+
+| Combo BUY fills | Markets | USD | Avg price | Hit rate | ROI net | 95% CI |
+|---|---|---|---|---|---|---|
+@@CMB ;; side_lbl|band ;; YES(all legs hit)|<5c ;; YES (all legs hit), < 5¢
+@@CMB ;; side_lbl|band ;; YES(all legs hit)|5-15c ;; YES, 5–15¢
+@@CMB ;; side_lbl|band ;; YES(all legs hit)|15-30c ;; YES, 15–30¢
+@@CMB ;; side_lbl|band ;; YES(all legs hit)|30-70c ;; YES, 30–70¢
+@@CMB ;; side_lbl|band ;; NO(any leg fails)|85-95c ;; NO (any leg fails), 85–95¢
+@@CMB ;; side_lbl|band ;; NO(any leg fails)|95-99.5c ;; NO, 95–99.5¢
+@@CMB ;; side_lbl ;; YES(all legs hit) ;; All YES buys
+@@CMB ;; side_lbl ;; NO(any leg fails) ;; All NO buys
+
+Buyers of the long-shot (all-legs-hit) side of packaged combos lost heavily below 30¢ — the realised "vig" of the
+native long-shot parlay. The favorite side of the same markets (NO at 95–99.5¢) earned a small positive ROI with a CI
+above zero. Open combo books are thin: of [[combo_open_summary.csv ? True : n_open | int]] open combo markets only
+[[combo_open_summary.csv ? True : n_open_with_live_two_sided_quote | int]] show a live two-sided quote with resting liquidity (median quoted spread
+[[combo_open_summary.csv ? True : median_spread_quoted | f3]], median Gamma liquidity [[combo_open_summary.csv ? True : median_liquidity_quoted | usd0]]); on the
+[[combo_open_summary.csv ? True : n_open_long_side_under_30c_quoted | int]] quoted combos whose long-shot side is under 30¢ the median spread is
+[[combo_open_summary.csv ? True : median_rel_spread_long_side_under_30c | pct1]] of that side's price.
+
+### 3.2 Cross-event dependence of simultaneous 90¢+ favorites
+Unit: one favorite per market at T−24h (as in §1.6). Pairwise excess upset correlation ρ is the mean product of
+standardised upset residuals over pairs in the same cluster; "joint-win lift" is P(both win) / product of implied
+marginals.
+
+| Cluster | Pairs | ρ upset | 95% CI | Joint-win rate | Product of marginals | Lift | 95% CI |
+|---|---|---|---|---|---|---|---|
+@@COR ;; same_event ;; all ;; Same event
+@@COR ;; same_day_x_category ;; all ;; Same scheduled day × category
+@@COR ;; same_week_x_category ;; all ;; Same scheduled week × category
+@@COR ;; same_week_any_category ;; all ;; Same scheduled week, any category
+
+Upsets cluster weakly but measurably: the variance of weekly upset counts is
+[[upset_overdispersion.csv ? cluster=='week' : variance_ratio | f2]]× the independent-Bernoulli variance (weekly × category:
+[[upset_overdispersion.csv ? cluster=='week_x_category' : variance_ratio | f2]]×); the worst week×category cluster lost
+[[upset_overdispersion.csv ? cluster=='week_x_category' : max_upset_share_in_cluster | pct1]] of its favorites. For A1 this justifies cluster caps; for A2 the
+joint-win lift over the product of marginals is a few percent at most
+([[upset_correlation.csv ? cluster=='same_day_x_category' and subset=='all' : joint_win_lift | f3]] same day × category) — the same order as, or smaller
+than, the combo taker fee plus RFQ spread, and it is exactly what a combo quoter prices. **No evidence of a
+correlation edge larger than the vig.**
+
+## 4. Wallet reverse-engineering
+**Cohorts (kept separate throughout).** *Sample cohort* — outcome-agnostic: of [[wallet_selection_funnel.csv ? step=='wallets_with_any_fav_buy' : n | int]]
+wallets with any 85–99.8¢ buy in the sampled tape, [[wallet_selection_funnel.csv ? step=='+two_sided<=0.2&sell_ratio<=0.5 (qualifying)' : n | int]] qualify on
+activity alone (≥ 8 events, ≥ $10k, favorite focus ≥ 50%, low two-sidedness and sell ratio);
+[[wallet_selection_funnel.csv ? step=='picked_sample' : n | int]] were taken round-robin across categories. *Seed cohort* —
+[[wallet_selection_funnel.csv ? step=='picked_seed' : n | int]] wallets from the biggest-winners boards whose winning position paid ≤ 1.25× (selected on a win:
+discovery aid only, never pooled into base rates).
+
+**Coverage.** Full position histories were pulled for all [[wallet_coverage.csv ? True : wallets_pulled | int]] wallets with a 400-page cap per status;
+[[wallet_coverage.csv ? True : n_positions_truncated | int]] hit the cap (no left-censoring). [[wallet_coverage.csv ? True : wallets_with_resolved_favorites | int]]
+have resolved favorite positions (avg entry 85–99.8¢) in the Gamma catalogue; the median wallet has
+[[wallet_coverage.csv ? True : median_resolved_coverage | pct1]] of its favorite cost in catalogued resolved markets (the rest is open or outside the
+catalogue and is excluded for winners and losers alike). Positions are de-duplicated on (queried wallet, proxy wallet,
+token) with `status` dropped; outcomes come from Gamma's resolved outcome, not from REDEEM activity; capital is
+released at the actual exit / REDEEM time, or at resolution for unredeemed losers.
+
+**Screens.** [[wallet_coverage.csv ? True : screen_two_sided_mm | int]] wallets hold both outcomes in > 30% of their cost (market makers / structural) and
+[[wallet_coverage.csv ? True : screen_low_focus | int]] + [[wallet_coverage.csv ? True : screen_too_few | int]] have low favorite focus or too little history;
+[[wallet_coverage.csv ? True : screen_ok | int]] pass. For those, CONVERSION / SPLIT / MERGE activity was paginated to the end
+([[wallet_coverage.csv ? True : activity_truncated | int]] truncated): [[wallet_coverage.csv ? True : structural_flagged | int]] have converted + split USDC above 10%
+of favorite cost and are reported as *structural*, separately from *directional* accounts.
+[[wallet_coverage.csv ? True : operator_cluster_wallets | int]] wallets share an identical first-entry day and last-event day with another wallet in the pull
+(possible common operators; flagged in `wallet_registry.csv`, not merged).
+
+### 4.1 Base rates (screen-passing wallets, favorite book only, resolved positions)
+
+`Robust` = profitable, ≥ 10% annualized return on exit-adjusted peak concurrent capital, ≥ 3 quarters with ≥ 60% of
+them positive, max drawdown ≤ 50% of peak capital.
+
+| Cohort | Subset | Wallets | Favorite cost | Pooled ROI | Profitable | ≥ 10% ann. on peak capital | Robust (n) | Robust (share) | Median ann. return on peak | 75th pct | Median peak capital | Median lock d | Median settle-lag d | Median max DD / peak |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+@@WB ;; sample ;; directional
+@@WB ;; sample ;; structural
+@@WB ;; seed ;; directional
+@@WB ;; seed ;; structural
+
+In the outcome-agnostic cohort, dedicated favorite buyers are mostly profitable but **the median account earns
+[[wallet_base_rates_post_structural.csv ? cohort=='sample' and subset=='directional' : median_ann_return_on_peak | pct1]] a year on its peak capital** — about the
+risk-free rate — on a pooled ROI of [[wallet_base_rates_post_structural.csv ? cohort=='sample' and subset=='directional' : pooled_roi | spct2]].
+[[wallet_base_rates_post_structural.csv ? cohort=='sample' and subset=='directional' : share_ann_return_on_peak_ge_10pct | pct1]] clear the 10% hurdle and
+[[wallet_base_rates_post_structural.csv ? cohort=='sample' and subset=='directional' : n_robust | int]] of
+[[wallet_base_rates_post_structural.csv ? cohort=='sample' and subset=='directional' : n_wallets | int]] are robust; the robust accounts run a median
+[[wallet_base_rates_post_structural.csv ? cohort=='sample' and subset=='directional' : median_peak_capital_robust | usd0]] of peak capital at a median
+[[wallet_base_rates_post_structural.csv ? cohort=='sample' and subset=='directional' : median_ann_return_robust | pct1]] annualized (largest:
+[[wallet_base_rates_post_structural.csv ? cohort=='sample' and subset=='directional' : max_peak_capital_robust | usdm]]). The two-sided / market-maker accounts that
+the screen removed lost money on their favorite inventory
+(pooled ROI [[wallet_base_rates.csv ? cohort=='sample' and archetype=='PRE_RESOLUTION_HARVESTER' and subset=='structural_or_mm' : pooled_roi | spct2]] on
+[[wallet_base_rates.csv ? cohort=='sample' and archetype=='PRE_RESOLUTION_HARVESTER' and subset=='structural_or_mm' : cost | usdm]]). Wallet-level archetypes:
+[[wallet_base_rates.csv ? cohort=='sample' and archetype=='PRE_RESOLUTION_HARVESTER' and subset=='screen_OK' : n_wallets | int]] of the screen-passing sample
+wallets are pre-resolution harvesters, [[wallet_base_rates.csv ? cohort=='sample' and archetype=='MIXED' and subset=='screen_OK' : n_wallets | int]] mixed and only
+[[wallet_base_rates.csv ? cohort=='sample' and archetype=='POST_OUTCOME_SETTLEMENT_ARB' and subset=='screen_OK' : n_wallets | int]] put most of their favorite cost
+in after the outcome — the settlement-delay trade is a side activity of harvesters, not a population of specialists.
+
+### 4.2 The two archetypes, position level (screen-passing sample cohort)
+
+`PRE` = first entry strictly before the decision clock (event finished; else sports game start + 3h; else scheduled
+`endDate`); `POST` = at or after it.
+
+| Positions | n | Wallets | Cost | Avg entry | Hit | Realised ROI | Lock d | pre-end d | settle-lag d | Yield on locked USDC | Losses |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+@@ARCH ;; timing ;; PRE_RESOLUTION ;; **Pre-resolution, all**
+@@ARCH ;; timing|pband ;; PRE_RESOLUTION|85-90c ;; Pre, 85–90¢
+@@ARCH ;; timing|pband ;; PRE_RESOLUTION|90-95c ;; Pre, 90–95¢
+@@ARCH ;; timing|pband ;; PRE_RESOLUTION|95-98c ;; Pre, 95–98¢
+@@ARCH ;; timing|pband ;; PRE_RESOLUTION|98-99.8c ;; Pre, 98–99.8¢
+@@ARCH ;; timing ;; POST_OUTCOME ;; **Post-outcome, all**
+@@ARCH ;; timing|pband ;; POST_OUTCOME|85-90c ;; Post, 85–90¢
+@@ARCH ;; timing|pband ;; POST_OUTCOME|90-95c ;; Post, 90–95¢
+@@ARCH ;; timing|pband ;; POST_OUTCOME|95-98c ;; Post, 95–98¢
+@@ARCH ;; timing|pband ;; POST_OUTCOME|98-99.8c ;; Post, 98–99.8¢
+@@ARCH ;; timing|exit_mode ;; PRE_RESOLUTION|HELD_TO_RESOLUTION ;; Pre, held to resolution
+@@ARCH ;; timing|exit_mode ;; PRE_RESOLUTION|EARLY_EXIT_>=85c ;; Pre, sold early at ≥ 85¢ (cash-out)
+@@ARCH ;; timing|exit_mode ;; PRE_RESOLUTION|EARLY_EXIT_<85c ;; Pre, sold early below 85¢ (stop-out)
+@@ARCH ;; timing|exit_mode ;; POST_OUTCOME|HELD_TO_RESOLUTION ;; Post, held to resolution
+@@ARCH ;; timing|exit_mode ;; POST_OUTCOME|EARLY_EXIT_<85c ;; Post, sold early below 85¢ (stop-out)
+
+1. **Pre-resolution harvesting** is where the dollars are: realised ROI
+   [[wallet_archetypes.csv ? by=='timing' and key=='PRE_RESOLUTION' : roi | spct2]] over
+   [[wallet_archetypes.csv ? by=='timing' and key=='PRE_RESOLUTION' : lock_days | f1]] lock days →
+   [[wallet_archetypes.csv ? by=='timing' and key=='PRE_RESOLUTION' : yield_ann_locked | pct1]] annualized on locked capital. ROI falls monotonically with entry
+   price; at 98–99.8¢ — where most of the money sits — the yield is
+   [[wallet_archetypes.csv ? by=='timing|pband' and key=='PRE_RESOLUTION|98-99.8c' : yield_ann_locked | pct1]], below the risk-free rate.
+2. **Post-outcome settlement-delay arbitrage** is a real, separate carry: almost all of its lock *is* settlement lag
+   ([[wallet_archetypes.csv ? by=='timing' and key=='POST_OUTCOME' : settle_lag_days | f1]] of
+   [[wallet_archetypes.csv ? by=='timing' and key=='POST_OUTCOME' : lock_days | f1]] days), ROI per trade is tiny
+   ([[wallet_archetypes.csv ? by=='timing' and key=='POST_OUTCOME' : roi | spct2]]) and the annualized yield
+   ([[wallet_archetypes.csv ? by=='timing' and key=='POST_OUTCOME' : yield_ann_locked | pct1]]) is carried by short lags. It is not safe: it took
+   [[wallet_archetypes.csv ? by=='timing' and key=='POST_OUTCOME' : n_losses | int]] total losses on "decided" outcomes, and buying post-outcome at 85–90¢ lost
+   [[wallet_archetypes.csv ? by=='timing|pband' and key=='POST_OUTCOME|85-90c' : roi | spct2]] — a market still at 87¢ after its deadline is disputed or
+   undecided, not cheap. This matches the autopsy (§2): post-deadline losses are resolution surprises.
+3. **Stop-outs are expensive.** Favorite positions sold below 85¢ realised
+   [[wallet_archetypes.csv ? by=='timing|exit_mode' and key=='PRE_RESOLUTION|EARLY_EXIT_<85c' : roi | spct1]] (pre) and
+   [[wallet_archetypes.csv ? by=='timing|exit_mode' and key=='POST_OUTCOME|EARLY_EXIT_<85c' : roi | spct1]] (post) on small volume; the bulk of capital is held
+   to resolution. Early sales at ≥ 85¢ are settlement cash-outs and are kept separate from stop-outs.
+
+Ranked registry (annualized return on exit-adjusted peak concurrent capital, event breadth, quarterly consistency,
+drawdown / peak capital, screens, cohort): `tables/wallet_registry.csv`; structural-operation counts:
+`tables/wallet_structural.csv`.

@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/iw+V6nE0Fc8s8lTzSjt+v6iKYTg</id>
+  <title>arXiv Query: search_query=&amp;id_list=2602.05181&amp;start=0&amp;max_results=10</title>
+  <updated>2026-12-03T12:01:07Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=10&amp;id_list=2602.05181" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2602.05181v1</id>
+    <title>Prediction Laundering: The Illusion of Neutrality, Transparency, and Governance in Polymarket</title>
+    <updated>2026-02-05T01:19:25Z</updated>
+    <link href="https://arxiv.org/abs/2602.05181v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.05181v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The growing reliance on prediction markets as epistemic infrastructures has positioned platforms like Polymarket as providers of objective, real-time probabilistic truth, yet the signals they produce often obscure uncertainty, strategic manipulation, and capital asymmetries, encouraging misplaced epistemic trust. This paper presents a qualitative sociotechnical audit of Polymarket (N = 27), combining digital ethnography, interpretive walkthroughs, and semi-structured interviews to examine how probabilistic authority is produced and contested. We introduce the concept of Prediction Laundering, drawing on MacFarlanes framework of knowledge transmission, to describe how subjective, high-uncertainty bets, strategic hedges, and capital-heavy whale activity are stripped of their original noise through algorithmic aggregation. We trace a four-stage laundering lifecycle: Structural Sanitization, where a centralized ontology scripts the bet-able future; Probabilistic Flattening, which collapses heterogeneous motives into a single signal; Architectural Masking, which conceals capital-driven influence behind apparent consensus; and Epistemic Hardening, which erases governance disputes to produce an objective historical fact. We show that this process induces epistemic vertigo and accountability gaps by offloading truth-resolution to off-platform communities such as Discord. Challenging narratives of frictionless collective intelligence, we demonstrate Epistemic Stratification, in which technical elites audit underlying mechanisms while the broader public consumes a sanitized, capital-weighted signal, and we conclude by advocating Friction-Positive Design that surfaces the social and financial frictions inherent in synthetic truth production.</summary>
+    <category term="cs.CY" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-02-05T01:19:25Z</published>
+    <arxiv:primary_category term="cs.CY"/>
+    <author>
+      <name>Yasaman Rohanifar</name>
+    </author>
+    <author>
+      <name>Syed Ishtiaque Ahmed</name>
+    </author>
+    <author>
+      <name>Sharifa Sultana</name>
+    </author>
+  </entry>
+</feed>

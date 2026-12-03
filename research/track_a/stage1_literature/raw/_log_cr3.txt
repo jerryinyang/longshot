@@ -1,0 +1,65 @@
+== parlay betting sports
+   2018 | Correlated Parlay Betting: An Analysis of Betting Market Profitability Scenarios in College Football | Justin Davis; Jarrod Dawson; Kevin Krieger | The Journal of Prediction Markets | doi:10.5750/jpm.v12i2.1562 | type=journal-article
+   2025 | Sports Betting | Przemysław Nosal | Sports Betting | doi:10.4324/9781003479918-2 | type=book-chapter
+   2025 | Sports Betting and Worldview | Przemysław Nosal | Sports Betting | doi:10.4324/9781003479918-4 | type=book-chapter
+   2025 | Meanings of Sports Betting | Przemysław Nosal | Sports Betting | doi:10.4324/9781003479918-5 | type=book-chapter
+== same game parlay
+   2018 | OSA Service Capability Server—Parlay/Parlay X |  | IP Multimedia Subsystem (IMS) Handbook | doi:10.1201/9781315219011-17 | type=book-chapter
+   2006 | Parlay and Legacy Systems – Handling Feature Interactions |  | Parlay/OSA | doi:10.1002/0470028246.ch12 | type=other
+   2006 | Parlay/OSA and XML‐based Technologies |  | Parlay/OSA | doi:10.1002/0470028246.ch16 | type=other
+   2006 | The Parlay Conceptual Architecture |  | Parlay/OSA | doi:10.1002/0470028246.ch5 | type=other
+== parlay cards Nevada sportsbook hold
+   2026 | Sportsbook Promotions and the Growth of Parlay Wagering | Richard Borghesi; Steven Salaga; Michael Mondello | Journal of Gambling Studies | doi:10.1007/s10899-026-10562-8 | type=journal-article
+   2026 | Contract choice, parlay adoption, and sportsbook margins | Richard Borghesi; Steven Salaga; Jared Williams; Michael Mondello | Finance Research Letters | doi:10.1016/j.frl.2026.110218 | type=journal-article
+   2018 | OSA Service Capability Server—Parlay/Parlay X |  | IP Multimedia Subsystem (IMS) Handbook | doi:10.1201/9781315219011-17 | type=book-chapter
+   2006 | Parlay and Legacy Systems – Handling Feature Interactions |  | Parlay/OSA | doi:10.1002/0470028246.ch12 | type=other
+== accumulator bets
+   2011 | Bets, Johan |  | Benezit Dictionary of Artists | doi:10.1093/benz/9780199773787.article.b00018776 | type=reference-entry
+   None | accumulator |  | SpringerReference | doi:10.1007/springerreference_7588 | type=reference-entry
+   None | Hydraulic accumulator |  | AccessScience | doi:10.1036/1097-8542.326550 | type=dataset
+   None | running accumulator |  | SpringerReference | doi:10.1007/springerreference_23953 | type=reference-entry
+== teaser bets efficiency NFL
+   2008 | Comparing Efficiency of the Over/Under-Bets on NFL and NBA Games | Joseph Golec; Maurry Tamarkin | Handbook of Sports and Lottery Markets | doi:10.1016/b978-044450744-0.50015-9 | type=book-chapter
+   2006 | Betting Against Efficiency: Behavioral Finance in an Nfl Gambling Exchange | R. Alexander Hetherington |  | doi:10.2139/ssrn.881514 | type=posted-content
+   2010 | Efficiency and the Disposition Effect in NFL Prediction Markets | Samuel M. Hartzmark; David H. Solomon |  | doi:10.2139/ssrn.1540313 | type=posted-content
+   2008 | FAINTHEART TEASER TRAILER |  | SciVee | doi:10.4016/6766.01 | type=dataset
+== UMA optimistic oracle prediction markets
+   2026 | Optimistic Resolution Mechanisms for Prediction Markets: Incentives, Equilibria, and Design Limits | Mengzhong Ma; Te Bao; Yonggang Wen |  | doi:10.2139/ssrn.6306058 | type=posted-content
+   2024 | Customer purchase prediction in electronic markets from clickstream data using the Oracle meta-classifier | Fatemeh Ehsani; Monireh Hosseini | Operational Research | doi:10.1007/s12351-023-00813-6 | type=journal-article
+   2024 | House Price Prediction with Optimistic Machine Learning Methods Using Bayesian Optimization | Haolan Jiang | Proceedings of the 1st International Conference on Data Science and Engineering | doi:10.5220/0012825400004547 | type=proceedings-article
+   2008 | Real Time Estimation and Prediction using Optimistic Simulation and Control Theory Techniques | Jeffrey Steinmen; Craig Lammers |  | doi:10.21236/ada478368 | type=report
+== blockchain oracle problem
+   2025 | Can artificial intelligence solve the blockchain oracle problem? Unpacking the challenges and possibilities | Giulio Caldarelli | Frontiers in Blockchain | doi:10.3389/fbloc.2025.1682623 | type=journal-article
+   2020 | Understanding the Blockchain Oracle Problem: A Call for Action | Giulio Caldarelli | Information | doi:10.3390/info11110509 | type=journal-article
+   2021 | The Blockchain Oracle Problem in Decentralized Finance - A Multivocal Approach | Giulio Caldarelli; Joshua Ellul |  | doi:10.20944/preprints202107.0231.v1 | type=posted-content
+   2020 | Auditing the Blockchain Oracle Problem | Mark D. Sheldon | Journal of Information Systems | doi:10.2308/isys-19-049 | type=journal-article
+== SoK oracles from the ground truth to market manipulation
+   2021 | SoK | Shayan Eskandari; Mehdi Salehi; Wanyun Catherine Gu; Jeremy Clark | Proceedings of the 3rd ACM Conference on Advances in Financial Technologies | doi:10.1145/3479722.3480994 | type=proceedings-article
+   None | Table 15: Accuracy of havoc analysis: relational LU oracles predictions
+   None | Table 14: Accuracy of havoc analysis: non-relational LU oracles predictions
+   None | Table 7: Descriptive statistics for accuracy of havoc transformation: relational LU oracles predictions
+== favorite longshot bias time to expiration prediction markets
+   2026 | Zero-Price Contracts and the Favorite-Longshot Bias in CPI Prediction Markets | David Krause |  | doi:10.2139/ssrn.7087538 | type=posted-content
+   2026 | Market Efficiency and the Favorite-Longshot Bias in Unemployment Prediction Markets | David Krause |  | doi:10.2139/ssrn.7110758 | type=posted-content
+   2012 | EVIDENCE ON THE FAVORITE-LONGSHOT BIAS AS A SUPPLY-SIDE PHENOMENON | Matti Metsola | The Journal of Prediction Markets | doi:10.5750/jpm.v4i1.473 | type=journal-article
+   2007 | Market Manipulation and the Favorite-Longshot Bias | Stefan Winter |  | doi:10.2139/ssrn.964976 | type=posted-content
+== prediction markets long horizon interest rate bias
+   1998 | Long-Horizon Uncovered Interest Rate Parity | Guy Meredith; Menzie Chinn |  | doi:10.3386/w6797 | type=report
+   2025 | An Interest Rate Model for Cross-Currency Interest Rate Markets | David Lee |  | doi:10.22541/au.175433462.21905272/v1 | type=posted-content
+   2011 | Long Horizon Inflation Forecasts and the Measurement of the Ex Ante Long-Term Real Interest Rate | David J.C. Smant | SSRN Electronic Journal | doi:10.2139/ssrn.1783661 | type=journal-article
+   1983 | Long-term Interest-rate Futures | Brendan Brown; Charles R. Geisst | Financial Futures Markets | doi:10.1007/978-1-349-17217-7_4 | type=book-chapter
+== selling deep out-of-the-money put options returns crash risk
+   2012 | Put It Down: Buying Put Options |  | Big Money, Less Risk | doi:10.1002/9781119204619.ch6 | type=other
+   2026 | Tail Risk Hedging in Equity Portfolios: Evaluating the Cost-Effectiveness of Out-of-the-Money Put Options versus Dynamic Tail-Risk Mitigation Strategies During High-Volatility Regimes | Henry Mayambu |  | doi:10.2139/ssrn.7541959 | type=posted-content
+   2026 | Geopolitical Risk and the Deep Out-of-the-Money Put Puzzle: Tail Geometry across Global Equity Markets | Xiaoquan Liu; Min Song; Xiaowei Kong |  | doi:10.2139/ssrn.7469239 | type=posted-content
+   2012 | Passing It On: Selling Puts |  | Big Money, Less Risk | doi:10.1002/9781119204619.ch7 | type=other
+== peso problem rare events option returns
+   2012 | Probability Weighting of Rare Events and Currency Returns | Fousseni Chabi-Yo; Zhaogang Song |  | doi:10.2139/ssrn.2176788 | type=posted-content
+   2010 | Rare Events, Financial Crises, and the Cross-Section of Asset Returns | Francesco Bianchi |  | doi:10.2139/ssrn.1592556 | type=posted-content
+   2020 | A Macro-Finance Model for Option Prices: A Story of Rare Economic Events | Michael Hasler; Alexandre Jeanneret |  | doi:10.2139/ssrn.3590242 | type=posted-content
+   2004 | The Peso problem hypothesis and stock market returns | Pietro Veronesi | Journal of Economic Dynamics and Control | doi:10.1016/s0165-1889(03)00041-1 | type=journal-article
+== merger arbitrage deal failure returns put writing
+   2024 | Improving Merger Arbitrage Returns with Machine Learning | Kristoffer Halskov |  | doi:10.2139/ssrn.4765067 | type=posted-content
+   2009 | Deal Structures: Mergers and Tender Offers |  | Merger Arbitrage | doi:10.1002/9781118273159.ch4 | type=other
+   2016 | Deal Structures: Mergers and Tender Offers |  | Merger Arbitrage | doi:10.1002/9781118834992.ch6 | type=other
+   2016 | Introduction to Merger Arbitrage |  | Merger Arbitrage | doi:10.1002/9781118834992.ch1 | type=other

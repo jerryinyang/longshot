@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/My25AqVy7nKYnr0v/ufKo3V9+GA</id>
+  <title>arXiv Query: search_query=&amp;id_list=2606.31675&amp;start=0&amp;max_results=10</title>
+  <updated>2026-12-03T11:54:43Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=10&amp;id_list=2606.31675" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2606.31675v2</id>
+    <title>Settlement Manipulation in Prediction Markets</title>
+    <updated>2026-11-24T06:06:13Z</updated>
+    <link href="https://arxiv.org/abs/2606.31675v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.31675v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Prediction markets increasingly list contracts settling on an asset price that holders can move by trading the underlying. We build a model showing that such contracts transfer wealth from prediction-market liquidity traders to manipulators and the prediction-market maker and harm price discovery in the underlying, even as it becomes more liquid. After the launch of Polymarket's five-minute Bitcoin contract, settlement-time spot order flow spikes, causing large price reversals after settlement. Manipulators capture a large amount of profit, mostly from retail. Manipulation is largely absent in the fifteen-minute contracts, and it disappeared from the five-minute contract once Polymarket began settling on a 60-second average price: lengthening the horizon or averaging the settlement price removes it.</summary>
+    <category term="q-fin.TR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-06-30T13:52:08Z</published>
+    <arxiv:primary_category term="q-fin.TR"/>
+    <author>
+      <name>David Dai</name>
+    </author>
+    <author>
+      <name>Ruizhe Jia</name>
+    </author>
+    <author>
+      <name>Shihao Yu</name>
+    </author>
+  </entry>
+</feed>

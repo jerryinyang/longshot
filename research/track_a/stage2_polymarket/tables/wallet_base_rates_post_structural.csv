@@ -1,0 +1,5 @@
+cohort,subset,n_wallets,n_activity_truncated,cost,pnl,pooled_roi,share_profitable,share_ann_return_on_peak_ge_10pct,share_robust,n_robust,median_roi,median_ann_return_on_peak,p75_ann_return_on_peak,median_yield_ann_locked,median_peak_capital,max_peak_capital_robust,median_peak_capital_robust,median_ann_return_robust,median_lock_days,median_settle_lag_days,median_avg_price,median_hit,median_max_dd_over_peak
+sample,directional,160,0,6.30189e+08,3.78774e+06,0.00601047,0.725,0.3125,0.25625,41,0.00566531,0.0454888,0.142981,0.226853,161462,3.29519e+06,134903,0.183864,10.3521,1.10301,0.967375,0.97782,0.0937207
+sample,structural,37,0,4.35239e+08,5.79331e+06,0.0133107,0.837838,0.243243,0.216216,8,0.0125356,0.0463408,0.092505,0.197633,576300,872936,304260,0.237244,27.5009,1.80642,0.971115,0.990866,0.0130541
+seed,directional,21,0,8.8646e+07,1.76495e+06,0.0199101,0.809524,0.380952,0.238095,5,0.0369396,0.0688172,0.233476,0.60461,760729,1.19057e+06,673367,0.233476,17.9872,1.55709,0.949199,0.995972,0.00866842
+seed,structural,2,0,669200,5309.07,0.00793346,1,0.5,0,0,0.0101177,0.236637,0.335455,4.08197,52866.7,,,,1.78315,1.37909,0.987545,0.999566,0.0169601

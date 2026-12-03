@@ -1,0 +1,35 @@
+{
+  "data_dir": "/srv/longshot-data/recorder",
+  "min_free_gb": 5.0,
+  "sleeves": [
+    "weather",
+    "crypto",
+    "sports",
+    "deadline"
+  ],
+  "levels": 10,
+  "book_batch": 250,
+  "intervals": {
+    "universe": 900,
+    "books": 300,
+    "books_fast": 120,
+    "metar": 300,
+    "ensembles": 10800,
+    "spot": 300,
+    "deribit": 900,
+    "sharp_odds": 900
+  },
+  "favorites": {
+    "enabled": true,
+    "cap": 1500,
+    "lo": 0.8,
+    "hi": 0.995,
+    "min_vol": 10000,
+    "max_pages": 400,
+    "intervals": {
+      "universe": 900,
+      "books": 300,
+      "resolution": 600
+    }
+  }
+}

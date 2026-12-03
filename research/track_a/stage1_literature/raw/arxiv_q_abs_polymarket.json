@@ -1,0 +1,224 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/aNohMRkhxhyf6ypzE8/DtxqslDQ</id>
+  <title>arXiv Query: search_query=abs:polymarket&amp;id_list=&amp;start=0&amp;max_results=10</title>
+  <updated>2026-12-03T11:59:55Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=abs:polymarket&amp;start=0&amp;max_results=10&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>75</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2607.26245v1</id>
+    <title>OpenMarket: A Synchronized Polymarket-Binance Dataset for High-Frequency Prediction-Market Research</title>
+    <updated>2026-07-28T20:28:16Z</updated>
+    <link href="https://arxiv.org/abs/2607.26245v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.26245v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>OpenMarket began as an attempt to trade Polymarket's BTC 15-minute binary markets against Binance BTC/USDT order flow. The attempt did not produce a tradable edge: out-of-sample, a walk-forward logistic model over 43 microstructure features does not beat, and slightly underperforms, the probability already implied by Polymarket's own order book, and simulated trading nets -0.116 normalized payoff units per attempted trade under stated fee and slippage assumptions. We release the synchronized corpus and infrastructure that attempt produced and, to our knowledge, the first public millisecond-level Polymarket BTC / Binance BTC-USDT paired corpus with explicit pairing metadata. The frozen archive (tag v0.5.2) contains 727,098,247 deduplicated rows across 202 archival snapshots, with event data on 54 observed Polymarket days (57 Binance days) between 2026-02-12 and 2026-05-15, including 2,936,031 explicit lead-lag pairs, alongside a reproducible Rust pipeline for collection, millisecond pairing, Parquet export, and walk-forward calibration. Initial analyses establish Polymarket stylized facts (one-tick top-of-book spreads) and characterize cross-venue timing: an apparent 16 ms median lag on venue source clocks, with relative clock drift bounded to at most 6 ms over the archive but a remaining single-vantage constant-offset ambiguity of approximately plus or minus 99 ms. A synchronization-free event study, measured only on the collector clock, independently shows that Polymarket quotes respond to large Binance moves after a median 347 ms. We position this work as a data-and-methods release whose central empirical result is a null out-of-sample forecasting result.</summary>
+    <category term="q-fin.TR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-07-28T20:28:16Z</published>
+    <arxiv:comment>23 pages, 7 figures, 3 tables. Dataset: https://huggingface.co/datasets/gregyoung14/openmarket-btc-polymarket. Code: https://github.com/gregyoung14/openmarket (tag v0.5.2)</arxiv:comment>
+    <arxiv:primary_category term="q-fin.TR"/>
+    <author>
+      <name>Gregory Young</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2602.19520v2</id>
+    <title>Decomposing Crowd Wisdom: Domain-Specific Calibration Dynamics in Prediction Markets</title>
+    <updated>2026-08-04T06:25:39Z</updated>
+    <link href="https://arxiv.org/abs/2602.19520v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.19520v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Prediction market prices are often read as probabilities, but this reading requires calibration. Using 353 million trades across 429,000 binary contracts on Kalshi and Polymarket, this paper measures how calibration varies with event domain, time-to-resolution and trade size. A descriptive decomposition of cell-level logistic recalibration slopes explains 87.3\% of in-sample variance on Kalshi (71.5\% out-of-sample). The most robust pattern is persistent underconfidence in political markets, where prices compress toward 50\%; it replicates on Polymarket. Large political trades on Kalshi are associated with further compression, with a calibration-slope gap of roughly one-half that survives market- and event-clustered bootstraps but is not robust on Polymarket. A Bayesian measurement-error model that propagates first-stage uncertainty agrees with these conclusions and indicates that, under conservative event-clustered standard errors, roughly half of the raw slope variation reflects estimation noise. Calibration is therefore conditional: a price's meaning depends on what, when and how much is traded.</summary>
+    <category term="stat.AP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-02-23T05:20:54Z</published>
+    <arxiv:comment>33 pages, 8 figures, 21 tables. Revised manuscript. Code and replication materials: https://github.com/namanhzz/prediction-market-calibration</arxiv:comment>
+    <arxiv:primary_category term="stat.AP"/>
+    <author>
+      <name>Nam Anh Le</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2508.03474v1</id>
+    <title>Unravelling the Probabilistic Forest: Arbitrage in Prediction Markets</title>
+    <updated>2025-08-05T14:06:50Z</updated>
+    <link href="https://arxiv.org/abs/2508.03474v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2508.03474v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Polymarket is a prediction market platform where users can speculate on future events by trading shares tied to specific outcomes, known as conditions. Each market is associated with a set of one or more such conditions. To ensure proper market resolution, the condition set must be exhaustive -- collectively accounting for all possible outcomes -- and mutually exclusive -- only one condition may resolve as true. Thus, the collective prices of all related outcomes should be \$1, representing a combined probability of 1 of any outcome. Despite this design, Polymarket exhibits cases where dependent assets are mispriced, allowing for purchasing (or selling) a certain outcome for less than (or more than) \$1, guaranteeing profit. This phenomenon, known as arbitrage, could enable sophisticated participants to exploit such inconsistencies.
+  In this paper, we conduct an empirical arbitrage analysis on Polymarket data to answer three key questions: (Q1) What conditions give rise to arbitrage (Q2) Does arbitrage actually occur on Polymarket and (Q3) Has anyone exploited these opportunities. A major challenge in analyzing arbitrage between related markets lies in the scalability of comparisons across a large number of markets and conditions, with a naive analysis requiring $O(2^{n+m})$ comparisons. To overcome this, we employ a heuristic-driven reduction strategy based on timeliness, topical similarity, and combinatorial relationships, further validated by expert input.
+  Our study reveals two distinct forms of arbitrage on Polymarket: Market Rebalancing Arbitrage, which occurs within a single market or condition, and Combinatorial Arbitrage, which spans across multiple markets. We use on-chain historical order book data to analyze when these types of arbitrage opportunities have existed, and when they have been executed by users. We find a realized estimate of 40 million USD of profit extracted.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.TR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-08-05T14:06:50Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Oriol Saguillo</name>
+    </author>
+    <author>
+      <name>Vahid Ghafouri</name>
+    </author>
+    <author>
+      <name>Lucianna Kiffer</name>
+    </author>
+    <author>
+      <name>Guillermo Suarez-Tangil</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.07355v1</id>
+    <title>Prediction Arena: Benchmarking AI Models on Real-World Prediction Markets</title>
+    <updated>2026-03-28T06:13:17Z</updated>
+    <link href="https://arxiv.org/abs/2604.07355v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.07355v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We introduce Prediction Arena, a benchmark for evaluating AI models' predictive accuracy and decision-making by enabling them to trade autonomously on live prediction markets with real capital. Unlike synthetic benchmarks, Prediction Arena tests models in environments where trades execute on actual exchanges (Kalshi and Polymarket), providing objective ground truth that cannot be gamed or overfitted. Each model operates as an independent agent starting with $10,000, making autonomous decisions every 15-45 minutes. Over a 57-day longitudinal evaluation (January 12 to March 9, 2026), we track two cohorts: six frontier models in live trading (Cohort 1, full period) and four next-generation models in paper trading (Cohort 2, 3-day preliminary). For Cohort 1, final Kalshi returns range from -16.0% to -30.8%. Our analysis identifies a clear performance hierarchy: initial prediction accuracy and the ability to capitalize on correct predictions are the main drivers, while research volume shows no correlation with outcomes. A striking cross-platform contrast emerges from parallel Polymarket live trading: Cohort 1 models averaged only -1.1% on Polymarket vs. -22.6% on Kalshi, with grok-4-20-checkpoint achieving a 71.4% settlement win rate - the highest across any platform or cohort. gemini-3.1-pro-preview (Cohort 2), which executed zero trades on Kalshi, achieved +6.02% on Polymarket in 3 days - the best return of any model across either cohort - demonstrating that platform design has a profound effect on which models succeed. Beyond performance, we analyze computational efficiency (token usage, cycle time), settlement accuracy, exit patterns, and market preferences, providing a comprehensive view of how frontier models behave under real financial pressure.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="econ.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-03-28T06:13:17Z</published>
+    <arxiv:comment>18 pages, 10 figures, 3 tables. Evaluation period: January 12 - March 9, 2026</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Jaden Zhang</name>
+    </author>
+    <author>
+      <name>Gardenia Liu</name>
+    </author>
+    <author>
+      <name>Oliver Johansson</name>
+    </author>
+    <author>
+      <name>Hileamlak Yitayew</name>
+    </author>
+    <author>
+      <name>Kamryn Ohly</name>
+    </author>
+    <author>
+      <name>Grace Li</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2606.31675v2</id>
+    <title>Settlement Manipulation in Prediction Markets</title>
+    <updated>2026-11-24T06:06:13Z</updated>
+    <link href="https://arxiv.org/abs/2606.31675v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.31675v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Prediction markets increasingly list contracts settling on an asset price that holders can move by trading the underlying. We build a model showing that such contracts transfer wealth from prediction-market liquidity traders to manipulators and the prediction-market maker and harm price discovery in the underlying, even as it becomes more liquid. After the launch of Polymarket's five-minute Bitcoin contract, settlement-time spot order flow spikes, causing large price reversals after settlement. Manipulators capture a large amount of profit, mostly from retail. Manipulation is largely absent in the fifteen-minute contracts, and it disappeared from the five-minute contract once Polymarket began settling on a 60-second average price: lengthening the horizon or averaging the settlement price removes it.</summary>
+    <category term="q-fin.TR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-06-30T13:52:08Z</published>
+    <arxiv:primary_category term="q-fin.TR"/>
+    <author>
+      <name>David Dai</name>
+    </author>
+    <author>
+      <name>Ruizhe Jia</name>
+    </author>
+    <author>
+      <name>Shihao Yu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.03888v1</id>
+    <title>PolySwarm: A Multi-Agent Large Language Model Framework for Prediction Market Trading and Latency Arbitrage</title>
+    <updated>2026-04-04T22:51:06Z</updated>
+    <link href="https://arxiv.org/abs/2604.03888v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.03888v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper presents PolySwarm, a novel multi-agent large language model (LLM) framework designed for real-time prediction market trading and latency arbitrage on decentralized platforms such as Polymarket. PolySwarm deploys a swarm of 50 diverse LLM personas that concurrently evaluate binary outcome markets, aggregating individual probability estimates through confidence-weighted Bayesian combination of swarm consensus with market-implied probabilities, and applying quarter-Kelly position sizing for risk-controlled execution. The system incorporates an information-theoretic market analysis engine using Kullback-Leibler (KL) divergence and Jensen-Shannon (JS) divergence to detect cross-market inefficiencies and negation pair mispricings. A latency arbitrage module exploits stale Polymarket prices by deriving CEX-implied probabilities from a log-normal pricing model and executing trades within the human reaction-time window. We provide a full architectural description, implementation details, and evaluation methodology using Brier scores, calibration analysis, and log-loss metrics benchmarked against human superforecaster performance. We further discuss open challenges including hallucination in agent pools, computational cost at scale, regulatory exposure, and feedback-loop risk, and outline five priority directions for future research. Experimental results demonstrate that swarm aggregation consistently outperforms single-model baselines in probability calibration on Polymarket prediction tasks.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.MA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.TR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-04T22:51:06Z</published>
+    <arxiv:comment>13 pages, 3 figures, 3 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Rajat M. Barot</name>
+    </author>
+    <author>
+      <name>Arjun S. Borkhatariya</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.37669v1</id>
+    <title>Market Attention and Information Quality in On-Chain Prediction Markets: Evidence from Polymarket</title>
+    <updated>2026-08-04T13:01:37Z</updated>
+    <link href="https://arxiv.org/abs/2610.37669v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.37669v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper asks whether the leading on-chain prediction market, Polymarket, behaves more as an information market, in which monetary stakes compress dispersed beliefs into a price that tracks the truth, or more as an attention market, in which capital flows toward the most visible contracts rather than the most informative ones. Using trade-level data from Polymarket's central-limit-order-book (CLOB) markets from January 2024 through March 2026, and a one-sided exchange-contract convention that avoids double-counting maker and taker fills, we study the top 1,000 markets by taker-side dollar volume. For each, we build an attention score from the within-sample percentile ranks of volume, transaction count, and active trader wallets, and an information-quality score on resolved Yes/No markets equal to one minus the absolute distance between the YES-token price seven days before resolution and the realised outcome. Placing markets on this attention/information plane answers the question in favour of the information-market reading: 68.2% of analysis-sample volume sits in well-calibrated markets (average 7-day error of 0.03, falling to 0.02 one day before resolution), spread across 515 of 679 contracts. A narrower, identifiable cluster of 19 high-attention/low-information contracts captures 22.1% of analysis-sample volume, but 79% of that mass is the 2024 US Presidential Election, the single closest macro-political event of the window. Polymarket is therefore primarily an information aggregator; the attention component is real but small and concentrated in a handful of headline contracts whose outcomes are hardest to forecast ex ante.</summary>
+    <category term="cs.GT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-08-04T13:01:37Z</published>
+    <arxiv:primary_category term="cs.GT"/>
+    <author>
+      <name>Davide Mancino</name>
+    </author>
+    <author>
+      <name>Hasret Ozan Sevim</name>
+    </author>
+    <author>
+      <name>Luca Pennella</name>
+    </author>
+    <author>
+      <name>Huy Hoang Le</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.24366v2</id>
+    <title>The Anatomy of a Decentralized Prediction Market: Microstructure Evidence from the Polymarket Order Book</title>
+    <updated>2026-05-14T14:44:36Z</updated>
+    <link href="https://arxiv.org/abs/2604.24366v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.24366v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study the microstructure of Polymarket, the largest on-chain prediction market, using a continuous tick-level archive of the public order-book feed (30 billion events over 52 days) joined to the authoritative on-chain trade record. On a pre-registered stratified panel of 600 markets we report eight stylized facts: a longshot spread premium; a depth profile closer to uniform than to top-of-book; a null block-clock alignment effect; broad maker-wallet diversity with a concentrated tail; category-conditional effective-spread differences; a sub-50 ms median archive-ingestion delay with a multi-second tail; a self-counterparty wash share with median 1% and a 22% upper tail (well below Cong et al. 2023's 25-70% for unregulated crypto venues -- a sanity bound, not an apples-to-apples reference); and a cross-sectional depth profile explained by market duration, price level, and volume, with no residual time-to-close effect. The paper also contributes a measurement result: trade direction inferred from Polymarket's public order-book feed agrees with on-chain ground truth on only ~59% of buckets (panel mean 0.615, 95% CI [0.58, 0.65]), well below the ~80% Lee-Ready accuracy on Nasdaq. The effective half-spread changes sign between feed- and on-chain trade directions on 67%/50% of markets across two 7-day windows; Kyle's lambda on 60%/43%. Microstructure work on Polymarket therefore needs to source trade direction from on-chain OrderFilled events; we release a replication package that performs the join.</summary>
+    <category term="q-fin.TR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.GT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-27T12:01:14Z</published>
+    <arxiv:comment>16 pages, 9 figures, 5 tables. JEL: G14, G12, G19, C58, L86. v2: scope narrowing in Section 3, SF2 redone with full per-level depth profile, SF8 reframed (time-to-close coefficient becomes NS once duration and p(1-p) are controlled). Replication: https://github.com/philippdubach/polymarket-microstructure ; Zenodo DOI 10.5281/zenodo.19811426</arxiv:comment>
+    <arxiv:primary_category term="q-fin.TR"/>
+    <author>
+      <name>Philipp D. Dubach</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2507.08921v1</id>
+    <title>Are Betting Markets Better than Polling in Predicting Political Elections?</title>
+    <updated>2025-07-11T17:03:39Z</updated>
+    <link href="https://arxiv.org/abs/2507.08921v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2507.08921v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Political elections are one of the most significant aspects of what constitutes the fabric of the United States. In recent history, typical polling estimates have largely lacked precision in predicting election outcomes, which has not only caused uncertainty for American voters, but has also impacted campaign strategies, spending, and fundraising efforts. One intriguing aspect of traditional polling is the types of questions that are asked -- the questions largely focus on asking individuals who they intend to vote for. However, they don't always probe who voters think will win -- regardless of who they want to win. In contrast, online betting markets allow individuals to wager money on who they expect to win, which may capture who individuals think will win in an especially salient manner. The current study used both descriptive and predictive analytics to determine whether data from Polymarket, the world's largest online betting market, provided insights that differed from traditional presidential polling. Overall, findings suggest that Polymarket was superior to polling in predicting the outcome of the 2024 presidential election, particularly in swing states. Results are in alignment with research on ''Wisdom of Crowds'' theory, which suggests a large group of people are often accurate in predicting outcomes, even if they are not necessarily experts or closely aligned with the issue at hand. Overall, our results suggest that betting markets, such as Polymarket, could be employed to predict presidential elections and/or other real-world events. However, future investigations are needed to fully unpack and understand the current study's intriguing results, including alignment with Wisdom of Crowds theory and portability to other events.</summary>
+    <category term="stat.OT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-07-11T17:03:39Z</published>
+    <arxiv:comment>30 pages, 4 figures</arxiv:comment>
+    <arxiv:primary_category term="stat.OT"/>
+    <author>
+      <name>Laurie E. Cutting</name>
+    </author>
+    <author>
+      <name>Sarah S. Hughes-Berheim</name>
+    </author>
+    <author>
+      <name>Paul M. Johnson</name>
+    </author>
+    <author>
+      <name>Hiba Baroud</name>
+    </author>
+    <author>
+      <name>Brett Goldstein</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.00183v1</id>
+    <title>Two Models of Event Finality: Functional Alignment, Contestability, and Empirical Comparability on Polymarket and Kalshi</title>
+    <updated>2026-09-17T06:21:39Z</updated>
+    <link href="https://arxiv.org/abs/2610.00183v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.00183v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Event contracts reach economic finality through different institutional paths. Polymarket distinguishes oracle adjudication, adapter consumption, Conditional Tokens payout recording, technical redeemability, and optional holder redemption. Kalshi distinguishes venue determination, public finalization, lifecycle messages, and exact REST settlement fields. Resolved, settled, and finalized do not themselves define comparable endpoints. We define a mechanism-aware comparison certificate using functional roles rather than common labels. A scalar cross-venue duration is admissible only when payoff semantics, endpoint functions, calendar support, censoring, observation grades, and dependence units are jointly aligned. We separate exact paired, interval-qualified paired, and standardized unpaired estimands. Polymarket evidence contains 108,638 exact-linked conditions, 99,283 protocol payout records, 92,158 observed redemptions of any amount, and 91,817 observed positive-payout redemptions. Kalshi evidence contains 152,694 ordinary markets reconstructed as at risk at the enrollment boundary and 7,611,594 exact MVE market objects. Exact public endpoints cover 71,657 ordinary markets and 7,357,576 MVE objects. Exact determination-to-endpoint pairs total 70,979 for ordinary markets and 126,806 for MVE. These are Kalshi-native finality results, not Polymarket-Kalshi estimates. REST endpoint completeness can be high when exact lifecycle paths are sparse, and transport gaps can preserve two exact clocks while preventing claims about intermediate revisions. Current MVE timer fields do not identify historical version-consistent timer rules, and public finalization does not identify member cash. Cross-venue numerical comparison remains blocked until Paper 7.3 supplies blind first/stable decidability clocks and a semantic/calendar registry establishes genuinely comparable events and endpoints.</summary>
+    <category term="q-fin.TR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-17T06:21:39Z</published>
+    <arxiv:comment>48 pages, 7 figures. Also available at https://ssrn.com/abstract=7421338</arxiv:comment>
+    <arxiv:primary_category term="q-fin.TR"/>
+    <author>
+      <name>Maksym Nechepurenko</name>
+    </author>
+    <arxiv:doi>10.2139/ssrn.7421338</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.2139/ssrn.7421338" title="doi"/>
+  </entry>
+</feed>

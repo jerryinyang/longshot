@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/E8cGDGaglJXmimDR0GA4yYTbBS4</id>
+  <title>arXiv Query: search_query=&amp;id_list=2610.23517&amp;start=0&amp;max_results=10</title>
+  <updated>2026-12-03T12:01:34Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=10&amp;id_list=2610.23517" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2610.23517v4</id>
+    <title>Combinatorial Arbitrage in Prediction Markets</title>
+    <updated>2026-10-25T22:55:00Z</updated>
+    <link href="https://arxiv.org/abs/2610.23517v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.23517v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We develop a framework to identify and quantify arbitrage across logically related prediction-market contracts. We prove that prices outside the convex hull of admissible payoff vectors admit arbitrage and identify optimal arbitrage portfolios through integer programming. Using venue metadata and semantic analysis of resolution criteria, we recover 1.9 million logical relations and compile them into constraint systems covering more than 255,000 contracts. We replay full-depth Polymarket order books to simulate an arbitrageur executing these portfolios against resting orders. Among settled portfolios, an ideal arbitrageur that takes the full displayed depth of every opportunity and reuses its capital at resolution earns a risk-free return of 3.5% a week after spreads and fees. We find that arbitrage opportunities persist longer and attract less observed participation where relation discovery and execution are more costly.</summary>
+    <category term="q-fin.TR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.CP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-16T14:22:23Z</published>
+    <arxiv:comment>47 pages, 10 figures, 10 tables</arxiv:comment>
+    <arxiv:primary_category term="q-fin.TR"/>
+    <author>
+      <name>Hongjian Shi</name>
+    </author>
+    <author>
+      <name>Daojing Zhai</name>
+    </author>
+  </entry>
+</feed>

@@ -1,0 +1,230 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/qY0oQBA2E3gYUT5FndBIxh25/4c</id>
+  <title>arXiv Query: search_query=abs:"prediction market" AND abs:oracle&amp;id_list=&amp;start=0&amp;max_results=10</title>
+  <updated>2026-12-03T11:59:39Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=abs:%22prediction+market%22+AND+abs:oracle&amp;start=0&amp;max_results=10&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>11</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2307.08768v4</id>
+    <title>Decentralized Prediction Markets and Sports Books</title>
+    <updated>2025-01-08T19:58:15Z</updated>
+    <link href="https://arxiv.org/abs/2307.08768v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2307.08768v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Prediction markets allow traders to bet on potential future outcomes. These markets exist for weather, political, sports, and economic forecasting. Within this work we consider a decentralized framework for prediction markets using automated market makers (AMMs). Specifically, we construct a liquidity-based AMM structure for prediction markets that, under reasonable axioms on the underlying utility function, satisfy meaningful financial properties on the cost of betting and the resulting pricing oracle. Importantly, we study how liquidity can be pooled or withdrawn from the AMM and the resulting implications to the market behavior. In considering this decentralized framework, we additionally propose financially meaningful fees that can be collected for trading to compensate the liquidity providers for their vital market function.</summary>
+    <category term="q-fin.MF" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.TR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-07-17T18:29:01Z</published>
+    <arxiv:primary_category term="q-fin.MF"/>
+    <author>
+      <name>Hamed Amini</name>
+    </author>
+    <author>
+      <name>Maxim Bichuch</name>
+    </author>
+    <author>
+      <name>Zachary Feinstein</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.20421v2</id>
+    <title>Unlocking the Forecasting Economy: A Suite of Datasets for the Full Lifecycle of Prediction Market: [Experiments \&amp; Analysis]</title>
+    <updated>2026-09-25T15:05:37Z</updated>
+    <link href="https://arxiv.org/abs/2604.20421v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.20421v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Prediction markets are markets for trading claims on universal future events (e.g., presidential elections). Fueled by a meteoric surge with over \$50 billion trading volume, they have emerged as a promising forecasting mechanism, where their prices provide continuously updated signals of collective beliefs. In decentralized platforms (e.g., Polymarket), the prediction market lifecycle include six stages: market creation, token registration, trading, oracle interaction, dispute, and final settlement. However, comprehensively tracking this complete pipeline remains a major challenge, as the underlying data are severely fragmented across heterogeneous on-chain smart contracts and off-chain sources. To fill this critical gap, we present the first continuously synchronized dataset suite for the full-lifecycle of decentralized prediction markets. To achieve large-scale cross-source integration, incomplete linkage, and continuous synchronization, we build a unified relational data system that integrates three canonical layers: i) market metadata, ii) fill-level trading records, iii) oracle-resolution events, through identifier resolution, on-chain recovery, and incremental updates. The resulting dataset spans from October 2020 to update-to-date and comprise more than 3.29 million market records, over 1.90 billion order execution records, and nearly 21 million oracle events. We describe the data model, collection pipeline, and consistency mechanisms that make the datasets reproducible and extensible. We further demonstrate its utility for multiple communities through NBA outcome calibration for sport traders, CPI expectation reconstruction for economists, and oracle-risk analysis for blockchain researchers. A public website with dataset access, interactive visualizations, and lightweight LLM-assisted exploration tools are publicly available at https://www.polymonitor.club.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-22T10:39:47Z</published>
+    <arxiv:comment>Project page: https://www.polymonitor.club/</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Huaiyu Jia</name>
+    </author>
+    <author>
+      <name>Luofeng Zhou</name>
+    </author>
+    <author>
+      <name>Wentao Zhang</name>
+    </author>
+    <author>
+      <name>Lin William Cong</name>
+    </author>
+    <author>
+      <name>Siguang Li</name>
+    </author>
+    <author>
+      <name>Shuo Sun</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2602.09822v1</id>
+    <title>From Multi-sig to DLCs: Modern Oracle Designs on Bitcoin</title>
+    <updated>2026-02-10T14:31:03Z</updated>
+    <link href="https://arxiv.org/abs/2602.09822v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.09822v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Unlike Ethereum, which was conceived as a general-purpose smart-contract platform, Bitcoin was designed primarily as a transaction ledger for its native currency, which limits programmability for conditional applications. This constraint is particularly evident when considering oracles, mechanisms that enable Bitcoin contracts to depend on exogenous events. This paper investigates whether new oracle designs have emerged for Bitcoin Layer 1 since the 2015 transition to the Ethereum smart contracts era and whether subsequent Bitcoin improvement proposals have expanded oracles' implementability. Using Scopus and Web of Science searches, complemented by Google Scholar to capture protocol proposals, we observe that the indexed academic coverage remains limited, and many contributions circulate outside journal venues. Within the retrieved corpus, the main post-2015 shift is from multisig-style, which envisioned oracles as co-signers, toward attestation-based designs, mainly represented by Discreet Log Contracts (DLCs), which show stronger Bitcoin community compliance, tool support, and evidence of practical implementations in real-world scenarios such as betting and prediction-market mechanisms.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-02-10T14:31:03Z</published>
+    <arxiv:comment>Not peer reviewed</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Giulio Caldarelli</name>
+    </author>
+    <arxiv:doi>10.3389/fbloc.2026.1903194</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.3389/fbloc.2026.1903194" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1606.02825v2</id>
+    <title>Arbitrage-Free Combinatorial Market Making via Integer Programming</title>
+    <updated>2016-06-10T13:48:30Z</updated>
+    <link href="https://arxiv.org/abs/1606.02825v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1606.02825v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present a new combinatorial market maker that operates arbitrage-free combinatorial prediction markets specified by integer programs. Although the problem of arbitrage-free pricing, while maintaining a bound on the subsidy provided by the market maker, is #P-hard in the worst case, we posit that the typical case might be amenable to modern integer programming (IP) solvers. At the crux of our method is the Frank-Wolfe (conditional gradient) algorithm which is used to implement a Bregman projection aligned with the market maker's cost function, using an IP solver as an oracle. We demonstrate the tractability and improved accuracy of our approach on real-world prediction market data from combinatorial bets placed on the 2010 NCAA Men's Division I Basketball Tournament, where the outcome space is of size 2^63. To our knowledge, this is the first implementation and empirical evaluation of an arbitrage-free combinatorial prediction market on this scale.</summary>
+    <category term="cs.GT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-06-09T04:59:50Z</published>
+    <arxiv:primary_category term="cs.GT"/>
+    <author>
+      <name>Christian Kroer</name>
+    </author>
+    <author>
+      <name>Miroslav Dudík</name>
+    </author>
+    <author>
+      <name>Sébastien Lahaie</name>
+    </author>
+    <author>
+      <name>Sivaraman Balakrishnan</name>
+    </author>
+    <arxiv:doi>10.1145/2940716.2940767</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/2940716.2940767" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1501.01042v3</id>
+    <title>Augur: a decentralized oracle and prediction market platform</title>
+    <updated>2020-11-30T22:13:15Z</updated>
+    <link href="https://arxiv.org/abs/1501.01042v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1501.01042v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Augur is a trustless, decentralized oracle and platform for prediction markets. The outcomes of Augur's prediction markets are chosen by users that hold Augur's native Reputation token, who stake their tokens on the actual observed outcome and, in return, receive settlement fees from the markets. Augur's incentive structure is designed to ensure that honest, accurate reporting of outcomes is always the most profitable option for Reputation token holders. Token holders can post progressively-larger Reputation bonds to dispute proposed market outcomes. If the size of these bonds reaches a certain threshold, Reputation splits into multiple versions, one for each possible outcome of the disputed market; token holders must then exchange their Reputation tokens for one of these versions. Versions of Reputation which do not correspond to the real-world outcome will become worthless, as no one will participate in prediction markets unless they are confident that the markets will resolve correctly. Therefore, token holders will select the only version of Reputation which they know will continue to have value: the version that corresponds to reality.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2015-01-05T23:56:17Z</published>
+    <arxiv:comment>16 pages, 2 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Jack Peterson</name>
+    </author>
+    <author>
+      <name>Joseph Krug</name>
+    </author>
+    <author>
+      <name>Micah Zoltu</name>
+    </author>
+    <author>
+      <name>Austin K. Williams</name>
+    </author>
+    <author>
+      <name>Stephanie Alexander</name>
+    </author>
+    <arxiv:doi>10.13140/2.1.1431.4563</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.13140/2.1.1431.4563" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.30802v1</id>
+    <title>Design and Evaluation of Multi-Agent AI Oracle Systems for Prediction Market Resolution</title>
+    <updated>2026-05-29T03:44:19Z</updated>
+    <link href="https://arxiv.org/abs/2605.30802v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.30802v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Prediction markets aggregate collective intelligence to forecast uncertain events, but their utility depends on reliable outcome resolution. Existing oracle systems tradeoff fast but brittle automation against accurate but costly human arbitration. Single-LLM oracles achieve meaningful accuracy but inherit all failure modes of their underlying model with no self-correction mechanism. We evaluate whether multi-agent LLM architectures can improve oracle resolution accuracy over single-model baselines. We compare independent aggregation and deliberative consensus against single-LLM baselines (GPT-5 Nano, DeepSeek V3, and Llama-3.3-70B) on 1,189 resolved prediction market questions from KalshiBench. All agents share a common evidence layer through Exa, with retrieval filtered by publication date to isolate reasoning from retrieval quality. Independent aggregation with confidence-weighted voting achieves the highest accuracy at 83.43 percent, outperforming the best individual model by 1.01 percentage points. Deliberative consensus degrades accuracy to approximately 76 percent, below every single-model baseline, attributed to error propagation during debate where confidently wrong models flip correct ones. Error correlations across models (0.529-0.689) explain why aggregation gains fall short of the theoretical Condorcet ceiling, placing a fundamental limit on ensemble approaches. Many questions resist correction by any multi-agent architecture, motivating escalation to human arbitration. We propose routing criteria for hybrid AI-human oracle systems: auto-resolving only unanimous, high-confidence questions yields 97.87 percent accuracy on 47 percent of the dataset, with inter-agent disagreement flagging the remainder for human review.</summary>
+    <category term="cs.MA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-29T03:44:19Z</published>
+    <arxiv:comment>34 pages, 11 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.MA"/>
+    <author>
+      <name>Tarun Kota</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.31431v1</id>
+    <title>When Certainty Is Not Worth It: Capital Lock-Up and Settlement Discounting in Prediction Markets</title>
+    <updated>2026-05-29T15:27:12Z</updated>
+    <link href="https://arxiv.org/abs/2605.31431v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.31431v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Collateralized prediction markets are contingent-claim markets in which economic uncertainty can disappear before winning claims become redeemable. This paper studies the pricing effect of that delay. When collateral remains locked until oracle settlement, a near-certain dollar is a delayed dollar, so prices embed a maturity-dependent settlement discount in addition to beliefs about outcomes. We recover an implied settlement-discount term structure from persistent near-certain contracts using realized settlement times and summarize it as an annualized settlement wedge (ASW). The recovered wedges are positive, maturity-dependent, and time-varying. Adjusting pricesby these curves reduces the near-certainty horizon gradient by roughly 48-88%, indicating that much of the raw maturity pattern reflects priced settlement frictions rather than forecast error alone. Market architecture changes the wedge: negRisk conversion compresses discounts by recycling part of the position into synthetic collateral, while yield-bearing collateral flattens the term structure by reducing the opportunity cost of lock-up. The results show that pricing quality in prediction markets is endogenous to settlement mechanics, collateral productivity, and capital-recycling design. Prediction-market prices therefore aggregate information through a financial infrastructure whose funding conditions are measurable and economically important.</summary>
+    <category term="cs.CE" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-29T15:27:12Z</published>
+    <arxiv:primary_category term="cs.CE"/>
+    <author>
+      <name>Jonas Gebele</name>
+    </author>
+    <author>
+      <name>Florian Matthes</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.15368v1</id>
+    <title>Resolution Is Not Settlement, Part I: Oracle Adjudication and Semantic Governance on Polymarket</title>
+    <updated>2026-09-14T10:55:20Z</updated>
+    <link href="https://arxiv.org/abs/2609.15368v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.15368v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Prediction-market resolution is often reduced to a terminal outcome and one timestamp. That representation is inadequate for leveraged event claims because rule versioning, request creation, proposal, dispute, reset, Oracle finality, and adapter terminality are distinct states with different observation precision and balance-sheet consequences. We reconstruct those states for Polymarket using Oracle request generations as the unit of adjudication.
+  The population is frozen at Polygon block 79,721,080 and contains 185,550 initialized adapter-question instances and 350,703 decoded adapter logs. Exact requester-filtered extraction yields 504,332 decoded Oracle lifecycle events: 184,148 request creations, 159,447 proposals, 1,604 disputes, and 159,133 settlements. The accounting closes as 182,671 questions with at least one request plus 1,477 successor generations. Immutable chain identity and deployed request semantics provide exact linkage; unfinished histories remain right-censored.
+  Request age is not semantic resolution age. Median request-to-first-proposal time is 182 seconds on the legacy route but 176,388-744,151 seconds on modern routes; post-reset successor proposals arrive within 300-2,909 seconds at the median. This descriptive contrast does not establish causal efficiency. Exact stable-ID metadata linkage recovers 104,032 of 185,550 questions (56.07%), leaves 81,518 unmatched, and produces no ambiguous exact match. External-source publication and contractual-decidability clocks remain unmeasured population-wide and are not replaced by mechanism timestamps.
+  The results establish an event-sourced account of Oracle adjudication, semantic governance, and adapter terminality. Companion Part II reconstructs Conditional Tokens payout recording and observed redemption, preserving the boundary between adjudication, protocol settlement, and holder realization.</summary>
+    <category term="q-fin.TR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-14T10:55:20Z</published>
+    <arxiv:comment>41 pages, 4 figures. Part I of two. SSRN: https://ssrn.com/abstract=7344079</arxiv:comment>
+    <arxiv:primary_category term="q-fin.TR"/>
+    <author>
+      <name>Maksym Nechepurenko</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2606.15448v1</id>
+    <title>EventConnector: Mining Social Event Relations through Temporal Graphs</title>
+    <updated>2026-06-13T19:44:57Z</updated>
+    <link href="https://arxiv.org/abs/2606.15448v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.15448v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Understanding and retrieving related real-world events based on their temporal dynamics is a fundamental challenge in time-sensitive applications such as forecasting, information retrieval, and social analysis. Existing methods often rely on semantic similarity or global time-series alignment, which overlook the transient and directional dependencies that frequently underlie real-world correlations. In this work, we introduce \textit{EventConnector}, a framework that constructs a temporal event graph capturing localized co-fluctuations and lead-lag relationships between events through their time-series trajectories. We further propose \textbf{EC-Fusion}, an adaptive retrieval mechanism that fuses EventConnector's graph-based scores with a complementary Granger-causal signal via a graph-quality-aware mixing weight. Across two real-world prediction market benchmarks (Polymarket and Kalshi) and nine forecasting architectures evaluated over three random seeds, EC-Fusion is the best non-oracle retrieval method on $17/18$ model--dataset cells, reducing RMSE by $6.87\%$ on average (up to $10.86\%$) over the strongest comparable retrieval baseline, with statistical significance at $p &lt; 0.01$ after Holm--Bonferroni correction. These results highlight the effectiveness of temporally grounded graph modeling, augmented with causal-signal fusion, in capturing latent event relationships beyond what semantic similarity or traditional alignment techniques can offer.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-06-13T19:44:57Z</published>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Zijie Lei</name>
+    </author>
+    <author>
+      <name>Haofei Yu</name>
+    </author>
+    <author>
+      <name>Ge Liu</name>
+    </author>
+    <author>
+      <name>Jiaxuan You</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2510.12952v1</id>
+    <title>Efficiency of Constant Log Utility Market Makers</title>
+    <updated>2025-10-14T19:56:23Z</updated>
+    <link href="https://arxiv.org/abs/2510.12952v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.12952v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Automated Market Makers (AMMs) are used to provide liquidity for combinatorial prediction markets that would otherwise be too thinly traded. They offer both buy and sell prices for any of the doubly exponential many possible securities that the market can offer. The problem of setting those prices is known to be #P-hard for the original and most well-known AMM, the logarithmic market scoring rule (LMSR) market maker [Chen et al., 2008]. We focus on another natural AMM, the Constant Log Utility Market Maker (CLUM). Unlike LMSR, whose worst-case loss bound grows with the number of outcomes, CLUM has constant worst-case loss, allowing the market to add outcomes on the fly and even operate over countably infinite many outcomes, among other features. Simpler versions of CLUM underpin several Decentralized Finance (DeFi) mechanisms including the Uniswap protocol that handles billions of dollars of cryptocurrency trades daily. We first establish the computational complexity of the problem: we prove that pricing securities is #P-hard for CLUM, via a reduction from the model counting 2-SAT problem. In order to make CLUM more practically viable, we propose an approximation algorithm for pricing securities that works with high probability. This algorithm assumes access to an oracle capable of determining the maximum shares purchased of any one outcome and the total number of outcomes that has that maximum amount purchased. We then show that this oracle can be implemented in polynomial time when restricted to interval securities, which are used in designing financial options.</summary>
+    <category term="cs.GT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-10-14T19:56:23Z</published>
+    <arxiv:primary_category term="cs.GT"/>
+    <author>
+      <name>Maneesha Papireddygari</name>
+    </author>
+    <author>
+      <name>Xintong Wang</name>
+    </author>
+    <author>
+      <name>Bo Waggoner</name>
+    </author>
+    <author>
+      <name>David M. Pennock</name>
+    </author>
+  </entry>
+</feed>

@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/DKBA6GAtXasQTSeqg3ozuhMJSQk</id>
+  <title>arXiv Query: search_query=abs:"governance attack" AND abs:oracle&amp;id_list=&amp;start=0&amp;max_results=10</title>
+  <updated>2026-12-03T12:10:01Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=abs:%22governance+attack%22+AND+abs:oracle&amp;start=0&amp;max_results=10&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2609.37457v1</id>
+    <title>VeriWeave Govern: Evidence-Gated Deterministic Runtime Governance for Enterprise AI Agents</title>
+    <updated>2026-09-26T20:15:54Z</updated>
+    <link href="https://arxiv.org/abs/2609.37457v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.37457v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Enterprise artificial-intelligence agents increasingly call tools, modify infrastructure, and process protected data, creating a need to separate action generation from action authorization. This article presents VeriWeave Govern, a deterministic runtime governance layer that evaluates structured agent actions against versioned policies, validates typed evidence, applies fixed deny &gt; review &gt; allow precedence, routes consequential actions to accountable human review, and records replayable tamper-evident audit state. GovernBench evaluates the design over 30 independent seeds and 60,000 oracle-labelled cases spanning five enterprise domains, adversarial evidence, out-of-distribution actions, and temporal policy evolution. VeriWeave achieves 0.9888 mean accuracy, 0.9836 macro-F1, zero observed aggregate false allows, and zero observed Governance Attack Success Rate on the evaluated cases. Six ablations show that evidence gating, deny precedence, out-of-distribution fail-safe behavior, human review, contradiction handling, and temporal replay contribute complementary safety. The deployed API additionally passes 12/12 end-to-end scenarios and a 40,040-request concurrency matrix with zero failures. A separate 150-case EU/Austria regulation-grounded evaluation uses frozen predictions and two independent blinded human annotators, who agree on all decisions. On this set, deterministic engines remain conservative, while a Gemma 4 31B comparator aligns more closely with the human consensus. The results expose a measurable safety--utility trade-off and motivate evidence-aware, replayable governance as an independent control plane for enterprise agent execution.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CY" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.MA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-26T20:15:54Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Kabeh Mohsenzadegan</name>
+    </author>
+    <author>
+      <name>Vahid Tavakkoli</name>
+    </author>
+    <author>
+      <name>Kyandoghere Kyamakya</name>
+    </author>
+  </entry>
+</feed>

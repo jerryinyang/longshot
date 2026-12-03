@@ -1,0 +1,2 @@
+events_with_tape=3461
+share_of_bid_side_taker_volume_via_NO_buys=0.7984

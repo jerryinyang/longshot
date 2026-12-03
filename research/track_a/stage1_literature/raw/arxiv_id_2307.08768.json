@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/ccwliB7p9A8X7VM/Ktv1uko6UrA</id>
+  <title>arXiv Query: search_query=&amp;id_list=2307.08768&amp;start=0&amp;max_results=10</title>
+  <updated>2026-12-03T12:01:55Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=10&amp;id_list=2307.08768" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2307.08768v4</id>
+    <title>Decentralized Prediction Markets and Sports Books</title>
+    <updated>2025-01-08T19:58:15Z</updated>
+    <link href="https://arxiv.org/abs/2307.08768v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2307.08768v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Prediction markets allow traders to bet on potential future outcomes. These markets exist for weather, political, sports, and economic forecasting. Within this work we consider a decentralized framework for prediction markets using automated market makers (AMMs). Specifically, we construct a liquidity-based AMM structure for prediction markets that, under reasonable axioms on the underlying utility function, satisfy meaningful financial properties on the cost of betting and the resulting pricing oracle. Importantly, we study how liquidity can be pooled or withdrawn from the AMM and the resulting implications to the market behavior. In considering this decentralized framework, we additionally propose financially meaningful fees that can be collected for trading to compensate the liquidity providers for their vital market function.</summary>
+    <category term="q-fin.MF" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.TR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-07-17T18:29:01Z</published>
+    <arxiv:primary_category term="q-fin.MF"/>
+    <author>
+      <name>Hamed Amini</name>
+    </author>
+    <author>
+      <name>Maxim Bichuch</name>
+    </author>
+    <author>
+      <name>Zachary Feinstein</name>
+    </author>
+  </entry>
+</feed>

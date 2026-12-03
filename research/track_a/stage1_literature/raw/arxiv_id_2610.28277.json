@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/9bn39LN3HByEGVjFCRgUmfjZPO4</id>
+  <title>arXiv Query: search_query=&amp;id_list=2610.28277&amp;start=0&amp;max_results=10</title>
+  <updated>2026-12-03T12:01:51Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=10&amp;id_list=2610.28277" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2610.28277v1</id>
+    <title>Diversity, Efficiency, and Incentives in Political Prediction Markets</title>
+    <updated>2026-10-20T14:31:01Z</updated>
+    <link href="https://arxiv.org/abs/2610.28277v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.28277v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Critics of political prediction markets argue that prices are biased because traders are not representative of voters. We test this claim by analyzing data from political betting markets spanning more than 100 years. Our analysis yields two main findings: (1) Acros markets, traders were not representative of the voters. (2) Prices were not biased by political preferences of participants. For the 2024 election, we analyzed anonymized data from Kalshi, a CFTC-regulated exchange, the largest regulated political prediction market in the U.S. Kalshi's traders were 86% male and half were under 30. In its first month of listing election contracts, Kalshi's prices were more accurate than every poll-based forecast in the national race, the seven battleground states, and nineteen Senate races, and no poll-based forecast would have been profitable to trade against them in any group of presidential contests. Its volume came from areas that voted 28% Republican, while 60% of volume went to Republican positions. Traders with a single trade placed 73% of their volume on Harris. The association between a trader's location and the direction of positions declines with trading activity and is zero among active traders, who account for most of the volume. Prices can be accurate with unrepresentative traders when the forecasts of profit-motivated traders do not depend on their demographics. Two other markets corroborate our findings. In New York's 1900 market, bettors were older than the population and drawn from finance. On PredictIt in 2016, which limited each trader to $850 per contract, positions followed registered party more closely, as our theory predicts when market restrictions do not allow profit-motivated traders to set the price. Prediction market efficiency is driven by financial incentives over demographic representativeness.</summary>
+    <category term="stat.AP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-20T14:31:01Z</published>
+    <arxiv:comment>71 pages, 11 figures</arxiv:comment>
+    <arxiv:primary_category term="stat.AP"/>
+    <author>
+      <name>Harry Crane</name>
+    </author>
+    <author>
+      <name>Koleman Strumpf</name>
+    </author>
+  </entry>
+</feed>

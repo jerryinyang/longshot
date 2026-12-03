@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/2R9N8Jqhyt1oGaqCei/6cnflx/I</id>
+  <title>arXiv Query: search_query=&amp;id_list=2607.18299&amp;start=0&amp;max_results=10</title>
+  <updated>2026-12-03T12:01:30Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=10&amp;id_list=2607.18299" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2607.18299v3</id>
+    <title>LOPMM: A Low-Order Parlay Market Maker</title>
+    <updated>2026-10-05T23:34:21Z</updated>
+    <link href="https://arxiv.org/abs/2607.18299v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.18299v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Parlays - joint contracts on the simultaneous resolution of several events - are among the most heavily traded products in betting markets, but prediction markets have struggled to offer them natively. The family of parlays over $M$ binary events is exponentially large, and the mechanisms that could price it either cannot be computed at that scale or need to pay for the same information multiple times. We start from an empirical observation that reframes the obstacle. On Kalshi order flow, most of the trades are placed on low-order parlays. For example, on Kalshi 7 days of traded parlay data, $87.03\%$ of the trades have at most 13 legs and $95.13\%$ have at most 20, with trade counts bounded by geometrical decay in increasing leg numbers. Given this concentration, and the structural correlation between parlays that share legs, current designs waste most of either their computation or their subsidy.
+  We propose Low-Order Parlay Market Maker (LOPMM), which keeps a separate book for each combination of legs to stay tractable, then shares information from lower-order parlays into the higher-order ones containing them to reduce the market maker's loss. We formalize the observed concentration as a low-order flow condition. Empirically, LOPMM substantially reduces the cost of supporting parlay trading. On synthetic low-order flow, its losses remain close to that of running the base markets alone. On a replay of 83 Kalshi NBA games, independent parlay books lose \$174,050 in aggregate while LOPMM earns \$31 under the same liquidity parameter. Its computational cost depends on the order (m) of the requested parlay rather than the number (M) of base events, requiring $Θ(4^m)$ work per quote and $Θ(5^m)$ per full trade. We complement these empirical results with theoretical guarantees ...</summary>
+    <category term="cs.GT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-07-13T19:18:37Z</published>
+    <arxiv:primary_category term="cs.GT"/>
+    <author>
+      <name>Niusha Moshrefi</name>
+    </author>
+    <author>
+      <name>Ranvir Rana</name>
+    </author>
+    <author>
+      <name>Pramod Viswanath</name>
+    </author>
+  </entry>
+</feed>

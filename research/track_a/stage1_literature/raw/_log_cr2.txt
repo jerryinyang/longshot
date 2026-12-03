@@ -1,0 +1,95 @@
+== Thorp Optimal gambling systems for favorable games Review of the International Statistical Institute
+   1969 | Optimal Gambling Systems for Favorable Games | E. O. Thorp | Revue de l'Institut International de Statistique / Review of the International Statistical Institute | doi:10.2307/1402118 | type=journal-article
+   1962 | OPTIMAL GAMBLING SYSTEMS FOR FAVORABLE GAMES | L. Breiman |  | doi:10.21236/ad0402290 | type=report
+   2011 | OPTIMAL GAMBLING SYSTEMS FOR FAVORABLE GAMES | E. O. Thorp | World Scientific Handbook in Financial Economics Series | doi:10.1142/9789814293501_0006 | type=book-chapter
+   2011 | OPTIMAL GAMBLING SYSTEMS FOR FAVORABLE GAMES | L. BREIMAN | World Scientific Handbook in Financial Economics Series | doi:10.1142/9789814293501_0005 | type=book-chapter
+== Breiman Optimal gambling systems for favorable games
+   1962 | OPTIMAL GAMBLING SYSTEMS FOR FAVORABLE GAMES | L. Breiman |  | doi:10.21236/ad0402290 | type=report
+   2011 | OPTIMAL GAMBLING SYSTEMS FOR FAVORABLE GAMES | L. BREIMAN | World Scientific Handbook in Financial Economics Series | doi:10.1142/9789814293501_0005 | type=book-chapter
+   2011 | OPTIMAL GAMBLING SYSTEMS FOR FAVORABLE GAMES | E. O. Thorp | World Scientific Handbook in Financial Economics Series | doi:10.1142/9789814293501_0006 | type=book-chapter
+   1969 | Optimal Gambling Systems for Favorable Games | E. O. Thorp | Revue de l'Institut International de Statistique / Review of the International Statistical Institute | doi:10.2307/1402118 | type=journal-article
+== Samuelson fallacy of maximizing the geometric mean in long sequences of investing or gambling
+   1971 | The “Fallacy” of Maximizing the Geometric Mean in Long Sequences of Investing or Gambling | Paul A. Samuelson | Proceedings of the National Academy of Sciences | doi:10.1073/pnas.68.10.2493 | type=journal-article
+   2011 | The “Fallacy” of Maximizing the Geometric Mean in Long Sequences of Investing or Gambling | Paul A. Samuelson | World Scientific Handbook in Financial Economics Series | doi:10.1142/9789814293501_0033 | type=book-chapter
+   2013 | Geometric Mean Maximization:<i>Expected, Observed,</i><i>and Simulated Performance</i> | Rafael De Santiago; Javier Estrada | The Journal of Investing | doi:10.3905/joi.2013.2013.1.028 | type=journal-article
+   2012 | Commodities for the Long Run |  | Commodity Investing | doi:10.1002/9781119201397.ch3 | type=other
+== Samuelson Why we should not make mean log of wealth big though years to act are long
+   1979 | Why we should not make mean log of wealth big though years to act are long | Paul A. Samuelson | Journal of Banking &amp; Finance | doi:10.1016/0378-4266(79)90023-2 | type=journal-article
+   2011 | Why We Should Not Make Mean Log of Wealth Big Though Years to Act Are Long | Paul A. Samuelson | World Scientific Handbook in Financial Economics Series | doi:10.1142/9789814293501_0034 | type=book-chapter
+   2025 | Rising Wealth Inequality: Why We Should Care | Alan Reynolds |  | doi:10.2139/ssrn.5201880 | type=posted-content
+   2026 | History: Why I’m Still Keen Even Though You’re So Mean | Aroha Harris | We Are What We Write | doi:10.7810/9781991301840_14 | type=book-chapter
+== Rotando Thorp The Kelly criterion and the stock market
+   1992 | The Kelly Criterion and the Stock Market | Louis M. Rotando; Edward O. Thorp | The American Mathematical Monthly | doi:10.1080/00029890.1992.11995955 | type=journal-article
+   2008 | The kelly criterion in blackjack sports betting, and the stock market | Edward O. Thorp | Handbook of Asset and Liability Management | doi:10.1016/b978-044453248-0.50015-0 | type=book-chapter
+   2011 | The Kelly Criterion in Blackjack Sports Betting, and the Stock Market | Edward O. Thorp | World Scientific Handbook in Financial Economics Series | doi:10.1142/9789814293501_0054 | type=book-chapter
+   2006 | Chapter 9 The Kelly Criterion in Blackjack Sports Betting, and the Stock Market | Edward O. Thorp | Handbook of Asset and Liability Management | doi:10.1016/s1872-0978(06)01009-x | type=book-chapter
+== MacLean Ziemba Blazenko Growth versus security in dynamic investment analysis
+   1992 | Growth Versus Security in Dynamic Investment Analysis | L. C. MacLean; W. T. Ziemba; G. Blazenko | Management Science | doi:10.1287/mnsc.38.11.1562 | type=journal-article
+   2024 | GROWTH VERSUS SECURITY IN DYNAMIC INVESTMENT ANALYSIS | L. C. MACLEAN; W. T. ZIEMBA; G. BLAZENKO | World Scientific Series in Finance | doi:10.1142/9789811285530_0013 | type=book-chapter
+   2011 | GROWTH VERSUS SECURITY IN DYNAMIC INVESTMENT ANALYSIS | L. C. MACLEAN; W. T. ZIEMBA; G. BLAZENKO | World Scientific Handbook in Financial Economics Series | doi:10.1142/9789814293501_0024 | type=book-chapter
+   2008 | GROWTH VERSUS SECURITY IN DYNAMIC INVESTMENT ANALYSIS | L. C. MACLEAN; W. T. ZIEMBA; G. BLAZENKO | World Scientific Handbook in Financial Economics Series | doi:10.1142/9789812819192_0016 | type=book-chapter
+== Ethier The Kelly system maximizes median fortune
+   2004 | The Kelly system maximizes median fortune | S. N. Ethier | Journal of Applied Probability | doi:10.1017/s002190020002101x | type=journal-article
+   2004 | The Kelly system maximizes median fortune | S. N. Ethier | Journal of Applied Probability | doi:10.1239/jap/1101840570 | type=journal-article
+   2004 | Trinity College Fortune Hunters | Shirley Kelly | Books Ireland | doi:10.2307/20632733 | type=journal-article
+   1998 | A Fortune on the Shelf? | Shirley Kelly | Books Ireland | doi:10.2307/20623520 | type=journal-article
+== Peters The ergodicity problem in economics
+   2019 | The ergodicity problem in economics | Ole Peters | Nature Physics | doi:10.1038/s41567-019-0732-0 | type=journal-article
+   2019 | Author Correction: The ergodicity problem in economics | Ole Peters | Nature Physics | doi:10.1038/s41567-019-0769-0 | type=journal-article
+   2023 | Insurance as an ergodicity problem | Ole Peters | Annals of Actuarial Science | doi:10.1017/s1748499523000131 | type=journal-article
+   2020 | Reply to: Economists’ views on the ergodicity problem | Ole Peters | Nature Physics | doi:10.1038/s41567-020-01108-9 | type=journal-article
+== Latane Criteria for choice among risky ventures
+   1959 | Criteria for Choice Among Risky Ventures | Henry Allen Latané | Journal of Political Economy | doi:10.1086/258157 | type=journal-article
+   2011 | CRITERIA FOR CHOICE AMONG RISKY VENTURES | HENRY ALLEN LATANÉ | World Scientific Handbook in Financial Economics Series | doi:10.1142/9789814293501_0004 | type=book-chapter
+   2003 | Risky Choice Behavior Among Adolescents Vulnerable to Substance Abuse | Mark Greenwald | PsycEXTRA Dataset | doi:10.1037/e348762004-001 | type=dataset
+   1993 | Risky sexual behaviors among African-Americans |  | Choice Reviews Online | doi:10.5860/choice.31-0971 | type=journal-article
+== Hakansson Capital growth and the mean-variance approach to portfolio selection
+   1971 | Capital Growth and the Mean-Variance Approach to Portfolio Selection | Nils H. Hakansson | The Journal of Financial and Quantitative Analysis | doi:10.2307/2330126 | type=journal-article
+   None | Mean-Variance Efficient Portfolio Selection |  | Developments in Mean-Variance Efficient Portfolio Selection | doi:10.1057/9781137359926.0010 | type=book-chapter
+   None | Mean-Variance Quadratic Programming Portfolio Selection Model |  | Developments in Mean-Variance Efficient Portfolio Selection | doi:10.1057/9781137359926.0011 | type=book-chapter
+   2015 | Mean-Variance Efficient Portfolio Selection: Model Development | Megha Agarwal | Developments in Mean-Variance Efficient Portfolio Selection | doi:10.1057/9781137359926_4 | type=book-chapter
+== Newall How bookies make your money Judgment and Decision Making
+   2015 | How bookies make your money | Philip W. S. Newall | Judgment and Decision Making | doi:10.1017/s1930297500004630 | type=journal-article
+   2015 | How bookies play with your emotions to make you place unlikely bets | Philip Newall |  | doi:10.64628/ab.x9an4ga5d | type=posted-content
+   2021 | Simple heuristics—How we make decisions | Markus Raab | Judgment, Decision-Making, and Embodied Choices | doi:10.1016/b978-0-12-823523-2.00002-7 | type=book-chapter
+   2004 | The Psychology of Economic Forecasting: A Possibility for Cooperation Between Judgment and Decision Making and Naturalistic Decision-Making Theories? |  | How Professionals Make Decisions | doi:10.1201/b12472-10 | type=book-chapter
+== Cortis Expected values and variances in bookmaker payouts setting limits on odds
+   2015 | EXPECTED VALUES AND VARIANCES IN BOOKMAKER PAYOUTS: A THEORETICAL APPROACH TOWARDS SETTING LIMITS ON ODDS | Dominic Cortis | The Journal of Prediction Markets | doi:10.5750/jpm.v9i1.987 | type=journal-article
+   2014 | Expected Values, Means, Variances, and Standard Deviations |  |  | doi:10.4135/9781473996823 | type=None
+   None | 1. Deriving expected variances and covariances in quantitative trait values under the coalescent model |  |  | doi:10.7554/elife.36482.012 | type=component
+   2020 | implied: Convert Between Bookmaker Odds and Probabilities |  | CRAN: Contributed Packages | doi:10.32614/cran.package.implied | type=dataset
+== Buhagiar Cortis Newall Why do some soccer bettors lose more money than others
+   2018 | Why do some soccer bettors lose more money than others? | Ranier Buhagiar; Dominic Cortis; Philip W.S. Newall | Journal of Behavioral and Experimental Finance | doi:10.1016/j.jbef.2018.01.010 | type=journal-article
+   None | Homeland Security/Emergency Management Budgets by Each U.S. State: Why do some states allocate so much more money than others do? | ; Anna Agnes |  | doi:10.54014/qdr9-p112 | type=dissertation
+   2009 | Why Do Some Countries Innovate More than Others? | Henry Ergas |  | doi:10.2139/ssrn.1430184 | type=posted-content
+   2018 | Why do some people hurt more than others? | Erin Young |  | doi:10.64628/aai.kuwqfg7f9 | type=posted-content
+== Dubins Savage How to gamble if you must
+   1966 | How to Gamble If You Must: Inequalities for Stochastic Processes | Patrick L. Odell; L. E. Dubins; L. J. Savage | Technometrics | doi:10.2307/1266647 | type=journal-article
+   1967 | How to Gamble if You Must: Inequalities for Stochastic Process. | Robert Kozelka; L. E. Dubins; L. J. Savage | The American Mathematical Monthly | doi:10.2307/2314615 | type=journal-article
+   1966 | How to Gamble If You Must: Inequalities for Stochastic Processes. | Morris H. DeGroot; Lester E. Dubins; Leonard J. Savage | Journal of the American Statistical Association | doi:10.2307/2282848 | type=journal-article
+   1966 | How to Gamble if You Must. (Inequalities for Stochastic Processes) By Lester E. Dubins and Leonard J. Savage. Pp. xiv, 249. 102s. 1965. (McGraw-Hill Book Co.) | D. V. Lindley | The Mathematical Gazette | doi:10.2307/3613968 | type=journal-article
+== Ross Dynamic programming and gambling models
+   1974 | Dynamic programming and gambling models | Sheldon M. Ross | Advances in Applied Probability | doi:10.2307/1426236 | type=journal-article
+   1983 | Finite-Stage Models | Sheldon Ross | Introduction to Stochastic Dynamic Programming | doi:10.1016/b978-0-12-598420-1.50005-2 | type=book-chapter
+   1983 | Discounted Dynamic Programming | Sheldon Ross | Introduction to Stochastic Dynamic Programming | doi:10.1016/b978-0-12-598420-1.50006-4 | type=book-chapter
+   1983 | Minimizing Costs—Negative Dynamic Programming | Sheldon Ross | Introduction to Stochastic Dynamic Programming | doi:10.1016/b978-0-12-598420-1.50007-6 | type=book-chapter
+== Smoczynski Tomkins explicit solution optimizing allocations of a bettor's wealth horse races
+   2021 | Horse Races and Chariot Races in Ancient Greece: Struggling for Eternal Glory | Christian Mann; Sebastian Scharff | The Running Centaur | doi:10.4324/9781003247654-2 | type=book-chapter
+   2026 | Horse Ownership |  | A Life's Calling | doi:10.5040/9798881854430.ch-26 | type=other
+   2001 | Exploring Multifactor Models: Horse Races, Forecasts, and Bootstrap | Kevin Q. Wang |  | doi:10.2139/ssrn.292579 | type=posted-content
+   1965 | DOPING AND HORSE RACES | J.H. BOUCKAERT; M. DEBACKERE | Doping | doi:10.1016/b978-0-08-011046-2.50009-4 | type=book-chapter
+== Maslov Zhang Optimal investment strategy for risky assets
+   1998 | Optimal Investment Strategy for Risky Assets | Sergei Maslov; Yi-Cheng Zhang | International Journal of Theoretical and Applied Finance | doi:10.1142/s0219024998000217 | type=journal-article
+   None | Optimal Investment for an Insurer with Multiple Risky Assets Under Mean-Variance Criterion | Junna Bi; Junyi Guo | COMPSTAT 2008 | doi:10.1007/978-3-7908-2084-3_17 | type=book-chapter
+   2017 | Time-Consistent Investment Strategy with Only Risky Assets and Its Link with Myopic Strategy in High Dimensions | Chi Seng Pun | SSRN Electronic Journal | doi:10.2139/ssrn.2964718 | type=journal-article
+   2012 | Optimal investment with multiple risky assets under short-selling prohibition in a periodic environment | Shanshan Wang; Chunsheng Zhang | Journal of Systems Science and Complexity | doi:10.1007/s11424-012-9198-1 | type=journal-article
+== Chen Fortnow Lambert Pennock Wortman Complexity of combinatorial market makers
+   2008 | Complexity of combinatorial market makers | Yiling Chen; Lance Fortnow; Nicolas Lambert; David M. Pennock; Jennifer Wortman | Proceedings of the 9th ACM conference on Electronic commerce | doi:10.1145/1386790.1386822 | type=proceedings-article
+   2007 | Combinatorial betting | Yiling Chen; Lance Fortnow; Evdokia Nikolova; David M. Pennock | ACM SIGecom Exchanges | doi:10.1145/1345037.1345053 | type=journal-article
+   2013 | Belief Aggregation with Automated Market Makers | Rajiv Sethi; Jennifer Wortman Vaughan |  | doi:10.2139/ssrn.2288670 | type=posted-content
+   2009 | Gaming Prediction Markets: Equilibrium Strategies with a Market Maker | Yiling Chen; Stanko Dimitrov; Rahul Sami; Daniel M. Reeves; David M. Pennock; Robin D. Hanson | Algorithmica | doi:10.1007/s00453-009-9323-2 | type=journal-article
+== Asch Malkiel Quandt Racetrack betting and informed behavior
+   2008 | RACETRACK BETTING AND INFORMED BEHAVIOR | Peter ASCH; Burton G. MALKIEL; Richard E. QUANDT | World Scientific Handbook in Financial Economics Series | doi:10.1142/9789812819192_0030 | type=book-chapter
+   1982 | Racetrack betting and informed behavior | Peter Asch; Burton G. Malkiel; Richard E. Quandt | Journal of Financial Economics | doi:10.1016/0304-405x(82)90012-5 | type=journal-article
+   2008 | Market Efficiency in Racetrack Betting | Peter Asch; Burton G. Malkiel; Richard E. Quandt | World Scientific Handbook in Financial Economics Series | doi:10.1142/9789812819192_0036 | type=book-chapter
+   2008 | Market Efficiency in Racetrack Betting: Further Evidence and a Correction | Peter Asch; Burton G. Malkiel; Richard E. Quandt | World Scientific Handbook in Financial Economics Series | doi:10.1142/9789812819192_0037 | type=book-chapter

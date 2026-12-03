@@ -1,0 +1,9 @@
+plan_class,class_rule,n_markets,usd90_lost,usd90_passing_A1_filter,n_markets_passing_A1_filter,share_of_loss_usd,filtered_out_share
+breaking_news_or_event_shock,NEWS_EVENT_SHOCK,80,729671,222328,18,0.13122,0.695303
+genuine_live_reversal,LIVE_SPORTS_REVERSAL_INPLAY,35,508460,0,0,0.0914385,1
+genuine_live_reversal,MEASURED_PROCESS_REVERSAL,67,803913,209828,10,0.144571,0.738992
+genuine_live_reversal,PRICE_PATH_REVERSAL,62,2.05612e+06,327025,9,0.36976,0.84095
+genuine_live_reversal,SPORTS_PREGAME_UPSET,4,4484.27,0,0,0.000806426,1
+oracle_dispute_or_ambiguity,ORACLE_DISPUTE,18,771602,7462.7,1,0.13876,0.990328
+oracle_dispute_or_ambiguity,POST_DEADLINE_RESOLUTION_SURPRISE,33,682072,1684.51,1,0.12266,0.99753
+thin_book_stale_print,THIN_STALE_PRINT,155,4360.78,0,0,0.000784217,1

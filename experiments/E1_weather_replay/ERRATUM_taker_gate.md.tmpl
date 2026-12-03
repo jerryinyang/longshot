@@ -1,0 +1,18 @@
+# E1 erratum — causal taker gate (2026-12-03)
+
+`weather/sim.py` gated taker orders on the *future* 2-hour ask VWAP (`(t0, t0+2h]`) instead of the ask known at the
+decision time (anti-regression rule 3). Fixed: every decision quantity (gate, band check, bin ranking, Kelly size)
+now reads `c.ask` (last ask-side print with `ts <= t0`); execution reads prints after `t0` through a marketable limit
+at `c.ask` + 2¢, and unfilled taker orders are kept as rows. Regression tests: `tests/test_weather_causal.py`
+(both failed before the fix).
+
+Re-run of the execution-mode comparison with the causal gate (`results/taker_gate_fix.csv`; other E1 result files
+were not regenerated, so taker / hybrid rows elsewhere in `FINDINGS.md` and `results/` pre-date the fix):
+
+| Mode | Fills | Taker orders sent / filled | ROI | 95% CI | P(ROI>0) | Hit edge (pp) |
+|---|---|---|---|---|---|---|
+| passive | [[taker_gate_fix.csv ? exec_mode=='passive' and part=='all' : n | int]] | – | [[taker_gate_fix.csv ? exec_mode=='passive' and part=='all' : roi | spct1]] | [[taker_gate_fix.csv ? exec_mode=='passive' and part=='all' : roi_lo | spct1]] … [[taker_gate_fix.csv ? exec_mode=='passive' and part=='all' : roi_hi | spct1]] | [[taker_gate_fix.csv ? exec_mode=='passive' and part=='all' : p_pos | f2]] | [[taker_gate_fix.csv ? exec_mode=='passive' and part=='all' : hit_edge | spct1]] |
+| hybrid | [[taker_gate_fix.csv ? exec_mode=='hybrid' and part=='all' : n | int]] | [[taker_gate_fix.csv ? exec_mode=='hybrid' and part=='all' : taker_orders_sent | int]] / [[taker_gate_fix.csv ? exec_mode=='hybrid' and part=='all' : taker_orders_filled | int]] | [[taker_gate_fix.csv ? exec_mode=='hybrid' and part=='all' : roi | spct1]] | [[taker_gate_fix.csv ? exec_mode=='hybrid' and part=='all' : roi_lo | spct1]] … [[taker_gate_fix.csv ? exec_mode=='hybrid' and part=='all' : roi_hi | spct1]] | [[taker_gate_fix.csv ? exec_mode=='hybrid' and part=='all' : p_pos | f2]] | [[taker_gate_fix.csv ? exec_mode=='hybrid' and part=='all' : hit_edge | spct1]] |
+| 100% taker | [[taker_gate_fix.csv ? exec_mode=='taker' and part=='all' : n | int]] | [[taker_gate_fix.csv ? exec_mode=='taker' and part=='all' : taker_orders_sent | int]] / [[taker_gate_fix.csv ? exec_mode=='taker' and part=='all' : taker_orders_filled | int]] | [[taker_gate_fix.csv ? exec_mode=='taker' and part=='all' : roi | spct1]] | [[taker_gate_fix.csv ? exec_mode=='taker' and part=='all' : roi_lo | spct1]] … [[taker_gate_fix.csv ? exec_mode=='taker' and part=='all' : roi_hi | spct1]] | [[taker_gate_fix.csv ? exec_mode=='taker' and part=='all' : p_pos | f2]] | [[taker_gate_fix.csv ? exec_mode=='taker' and part=='all' : hit_edge | spct1]] |
+
+With the causal gate the taker book has no statistically supported edge; the E1 verdict (not advancing) is unchanged.

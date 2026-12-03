@@ -1,0 +1,3 @@
+cluster,n_clusters,mean_n,upsets,expected_upsets,obs_var_of_surprise,indep_var,variance_ratio,max_upset_share_in_cluster,p99_upset_share
+week,74,22.3514,71,53.1072,1.10834,0.679169,1.63191,0.2,0.190875
+week_x_category,96,9.23958,31,26.9115,0.319883,0.265999,1.20257,0.333333,0.288095

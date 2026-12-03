@@ -1,0 +1,9 @@
+step,n
+wallets_with_any_fav_buy,306921
+events>=8,5853
++usd_fav>=10k,1506
++focus>=0.5,969
++two_sided<=0.2&sell_ratio<=0.5 (qualifying),449
+picked_sample,300
+seed_candidates(mult<=1.25),549
+picked_seed,150

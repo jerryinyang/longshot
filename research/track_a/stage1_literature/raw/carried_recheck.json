@@ -1,0 +1,315 @@
+{
+ "snowberg_wolfers_2010_flb": {
+  "title_prior": "Explaining the Favorite-Long Shot Bias: Is it Risk-Love or Misperceptions?",
+  "identifier": "https://doi.org/10.1086/655844 (NBER w15923 read)",
+  "via": "crossref_api",
+  "doi": "10.1086/655844",
+  "title_api": "Explaining the Favorite\u2013Long Shot Bias: Is it Risk-Love or Misperceptions?",
+  "sim": 0.99
+ },
+ "ziemba_2023_parimutuel_revisited": {
+  "title_prior": "Pari-Mutuel Betting Markets: Racetracks and Lotteries Revisited",
+  "identifier": "https://doi.org/10.1146/annurev-financial-053122-021925",
+  "via": "crossref_api",
+  "doi": "10.1146/annurev-financial-053122-021925",
+  "title_api": "Pari-Mutuel Betting Markets: Racetracks and Lotteries Revisited",
+  "sim": 1.0
+ },
+ "woodland_2003_mlb_reverse": {
+  "title_prior": "The Reverse Favourite-longshot Bias and Market Efficiency in Major League Baseball: An Update",
+  "identifier": "https://doi.org/10.1111/1467-8586.00165",
+  "via": "crossref_api",
+  "doi": "10.1111/1467-8586.00165",
+  "title_api": "The Reverse Favourite\u2013longshot Bias and Market Efficiency in Major League Baseball: An Update",
+  "sim": 0.99
+ },
+ "newall_cortis_2021_review": {
+  "title_prior": "Are Sports Bettors Biased toward Longshots, Favorites, or Both? A Literature Review",
+  "identifier": "https://doi.org/10.3390/risks9010022",
+  "via": "crossref_api",
+  "doi": "10.3390/risks9010022",
+  "title_api": "Are Sports Bettors Biased toward Longshots, Favorites, or Both? A Literature Review",
+  "sim": 1.0
+ },
+ "page_clemen_2013_calibration": {
+  "title_prior": "Do Prediction Markets Produce Well-Calibrated Probability Forecasts?",
+  "identifier": "https://doi.org/10.1111/j.1468-0297.2012.02561.x",
+  "via": "crossref_api",
+  "doi": "10.1111/j.1468-0297.2012.02561.x",
+  "title_api": "Do Prediction Markets Produce Well\u2010Calibrated Probability Forecasts?",
+  "sim": 0.99
+ },
+ "page_2011_yogi_berra": {
+  "title_prior": "'It ain't over till it's over.' Yogi Berra bias on prediction markets",
+  "identifier": "https://doi.org/10.1080/00036846.2010.498578",
+  "via": "crossref_api",
+  "doi": "10.1080/00036846.2010.498578",
+  "title_api": "\u2018It ain\u2019t over till it's over.\u2019 Yogi Berra bias on prediction markets",
+  "sim": 0.96
+ },
+ "angelini_deangelis_singleton_2022": {
+  "title_prior": "Informational efficiency and behaviour within in-play prediction markets",
+  "identifier": "https://doi.org/10.1016/j.ijforecast.2021.05.012",
+  "via": "crossref_api",
+  "doi": "10.1016/j.ijforecast.2021.05.012",
+  "title_api": "Informational efficiency and behaviour within in-play prediction markets",
+  "sim": 1.0
+ },
+ "zitzewitz_2026_predictit_limits": {
+  "title_prior": "Limits to Arbitrage and Prediction Market Efficiency: the Case of PredictIt",
+  "identifier": "https://doi.org/10.3386/w35845",
+  "via": "crossref_api",
+  "doi": "10.3386/w35845",
+  "title_api": "Limits to Arbitrage and Prediction Market Efficiency: the Case of PredictIt",
+  "sim": 1.0
+ },
+ "zitzewitz_2026_political_bias": {
+  "title_prior": "Are Prediction Markets Politically Biased?",
+  "identifier": "https://doi.org/10.3386/w35846",
+  "via": "crossref_api",
+  "doi": "10.3386/w35846",
+  "title_api": "Are Prediction Markets Politically Biased?",
+  "sim": 1.0
+ },
+ "cardozo_rivero_2026_polymarket_flb": {
+  "title_prior": "The Favorite-Longshot Bias in Prediction Markets: Evidence from Polymarket",
+  "identifier": "https://arxiv.org/abs/2609.12878",
+  "via": "arxiv_api",
+  "title_api": "The Favorite-Longshot Bias in Prediction Markets: Evidence from Polymarket",
+  "sim": 1.0
+ },
+ "burgi_deng_whelan_2025_kalshi": {
+  "title_prior": "Makers and Takers: The Economics of the Kalshi Prediction Market",
+  "identifier": "https://www.karlwhelan.com/Papers/Kalshi.pdf (CESifo WP 12122; MPRA 126350)",
+  "via": "url_only"
+ },
+ "becker_2026_wealth_transfer": {
+  "title_prior": "The Microstructure of Wealth Transfer in Prediction Markets",
+  "identifier": "https://jbecker.dev/research/prediction-market-microstructure ; https://doi.org/10.2139/ssrn.7217640",
+  "via": "crossref_api",
+  "doi": "10.2139/ssrn.7217640",
+  "title_api": "The Microstructure of Wealth Transfer in Prediction Markets",
+  "sim": 1.0
+ },
+ "le_2026_crowd_wisdom": {
+  "title_prior": "Decomposing Crowd Wisdom: Domain-Specific Calibration Dynamics in Prediction Markets",
+  "identifier": "https://arxiv.org/abs/2602.19520",
+  "via": "arxiv_api",
+  "title_api": "Decomposing Crowd Wisdom: Domain-Specific Calibration Dynamics in Prediction Markets",
+  "sim": 1.0
+ },
+ "qiu_2026_weather_flb": {
+  "title_prior": "Time-Varying Favorite-Longshot Bias in Polymarket Weather Markets",
+  "identifier": "https://arxiv.org/abs/2610.13593",
+  "via": "arxiv_api",
+  "title_api": "Time-Varying Favorite-Longshot Bias in Polymarket Weather Markets",
+  "sim": 1.0
+ },
+ "clinton_huang_2025_election": {
+  "title_prior": "Prediction Markets? The Accuracy and Efficiency of $2.4 Billion in the 2024 Presidential Election",
+  "identifier": "https://doi.org/10.31235/osf.io/d5yx2",
+  "via": "FAIL",
+  "err": "HTTP Error 404: Not Found"
+ },
+ "akey_2026_who_wins": {
+  "title_prior": "Who Wins and Who Loses In Prediction Markets? Evidence from Polymarket",
+  "identifier": "https://doi.org/10.2139/ssrn.6443103 ; https://ideas.repec.org/p/cpr/ceprdp/21615.html",
+  "via": "crossref_api",
+  "doi": "10.2139/ssrn.6443103",
+  "title_api": "Who Wins and Who Loses In Prediction Markets? Evidence from Polymarket",
+  "sim": 1.0
+ },
+ "fan_2026_whether_when": {
+  "title_prior": "Whether Is Not When: Separating Occurrence from Timing in Polymarket Prices",
+  "identifier": "https://arxiv.org/abs/2610.36639",
+  "via": "arxiv_api",
+  "title_api": "Whether Is Not When: Separating Occurrence from Timing in Polymarket Prices",
+  "sim": 1.0
+ },
+ "dubach_2026_orderbook": {
+  "title_prior": "The Anatomy of a Decentralized Prediction Market: Microstructure Evidence from the Polymarket Order Book",
+  "identifier": "https://arxiv.org/abs/2604.24366",
+  "via": "arxiv_api",
+  "title_api": "The Anatomy of a Decentralized Prediction Market: Microstructure Evidence from the Polymarket Order Book",
+  "sim": 1.0
+ },
+ "coval_shumway_2001": {
+  "title_prior": "Expected Option Returns",
+  "identifier": "https://doi.org/10.1111/0022-1082.00352",
+  "via": "crossref_api",
+  "doi": "10.1111/0022-1082.00352",
+  "title_api": "Expected Option Returns",
+  "sim": 1.0
+ },
+ "bondarenko_2014": {
+  "title_prior": "Why Are Put Options So Expensive?",
+  "identifier": "https://doi.org/10.1142/s2010139214500153",
+  "via": "crossref_api",
+  "doi": "10.1142/s2010139214500153",
+  "title_api": "Why Are Put Options So Expensive?",
+  "sim": 1.0
+ },
+ "ilmanen_2012": {
+  "title_prior": "Do Financial Markets Reward Buying or Selling Insurance and Lottery Tickets?",
+  "identifier": "https://doi.org/10.2469/faj.v68.n5.7",
+  "via": "crossref_api",
+  "doi": "10.2469/faj.v68.n5.7",
+  "title_api": "Do Financial Markets Reward Buying or Selling Insurance and Lottery           Tickets?",
+  "sim": 0.94
+ },
+ "mitchell_pulvino_2001": {
+  "title_prior": "Characteristics of Risk and Return in Risk Arbitrage",
+  "identifier": "https://doi.org/10.1111/0022-1082.00401",
+  "via": "crossref_api",
+  "doi": "10.1111/0022-1082.00401",
+  "title_api": "Characteristics of Risk and Return in Risk Arbitrage",
+  "sim": 1.0
+ },
+ "abinzano_2015_tennis_exchange": {
+  "title_prior": "Game, set and match: the favourite-long shot bias in tennis betting exchanges",
+  "identifier": "https://doi.org/10.1080/13504851.2015.1093074",
+  "via": "crossref_api",
+  "doi": "10.1080/13504851.2015.1093074",
+  "title_api": "Game, set and match: the favourite-long shot bias in tennis betting exchanges",
+  "sim": 1.0
+ },
+ "polymarket_docs_maker_rebates": {
+  "title_prior": "Maker Rebates Program (documentation)",
+  "identifier": "https://docs.polymarket.com/programs/maker-rebates.md",
+  "via": "url_only"
+ },
+ "polymarket_docs_liquidity_rewards": {
+  "title_prior": "Liquidity Rewards (documentation)",
+  "identifier": "https://docs.polymarket.com/developers/market-makers/liquidity-rewards",
+  "via": "url_only"
+ },
+ "kalshi_fee_schedule": {
+  "title_prior": "Kalshi Fee Schedule",
+  "identifier": "https://kalshi.com/docs/kalshi-fee-schedule.pdf",
+  "via": "url_only"
+ },
+ "polymarket_tick_size_rule": {
+  "title_prior": "Polymarket dynamic tick size (0.01 -> 0.001 beyond 0.96/0.04)",
+  "identifier": "https://docs.polymarket.com/api-reference/market-data/get-tick-size",
+  "via": "url_only"
+ },
+ "polymarket_docs_resolution": {
+  "title_prior": "Resolution (documentation)",
+  "identifier": "https://docs.polymarket.com/concepts/resolution.md",
+  "via": "url_only"
+ },
+ "polymarket_docs_fees": {
+  "title_prior": "Fees (documentation)",
+  "identifier": "https://docs.polymarket.com/polymarket-learn/trading/fees",
+  "via": "url_only"
+ },
+ "polymarket_docs_negrisk": {
+  "title_prior": "Negative Risk Markets (documentation)",
+  "identifier": "https://docs.polymarket.com/developers/neg-risk/overview",
+  "via": "url_only"
+ },
+ "polymarket_holding_rewards": {
+  "title_prior": "Holding Rewards (4% annualized on selected long-dated markets)",
+  "identifier": "https://docs.polymarket.com/polymarket-learn/trading/holding-rewards",
+  "via": "url_only"
+ },
+ "kelly_1956": {
+  "title_prior": "A New Interpretation of Information Rate",
+  "identifier": "https://doi.org/10.1002/j.1538-7305.1956.tb03809.x",
+  "via": "crossref_api",
+  "doi": "10.1002/j.1538-7305.1956.tb03809.x",
+  "title_api": "A New Interpretation of Information Rate",
+  "sim": 1.0
+ },
+ "thorp_2006_kelly": {
+  "title_prior": "The Kelly Criterion in Blackjack, Sports Betting, and the Stock Market",
+  "identifier": "https://doi.org/10.1016/s1872-0978(06)01009-x",
+  "via": "FAIL",
+  "err": "HTTP Error 404: Not Found"
+ },
+ "maclean_thorp_ziemba_2010": {
+  "title_prior": "Long-term capital growth: the good and bad properties of the Kelly and fractional Kelly capital growth criteria",
+  "identifier": "https://doi.org/10.1080/14697688.2010.506108",
+  "via": "crossref_api",
+  "doi": "10.1080/14697688.2010.506108",
+  "title_api": "Long-term capital growth: the good and bad properties of the Kelly and fractional Kelly capital growth criteria",
+  "sim": 1.0
+ },
+ "whitrow_2007": {
+  "title_prior": "Algorithms for Optimal Allocation of Bets on Many Simultaneous Events",
+  "identifier": "https://doi.org/10.1111/j.1467-9876.2007.00594.x",
+  "via": "crossref_api",
+  "doi": "10.1111/j.1467-9876.2007.00594.x",
+  "title_api": "Algorithms for Optimal Allocation of Bets on Many Simultaneous Events",
+  "sim": 1.0
+ },
+ "grant_johnstone_kwon_2008": {
+  "title_prior": "Optimal Betting Strategies for Simultaneous Games",
+  "identifier": "https://doi.org/10.1287/deca.1080.0106",
+  "via": "crossref_api",
+  "doi": "10.1287/deca.1080.0106",
+  "title_api": "Optimal Betting Strategies for Simultaneous Games",
+  "sim": 1.0
+ },
+ "busseti_ryu_boyd_2016": {
+  "title_prior": "Risk-Constrained Kelly Gambling",
+  "identifier": "https://doi.org/10.3905/joi.2016.25.3.118",
+  "via": "crossref_api",
+  "doi": "10.3905/joi.2016.25.3.118",
+  "title_api": "Risk-Constrained Kelly Gambling",
+  "sim": 1.0
+ },
+ "baker_mchale_2013": {
+  "title_prior": "Optimal Betting Under Parameter Uncertainty: Improving the Kelly Criterion",
+  "identifier": "https://doi.org/10.1287/deca.2013.0271",
+  "via": "crossref_api",
+  "doi": "10.1287/deca.2013.0271",
+  "title_api": "Optimal Betting Under Parameter Uncertainty: Improving the Kelly Criterion",
+  "sim": 1.0
+ },
+ "uhrin_sir_hubacek_2021": {
+  "title_prior": "Optimal sports betting strategies in practice: an experimental review",
+  "identifier": "https://doi.org/10.1093/imaman/dpaa029",
+  "via": "crossref_api",
+  "doi": "10.1093/imaman/dpaa029",
+  "title_api": "Optimal sports betting strategies in practice: an experimental review",
+  "sim": 1.0
+ },
+ "beygelzimer_langford_pennock_2012": {
+  "title_prior": "Learning Performance of Prediction Markets with Kelly Bettors",
+  "identifier": "https://arxiv.org/abs/1201.6655",
+  "via": "arxiv_api",
+  "title_api": "Learning Performance of Prediction Markets with Kelly Bettors",
+  "sim": 1.0
+ },
+ "whelan_2024_mutually_exclusive": {
+  "title_prior": "On optimal betting strategies with multiple mutually exclusive outcomes",
+  "identifier": "https://doi.org/10.1111/boer.12474",
+  "via": "crossref_api",
+  "doi": "10.1111/boer.12474",
+  "title_api": "On optimal betting strategies with multiple mutually exclusive outcomes",
+  "sim": 1.0
+ },
+ "moshrefi_2026_parlays": {
+  "title_prior": "Prices, Probabilities, and Parlays: Systematic Bias in Sports Prediction Markets",
+  "identifier": "https://arxiv.org/abs/2607.14430",
+  "via": "arxiv_api",
+  "title_api": "Prices, Probabilities, and Parlays: Systematic Bias in Sports Prediction Markets",
+  "sim": 1.0
+ },
+ "hanson_2007_lmsr": {
+  "title_prior": "Logarithmic Market Scoring Rules for Modular Combinatorial Information Aggregation",
+  "identifier": "https://doi.org/10.5750/jpm.v1i1.417",
+  "via": "crossref_api",
+  "doi": "10.5750/jpm.v1i1.417",
+  "title_api": "LOGARITHMIC MARKETS CORING RULES FOR MODULAR COMBINATORIAL INFORMATION AGGREGATION",
+  "sim": 0.99
+ },
+ "saguillo_2025_arbitrage": {
+  "title_prior": "Unravelling the Probabilistic Forest: Arbitrage in Prediction Markets",
+  "identifier": "https://arxiv.org/abs/2508.03474",
+  "via": "arxiv_api",
+  "title_api": "Unravelling the Probabilistic Forest: Arbitrage in Prediction Markets",
+  "sim": 1.0
+ }
+}

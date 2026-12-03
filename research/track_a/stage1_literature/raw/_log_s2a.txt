@@ -1,0 +1,11 @@
+FAIL parlay betting HTTP Error 429: 
+FAIL same game parlay HTTP Error 429: 
+== accumulator bets bookmaker margin
+   2023 | Calculating the Bookmaker's Margin Why Bets Lose More on Average than You are Warned | Karl T. Whelan; Tadgh Hegarty | Social Science Research Network | {'DOI': '10.2139/ssrn.4374924', 'CorpusId': 257294706} | cit=2 | abs=0
+   2026 | The profit-bias identity in sports betting: bookmaker profit as the public's prediction error | Jacek P. Dmochowski |  | {'ArXiv': '2609.06739', 'CorpusId': 291871546} | cit=0 | abs=1568
+   2020 | Request-a-bet sports betting products indicate patterns of bettor preference and bookmaker profits | P. Newall; L. Walasek; R. Kiesel; Elliot A. Ludvig; C. Meyer | Journal of Behavioral Addictions | {'PubMedCentral': '8997208', 'MAG': '3083863502', 'DOI': '10.1556/2006.2020.00054', 'CorpusId': 221624123, 'PubMed': '32903204'} | cit=18 | abs=1630
+   2025 | The Chance or the Margin Drives Bookies' Revenue | Petko Iliev; Dimitar T. Todorov | 2025 MIPRO 48th ICT and Electronics Convention | {'DOI': '10.1109/MIPRO65660.2025.11131731', 'CorpusId': 281093428} | cit=0 | abs=925
+   2025 | Estimating expected loss rates in betting markets: theory and evidence | Tadgh Hegarty; Karl T. Whelan | Applied Economics | {'DOI': '10.1080/00036846.2025.2507979', 'CorpusId': 278891090} | cit=2 | abs=967
+   2022 | Accumulators and Bookmaker’s Capital with Perturbed Stochastic Processes | Dominic Cortis; Muhsin Tamturk | AppliedMath | {'DOI': '10.3390/appliedmath2020010', 'CorpusId': 247934393} | cit=0 | abs=685
+   2015 | EXPECTED VALUES AND VARIANCES IN BOOKMAKER PAYOUTS: A THEORETICAL APPROACH TOWARDS SETTING LIMITS ON ODDS | Dominic Cortis |  | {'MAG': '1843479706', 'DOI': '10.5750/JPM.V9I1.987', 'CorpusId': 153410846} | cit=41 | abs=0
+   2025 | Domain-Driven Identification of Football Probabilities | A. Karimov; А. Ю. Кошкин; D. Kaplun; D. Butusov | Mathematics | {'DOI': '10.3390/math13243976', 'CorpusId': 283991025} | cit=0 | abs=1501

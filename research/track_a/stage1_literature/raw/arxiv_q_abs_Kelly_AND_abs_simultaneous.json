@@ -1,0 +1,230 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/XDj63Bj0wVt0dqRt83p0/QGzB6w</id>
+  <title>arXiv Query: search_query=abs:Kelly AND abs:simultaneous&amp;id_list=&amp;start=0&amp;max_results=10</title>
+  <updated>2026-12-03T12:00:16Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=abs:Kelly+AND+abs:simultaneous&amp;start=0&amp;max_results=10&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>23</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/0803.1364v2</id>
+    <title>Diversification and limited information in the Kelly game</title>
+    <updated>2008-07-07T10:04:36Z</updated>
+    <link href="https://arxiv.org/abs/0803.1364v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0803.1364v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  Financial markets, with their vast range of different investment opportunities, can be seen as a system of many different simultaneous games with diverse and often unknown levels of risk and reward. We introduce generalizations to the classic Kelly investment game [Kelly (1956)] that incorporates these features, and use them to investigate the influence of diversification and limited information on Kelly-optimal portfolios. In particular we present approximate formulas for optimizing diversified portfolios and exact results for optimal investment in unknown games where the only available information is past outcomes.</summary>
+    <category term="q-fin.PM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.data-an" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.soc-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.AP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2008-03-10T08:57:31Z</published>
+    <arxiv:comment>11 pages, 4 figures</arxiv:comment>
+    <arxiv:primary_category term="q-fin.PM"/>
+    <arxiv:journal_ref>Physica A 387, 6151-6158 (2008)</arxiv:journal_ref>
+    <author>
+      <name>Matus Medo</name>
+    </author>
+    <author>
+      <name>Yury M. Pis'mak</name>
+    </author>
+    <author>
+      <name>Yi-Cheng Zhang</name>
+    </author>
+    <arxiv:doi>10.1016/j.physa.2008.07.007</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.physa.2008.07.007" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2004.05301v1</id>
+    <title>Symplectic group methods and the Arthurs Kelly model of measurement in quantum mechanics</title>
+    <updated>2020-04-11T03:58:25Z</updated>
+    <link href="https://arxiv.org/abs/2004.05301v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2004.05301v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study the use of methods based on the real symplectic groups $Sp(2n,\mathcal{R})$ in the analysis of the Arthurs-Kelly model of proposed simultaneous measurements of position and momentum in quantum mechanics. Consistent with the fact that such measurements are in fact not possible, we show that the observable consequences of the Arthurs-Kelly interaction term are contained in the symplectic transformation law connecting the system plus apparatus variance matrices at an initial and a final time. The individual variance matrices are made up of averages and spreads or uncertainties for single hermitian observables one at a time, which are quantum mechanically well defined. The consequences of the multimode symplectic covariant Uncertainty Principle in the Arthurs-Kelly context are examined.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-04-11T03:58:25Z</published>
+    <arxiv:comment>5 pages revtex</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Physics Letters A 384(23), 126543 (2020)</arxiv:journal_ref>
+    <author>
+      <name> Arvind</name>
+    </author>
+    <author>
+      <name>S. Chaturvedi</name>
+    </author>
+    <author>
+      <name>N. Mukunda</name>
+    </author>
+    <arxiv:doi>10.1016/j.physleta.2020.126543</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.physleta.2020.126543" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2603.26620v1</id>
+    <title>Optimal Parlay Wagering and Whitrow Asymptotics: A State-Price and Implicit-Cash Treatment</title>
+    <updated>2026-03-27T17:17:21Z</updated>
+    <link href="https://arxiv.org/abs/2603.26620v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.26620v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>For independent multi-outcome events under multiplicative parlay pricing, we give a short exact proof of the optimal Kelly strategy using the implicit-cash viewpoint. The proof is entirely eventwise. One first solves each event in isolation. The full simultaneous optimizer over the entire menu of singles, doubles, triples, and higher parlays is then obtained by taking the outer product of the one-event Kelly strategies. Equivalently, the optimal terminal wealth factorizes across events. This yields an immediate active-leg criterion: a parlay is active if and only if each of its legs is active in the corresponding one-event problem. The result recovers, in a more transparent state-price form, the log-utility equivalence between simultaneous multibetting and sequential Kelly betting.
+  We then study what is lost when one forbids parlays and allows only singles. In a low-edge regime and on a fixed active support, the exact parlay optimizer supplies the natural reference point. The singles-only problem is a first-order truncation of the factorized wealth formula. A perturbative expansion shows that the growth-rate loss from forbidding parlays is $\OO(\eps^4)$, while the optimal singles stakes deviate from the isolated one-event Kelly stakes only at cubic order. This yields a clean explanation of Whitrow's empirical near-proportionality phenomenon: the simultaneous singles-only optimizer is obtained from the isolated eventwise optimizer by an event-specific cubic shrinkage, so the portfolios agree through second order and differ only by a small blockwise drag.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.PM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-03-27T17:17:21Z</published>
+    <arxiv:comment>10 pages, 0 figures</arxiv:comment>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Christopher D. Long</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.17577v1</id>
+    <title>Exact Finite-Horizon Quantile Kelly for Repeated Multi-Outcome Events</title>
+    <updated>2026-04-19T18:51:36Z</updated>
+    <link href="https://arxiv.org/abs/2604.17577v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.17577v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We formulate and prove an exact finite-horizon quantile theorem for repeated identical multi-outcome Kelly wagering in wealth-profile / Arrow--Debreu coordinates. For a fixed $m$-outcome event repeated independently over a horizon $n$, the terminal wealth induced by a one-period wealth profile $W$ is a monomial $W^N$ in the multinomial count vector $N$. We show that every fixed upper quantile of terminal wealth is a positively homogeneous piecewise-monomial function on the closed Arrow--Debreu wealth simplex, equivalently piecewise linear in log-wealth coordinates on the positive interior. The pieces are indexed by the chambers of the multinomial count arrangement, and on each chamber the quantile objective is exactly a one-period Kelly objective for a count-based \emph{shadow law} $k/n$. Consequently the finite-horizon quantile problem decomposes into finitely many shadow-Kelly subproblems.
+  We then refine the interior chamber picture to a finite stratification of the full closed simplex by support faces and arrangement faces, and we prove a weak exact recursive boundary algorithm. We also prove a natural first-order asymptotic collapse to ordinary Kelly, showing that the optimal scaled log-quantile converges to the ordinary Kelly value and that exact finite-horizon maximizers converge to the Kelly wealth profile. For illustration, we include worked binary and ternary examples in the main text and expanded versions in the appendices. We conclude with further remarks and conjectures concerning stronger pruning, higher-order finite-horizon corrections, and extensions to simultaneous wagers.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-19T18:51:36Z</published>
+    <arxiv:comment>26 pages, 0 figures</arxiv:comment>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Christopher D. Long</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.24723v2</id>
+    <title>Efficient Multivariate Kelly Optimization Reveals Sigmoidal Scaling Laws</title>
+    <updated>2026-04-29T16:09:16Z</updated>
+    <link href="https://arxiv.org/abs/2604.24723v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.24723v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>For a sequence of binary bets, the Kelly criterion provides a closed-form solution that maximizes the expected growth rate of wealth. In contrast, when multiple bets are placed simultaneously (e.g., in portfolio allocation or prediction markets), the optimal Kelly strategy generally requires numerical optimization over a joint outcome space. A naive formulation scales exponentially in the number of bets, requiring $O(2^N)$ time and memory for $N$ simultaneous wagers, which restricts existing methods to small problem sizes.
+  We present two complementary methods that dramatically extend the scale of multivariate Kelly problems that can be solved. First, in the case of independent bets, we introduce an integral transform formulation that eliminates explicit enumeration of outcomes, reducing the computational complexity of evaluating the objective from $O(2^N)$ to $O(N)$. Combined with numerically stable quadrature, this enables accurate solutions for problems involving hundreds of bets. Second, we develop a decomposition-based approach that constructs and solves carefully chosen subproblems, yielding feasible lower bounds and infeasible upper bounds on the optimal growth rate. This provides a practical mechanism for quantifying worst-case suboptimality as a function of subproblem size.
+  Together, these methods make it possible to study the large-$N$ regime of the multivariate Kelly problem. Using synthetic data inspired by prediction markets, we show that the relationship between subproblem size and solution accuracy follows a simple and highly regular scaling law. In particular, the shortfall ratio between the lower and upper bounds is well-approximated by a sigmoid function of the relative subproblem size, with parameters that can be predicted from low-dimensional summary statistics of the problem.</summary>
+    <category term="q-fin.MF" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-27T17:32:57Z</published>
+    <arxiv:primary_category term="q-fin.MF"/>
+    <author>
+      <name>Ruslan Tepelyan</name>
+    </author>
+    <author>
+      <name>Daniel Lam</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/quant-ph/9803046v1</id>
+    <title>The Concept of Experimental Accuracy and Simultaneous Measurements of Position and Momentum</title>
+    <updated>1998-03-17T18:46:23Z</updated>
+    <link href="https://arxiv.org/abs/quant-ph/9803046v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/quant-ph/9803046v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  The concept of experimental accuracy is investigated in the context of the unbiased joint measurement processes defined by Arthurs and Kelly. A distinction is made between the errors of retrodiction and prediction. Four error-disturbance relationships are derived, analogous to the single error-disturbance relationship derived by Braginsky and Khalili in the context of single measurements of position only. A retrodictive and a predictive error-error relationship are also derived. The connection between these relationships and the extended Uncertainty Principle of Arthurs and Kelly is discussed. The similarities and differences between the quantum mechanical and classical concepts of experimental accuracy are explored. It is argued that these relationships provide grounds for questioning Uffink's conclusion, that the concept of a simultaneous measurement of non-commuting observables is not fruitful.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>1998-03-17T18:46:23Z</published>
+    <arxiv:comment>15 pages. 0 figures. To be published in International Journal of Theoretical Physics</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Int.J.Theor.Phys. 37 (1998) 1491-1510</arxiv:journal_ref>
+    <author>
+      <name>D. M. Appleby</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1706.07172v1</id>
+    <title>Self-organized compound pattern and pulsation of dissipative solitons in a passively mode-locked fiber laser</title>
+    <updated>2017-06-22T05:39:16Z</updated>
+    <link href="https://arxiv.org/abs/1706.07172v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1706.07172v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We experimentally observe soliton self-organization and pulsation in a passively mode-locked fiber laser. The optomechanical interaction in the optical fiber is key to the formation of equidistant soliton bunches. These solitons simultaneously undergo a pulsation process with a period corresponding to tens of the cavity round trip time. Using the dispersive Fourier transformation technique, we find that the Kelly sidebands in the shot-to-shot spectra appear periodically, synchronizing with the pulsation.</summary>
+    <category term="physics.optics" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-06-22T05:39:16Z</published>
+    <arxiv:primary_category term="physics.optics"/>
+    <author>
+      <name>Zhenhong Wang</name>
+    </author>
+    <author>
+      <name>Zhi Wang</name>
+    </author>
+    <author>
+      <name>Yange Liu</name>
+    </author>
+    <author>
+      <name>Ruijing He</name>
+    </author>
+    <author>
+      <name>Jian Zhao</name>
+    </author>
+    <author>
+      <name>Guangdou Wang</name>
+    </author>
+    <author>
+      <name>Shangcheng Wang</name>
+    </author>
+    <author>
+      <name>Guang Yang</name>
+    </author>
+    <arxiv:doi>10.1364/OL.43.000478</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1364/OL.43.000478" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2008.12908v2</id>
+    <title>Quantum dynamics under simultaneous and continuous measurement of noncommutative observables</title>
+    <updated>2021-01-12T13:43:07Z</updated>
+    <link href="https://arxiv.org/abs/2008.12908v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2008.12908v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We consider simultaneous and continuous measurement of two noncommutative observables of the system whose commutator is not necessarily a $c$-number. We revisit the Arthurs-Kelly model and generalize it to describe the simultaneous measurement of two observables of the system. Using this generalized model, we continuously measure the system by following the scheme proposed by Scott and Milburn [Scott and Milburn, Phys. Rev. A 63, 042101 (2001)]. We find that the unconditioned master equation reduces to the Lindblad form in the continuous limit. In addition, we find that the master equation does not contain a cross term of these two measurements. Finally, we propose a scheme to prepare the state of a two-level system in an external field by feedback control based on the simultaneous, continuous measurement of the two observables.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cond-mat.stat-mech" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-08-29T04:45:42Z</published>
+    <arxiv:comment>12 pages, 4 figures</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Phys. Rev. A 102, 062216 (2020)</arxiv:journal_ref>
+    <author>
+      <name>Chao Jiang</name>
+    </author>
+    <author>
+      <name>Gentaro Watanabe</name>
+    </author>
+    <arxiv:doi>10.1103/PhysRevA.102.062216</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1103/PhysRevA.102.062216" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2109.00581v1</id>
+    <title>Effects of the free evolution in the Arthurs-Kelly model of simultaneous measurement and in the retrodictive predictions of the Heisenberg uncertainty relations</title>
+    <updated>2021-09-01T19:17:39Z</updated>
+    <link href="https://arxiv.org/abs/2109.00581v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2109.00581v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The simultaneous measurement approach of Arthurs and Kelly has been a significant tool for the better understanding of the measurement process in quantum mechanics. This model considers a strong interaction Hamiltonian by discarding the free evolution part. In this work, we study the effect of the full dynamics -- taking into account the free Hamiltonian -- on the optimal limits of retrodictive and predictive accuracy of the simultaneous measurement process of position and momentum observables. To do that, we consider a minimum uncertainty Gaussian state as the system under inspection, which allows to carry out an optimal simultaneous measurement. We show that the inclusion of the free Hamiltonian induces a spreading on the probability density of the measurement setting, which increases the value of the product of the variances of the so-called retrodictive and predictive error operators, this is equivalent to a reduction in the accuracy of the measurement.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-09-01T19:17:39Z</published>
+    <arxiv:comment>24 pages, 3 figures, sent for publication</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>European Physical Journal Plus (2021) 136:954</arxiv:journal_ref>
+    <author>
+      <name>J A Mendoza-Fierro</name>
+    </author>
+    <author>
+      <name>L M Arévalo Aguilar</name>
+    </author>
+    <author>
+      <name>V M Velázquez Aguilar</name>
+    </author>
+    <arxiv:doi>10.1140/epjp/s13360-021-01943-6</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1140/epjp/s13360-021-01943-6" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/quant-ph/9803047v2</id>
+    <title>Maximal Accuracy and Minimal Disturbance in the Arthurs-Kelly Simultaneous Measurement Process</title>
+    <updated>1998-09-17T23:31:22Z</updated>
+    <link href="https://arxiv.org/abs/quant-ph/9803047v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/quant-ph/9803047v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  The accuracy of the Arthurs-Kelly model of a simultaneous measurement of position and momentum is analysed using concepts developed by Braginsky and Khalili in the context of measurements of a single quantum observable. A distinction is made between the errors of retrodiction and prediction. It is shown that the distribution of measured values coincides with the initial state Husimi function when the retrodictive accuracy is maximised, and that it is related to the final state anti-Husimi function (the P representation of quantum optics) when the predictive accuracy is maximised. The disturbance of the system by the measurement is also discussed. A class of minimally disturbing measurements is characterised. It is shown that the distribution of measured values then coincides with one of the smoothed Wigner functions described by Cartwright.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>1998-03-17T20:20:07Z</published>
+    <arxiv:comment>12 pages, 0 figures. AMS-Latex. Earlier version replaced with final published version</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>J.Phys.A31:6419-6436,1998</arxiv:journal_ref>
+    <author>
+      <name>D. M. Appleby</name>
+    </author>
+    <arxiv:doi>10.1088/0305-4470/31/30/009</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1088/0305-4470/31/30/009" title="doi"/>
+  </entry>
+</feed>

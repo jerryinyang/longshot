@@ -1,0 +1,95 @@
+== Hausch Ziemba Rubinstein Efficiency of the market for racetrack betting
+   2008 | EFFICIENCY OF THE MARKET FOR RACETRACK BETTING | DONALD B. HAUSCH; WILLIAM T. ZIEMBA; MARK RUBINSTEIN | World Scientific Handbook in Financial Economics Series | doi:10.1142/9789812819192_0038 | type=book-chapter
+   1981 | Efficiency of the Market for Racetrack Betting | Donald B. Hausch; William T. Ziemba; Mark Rubinstein | Management Science | doi:10.1287/mnsc.27.12.1435 | type=journal-article
+   2024 | EFFICIENCY OF THE MARKET FOR RACETRACK BETTING | DONALD B. HAUSCH; WILLIAM T. ZIEMBA; MARK RUBINSTEIN | World Scientific Series in Finance | doi:10.1142/9789811285530_0016 | type=book-chapter
+   2008 | Efficiency Of Racetrack Betting Markets |  |  | doi:10.1142/9789812819192 | type=edited-book
+== Hodges Tompkins Ziemba favorite-longshot bias S&P 500 FTSE 100 index futures options
+   2012 | The Favorite-Longshot Bias in S&amp;P 500 and FTSE 100 Index Futures Options: The Return to Bets and the Cost of Insurance | Robert G. Tompkins; William T. Ziemba; Stewart D. Hodges | Calendar Anomalies and Arbitrage | doi:10.1142/9789814405461_0022 | type=book-chapter
+   2008 | The Favorite-Longshot Bias in S&amp;P 500 and FTSE 100 Index Futures Options: The Return to Bets and the Cost of Insurance | Robert G. Tompkins; William T. Ziemba; Stewart D. Hodges | Handbook of Sports and Lottery Markets | doi:10.1016/b978-044450744-0.50012-3 | type=book-chapter
+   2003 | The Favorite/Long-Shot Bias in S&amp;P 500 and Ftse 100 Index Futures Options: The Return to Bets and the Cost of Insurance | Stewart D. Hodges; Robert George Tompkins; William T. Ziemba |  | doi:10.2139/ssrn.424421 | type=posted-content
+   2007 | Market Manipulation and the Favorite-Longshot Bias | Stefan Winter |  | doi:10.2139/ssrn.964976 | type=posted-content
+== Santa-Clara Saretto Option strategies: good deals and margin calls
+   2005 | Option Strategies: Good Deals and Margin Calls | Alessio Saretto; Pedro Santa-Clara |  | doi:10.2139/ssrn.681643 | type=posted-content
+   2009 | Option strategies: Good deals and margin calls | Pedro Santa-Clara; Alessio Saretto | Journal of Financial Markets | doi:10.1016/j.finmar.2009.01.002 | type=journal-article
+   2010 | Optimal Option Portfolio Strategies | José Faias; Pedro Santa-Clara |  | doi:10.2139/ssrn.1569380 | type=posted-content
+   2017 | Optimal Option Portfolio Strategies: Deepening the Puzzle of Index Option Mispricing | José Afonso Faias; Pedro Santa-Clara | Journal of Financial and Quantitative Analysis | doi:10.1017/s0022109016000831 | type=journal-article
+== Brunnermeier Nagel Pedersen Carry trades and currency crashes
+   2008 | Carry Trades and Currency Crashes | Markus Brunnermeier; Stefan Nagel; Lasse Pedersen |  | doi:10.3386/w14473 | type=report
+   2008 | Carry Trades and Currency Crashes | Markus K. Brunnermeier; Stefan Nagel; Lasse H. Pedersen | NBER Macroeconomics Annual | doi:10.1086/593088 | type=journal-article
+   2008 | Crash-Neutral Currency Carry Trades | Jakub W. Jurek |  | doi:10.2139/ssrn.1262934 | type=posted-content
+   2010 | Currency Carry Trades | Travis Berge; Òscar Jordà; Alan Taylor |  | doi:10.3386/w16491 | type=report
+== Rietz The equity risk premium a solution
+   1988 | The equity risk premium a solution | Thomas A. Rietz | Journal of Monetary Economics | doi:10.1016/0304-3932(88)90172-9 | type=journal-article
+   1988 | The Equity Risk Premium: A Solution? | Edward C. Prescott; Rajnish Mehra |  | doi:10.21034/wp.389 | type=posted-content
+   2008 | Discussion: “The Worldwide Equity Premium: A Smaller Puzzle” and “History and the Equity Risk Premium” | Stephen F. LeRoy | Handbook of the Equity Risk Premium | doi:10.1016/b978-044450899-7.50025-7 | type=book-chapter
+   2008 | Discussion: Understanding the Equity Risk Premium Puzzle | Hanno Lustig | Handbook of the Equity Risk Premium | doi:10.1016/b978-044450899-7.50017-8 | type=book-chapter
+== Barro Rare disasters and asset markets in the twentieth century
+   2006 | Rare Disasters and Asset Markets in the Twentieth Century* | Robert J Barro | Quarterly Journal of Economics | doi:10.1162/qjec.121.3.823 | type=journal-article
+   2007 | Rare Disasters, Asset Prices, and Welfare Costs | Robert Barro |  | doi:10.3386/w13690 | type=report
+   2009 | Rare Disasters, Asset Prices, and Welfare Costs | Robert J Barro | American Economic Review | doi:10.1257/aer.99.1.243 | type=journal-article
+   2011 | Rare Macroeconomic Disasters | Robert Barro; José Ursúa |  | doi:10.3386/w17328 | type=report
+== Krasker The peso problem in testing the efficiency of forward exchange markets
+   1980 | The ‘peso problem’ in testing the efficiency of forward exchange markets | William S. Krasker | Journal of Monetary Economics | doi:10.1016/0304-3932(80)90031-8 | type=journal-article
+   2023 | The Empirical Evidence on the Efficiency of Forward and Futures Foreign Exchange Markets | Robert J. Hodrick | Empirical Evidence on the Efficiency of Forward and Futures Foreign Exchange Markets | doi:10.1201/9781003420385-1 | type=book-chapter
+   None | Efficiency of Australian foreign exchange and forward markets : an empirical analysis | ; Dominic J. McGrath |  | doi:10.14264/219182 | type=dissertation
+   2023 | Empirical Evidence on the Efficiency of Forward and Futures Foreign Exchange Markets | Robert J. Hodrick |  | doi:10.1201/9781003420385 | type=book
+== Carr Wu Variance risk premiums
+   2008 | Variance Risk Premiums | Peter Carr; Liuren Wu | Review of Financial Studies | doi:10.1093/rfs/hhn038 | type=journal-article
+   2004 | Variance Risk Premia | Liuren Wu; Peter P. Carr |  | doi:10.2139/ssrn.577222 | type=posted-content
+   2019 | Credit Variance Risk Premiums | Manuel Ammann; Mathis Moerke |  | doi:10.2139/ssrn.3409082 | type=posted-content
+   2023 | Variance Risk Premiums and Aging Firms | Thaddeus Neururer |  | doi:10.2139/ssrn.4374914 | type=posted-content
+== Broadie Chernov Johannes Understanding index option returns
+   2007 | Understanding Index Option Returns | Mark Broadie; Michael Slater Johannes; Mikhail Chernov |  | doi:10.2139/ssrn.965739 | type=posted-content
+   2009 | Understanding Index Option Returns | Mark Broadie; Mikhail Chernov; Michael Johannes | Review of Financial Studies | doi:10.1093/rfs/hhp032 | type=journal-article
+   2004 | Model Specification and Risk Premia: Evidence from Futures Options | Mark Broadie; Michael Slater Johannes; Mikhail Chernov |  | doi:10.2139/ssrn.504642 | type=posted-content
+   2007 | Model Specification and Risk Premia: Evidence from Futures Options | MARK BROADIE; MIKHAIL CHERNOV; MICHAEL JOHANNES | The Journal of Finance | doi:10.1111/j.1540-6261.2007.01241.x | type=journal-article
+== Jurek Stafford The cost of capital for alternative investments
+   2013 | The Cost of Capital for Alternative Investments | Jakub Jurek; Erik Stafford |  | doi:10.3386/w19643 | type=report
+   2013 | The Cost of Capital for Alternative Investments | Jakub W. Jurek; Erik Stafford |  | doi:10.2139/ssrn.1910719 | type=posted-content
+   2015 | The Cost of Capital for Alternative Investments | JAKUB W. JUREK; ERIK STAFFORD | The Journal of Finance | doi:10.1111/jofi.12269 | type=journal-article
+   2024 | Cost of Making Investments | Chander Shekhar | Capital Investments | doi:10.4135/9781071958582 | type=other
+== Erikson Wlezien Are political markets really superior to polls as election predictors
+   2008 | Are Political Markets Really Superior to Polls as Election Predictors? | R. S. Erikson; C. Wlezien | Public Opinion Quarterly | doi:10.1093/poq/nfn010 | type=journal-article
+   2012 | Markets vs. polls as election predictors: An historical assessment | Robert S. Erikson; Christopher Wlezien | Electoral Studies | doi:10.1016/j.electstud.2012.04.008 | type=journal-article
+   2018 | Forecasting the 2018 Midterm Election using National Polls and District Information | Joseph Bafumi; Robert S. Erikson; Christopher Wlezien | PS: Political Science &amp; Politics | doi:10.1017/s1049096518001579 | type=journal-article
+   2020 | Forecasting the 2020 Presidential Election: Leading Economic Indicators, Polls, and the Vote | Robert S. Erikson; Christopher Wlezien | PS: Political Science &amp; Politics | doi:10.1017/s1049096520001481 | type=journal-article
+== Rothschild Forecasting elections comparing prediction markets polls and their biases
+   2012 | COMPARING THE FORECASTING ACCURACY OF PREDICTION MARKETS AND POLLS FOR TAIWAN’S PRESIDENTIAL AND MAYORAL ELECTIONS | Chen-yuan Tung; Tzu-Chuan Chou; Jih-wen Lin; Hsin-yi Lin | The Journal of Prediction Markets | doi:10.5750/jpm.v5i3.490 | type=journal-article
+   2019 | Polls to probabilities: Comparing prediction markets and opinion polls | J. James Reade; Leighton Vaughan Williams | International Journal of Forecasting | doi:10.1016/j.ijforecast.2018.04.001 | type=journal-article
+   2012 | COMPARING PREDICTION MARKET PRICES AND OPINION POLLS IN POLITICAL ELECTIONS | Lionel Page | The Journal of Prediction Markets | doi:10.5750/jpm.v2i1.437 | type=journal-article
+   2015 | Forecasting elections with non-representative polls | Wei Wang; David Rothschild; Sharad Goel; Andrew Gelman | International Journal of Forecasting | doi:10.1016/j.ijforecast.2014.06.001 | type=journal-article
+== Wolfers Zitzewitz Prediction Markets Journal of Economic Perspectives 2004
+   2004 | Prediction Markets | Justin Wolfers; Eric Zitzewitz | Journal of Economic Perspectives | doi:10.1257/0895330041371321 | type=journal-article
+   2004 | Prediction Markets | Justin Wolfers; Eric Zitzewitz |  | doi:10.3386/w10504 | type=report
+   2004 | Prediction Markets | Justin Wolfers; Eric W. Zitzewitz |  | doi:10.2139/ssrn.560070 | type=posted-content
+   2012 | Prediction Markets for Economic Forecasting | Erik Snowberg; Justin Wolfers; Eric Zitzewitz |  | doi:10.3386/w18222 | type=report
+== Ali Some evidence of the efficiency of a speculative market Econometrica
+   1979 | Some Evidence of the Efficiency of a Speculative Market | Mukhtar M. Ali | Econometrica | doi:10.2307/1914189 | type=journal-article
+   2008 | SOME EVIDENCE OF THE EFFICIENCY OF A SPECULATIVE MARKET | MUKHTAR M. ALI | World Scientific Handbook in Financial Economics Series | doi:10.1142/9789812819192_0044 | type=book-chapter
+   1992 | Market for Information: Experimental Evidence | Shyam Sunder | Econometrica | doi:10.2307/2951588 | type=journal-article
+   2002 | Some Anomalous Evidence Regarding Market Efficiency | Michael C. Jensen (Deceased) |  | doi:10.2139/ssrn.244159 | type=posted-content
+== Asch Quandt Efficiency and profitability in exotic bets
+   1987 | Efficiency and Profitability in Exotic Bets | Peter Asch; Richard E. Quandt | Economica | doi:10.2307/2554443 | type=journal-article
+   2008 | Efficiency and Profitability in Exotic Bets | PETER ASCH; RICHARD E. QUANDT | World Scientific Handbook in Financial Economics Series | doi:10.1142/9789812819192_0045 | type=book-chapter
+   1988 | Betting bias in ‘exotic’ bets | Peter Asch; Richard E. Quandt | Economics Letters | doi:10.1016/0165-1765(88)90117-6 | type=journal-article
+   2008 | Market Efficiency in Racetrack Betting | Peter Asch; Burton G. Malkiel; Richard E. Quandt | World Scientific Handbook in Financial Economics Series | doi:10.1142/9789812819192_0036 | type=book-chapter
+== Jullien Salanie Estimating preferences under risk the case of racetrack bets
+   1998 | Estimating Preferences Under Risk: The Case of Racetrack Bettors | Bruno Jullien; Bernard Salanie |  | doi:10.2139/ssrn.113709 | type=posted-content
+   2000 | Estimating Preferences under Risk: The Case of Racetrack Bettors | Bruno Jullien; Bernard Salanié | Journal of Political Economy | doi:10.1086/262127 | type=journal-article
+   2008 | Empirical Evidence on the Preferences of Racetrack Bettors | Bruno Jullien; Bernard Salanié | Handbook of Sports and Lottery Markets | doi:10.1016/b978-044450744-0.50006-8 | type=book-chapter
+   2006 | Inferring Risk Preferences Using Synthetic Win Bets in Horse Betting 'Exotic' Markets | Philip F. O'Connor |  | doi:10.2139/ssrn.951071 | type=posted-content
+== Cain Law Peel favourite-longshot bias and market efficiency in UK football betting
+   2000 | The Favourite‐Longshot Bias and Market Efficiency in UK Football betting | Michael Cain; David Law; David Peel | Scottish Journal of Political Economy | doi:10.1111/1467-9485.00151 | type=journal-article
+   2003 | The Favourite‐Longshot Bias, Bookmaker Margins and Insider Trading in a Variety of Betting Markets | Michael Cain; David Law; David Peel | Bulletin of Economic Research | doi:10.1111/1467-8586.00174 | type=journal-article
+   2017 | Market efficiency and the favorite–longshot bias: evidence from handball betting markets | Arne Feddersen | The Economics of Sports Betting | doi:10.4337/9781785364556.00013 | type=book-chapter
+   2023 | Risk aversion and favourite–longshot bias in a competitive fixed‐odds betting market | Karl Whelan | Economica | doi:10.1111/ecca.12500 | type=journal-article
+== Sauer The economics of wagering markets
+   2013 | Behavioral Finance and Point Spread Wagering Markets | Greg Durham | The Oxford Handbook of the Economics of Gambling | doi:10.1093/oxfordhb/9780199797912.013.0027 | type=reference-entry
+   2024 | Do profitable wagering strategies indicate an inefficient market? An investigation into simple wagering strategies in Major League Baseball moneyline markets | Robert Lawson; Matt E. Ryan | Applied Economics | doi:10.1080/00036846.2024.2364115 | type=journal-article
+   2018 | Game over? Assessing the impact of the emergence of a profitable wagering strategy in major league baseball wagering markets | Matt E. Ryan; Jackson Celestin | Applied Economics | doi:10.1080/00036846.2018.1430349 | type=journal-article
+   2011 | Point-Spread Wagering Markets' Analogue to Realized Return in Financial Markets | Greg Durham; Mukunthan Santhanakrishnan | Journal of Sports Economics | doi:10.1177/1527002511413777 | type=journal-article
+== Levitt Why are gambling markets organised so differently from financial markets
+   2004 | Why are Gambling Markets Organised so Differently from Financial Markets? | Steven D. Levitt | The Economic Journal | doi:10.1111/j.1468-0297.2004.00207.x | type=journal-article
+   None | If Markets are Efficient Why Has There Been so Much Volatility in Financial Markets? |  | Financial Markets, Money and the Real World | doi:10.4337/9781843765585.00015 | type=other
+   2002 | If Markets are Efficient Why Has There Been so Much Volatility in Financial Markets? | Paul Davidson | Financial Markets, Money and the Real World | doi:10.4337/9781840647402.00015 | type=book-chapter
+   2019 | Chapter 11. Market Failure: Information, Uncertainty, and Financial Markets |  | Economics in Two Lessons | doi:10.1515/9780691186108-016 | type=book-chapter

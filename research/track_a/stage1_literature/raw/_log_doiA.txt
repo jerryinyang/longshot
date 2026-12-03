@@ -1,0 +1,91 @@
+1981 | Efficiency of the Market for Racetrack Betting | Donald B. Hausch; William T. Ziemba; Mark Rubinstein | Management Science | doi:10.1287/mnsc.27.12.1435 | type=journal-article
+   ABS:  Many racetrack bettors have systems. Since the track is a market similar in many ways to the stock market one would expect that the basic strategies would be either fundamental or technical in nature. Fundamental strategies utilize past data available from racing forms, special sources, etc. to “handicap” races. The investor then wagers on one or more horses whose probability of winning exceeds that determined by the odds by an amount sufficient to overcome the track take. Technical systems require less information and only utilize current betting data. They attempt to find inefficiencies in the “market” and bet on such “overlays” when they have positive expected value. Previous studies and our data confirm that for win bets these inefficiencies, which exist for underbet favorites and overbet longshots, are not sufficiently great to result in positive profits. This paper describes a technical system for place and show betting for which it appears to be possible to make substantial positive profits and thus to demonstrate market inefficiency in a weak form sense. Estimated theoretical probabilities of all possible finishes are compared with the actual amounts bet to determine profitable betting situations. Since the amount bet influences the odds and theory suggests that to maximize long run growth a logarithmic utility function is appropriate the resulting model is a nonlinear program. Side calculations generally reduce the number of possible bets in any one race to three or less hence the actual optimization is quite simple. The system was tested on data from Santa Anita and Exhibition Park using exact and approximate solutions (that make the system operational at the track given the limited time available for placing bets) and found to produce substantial positive pr
+   S2: 6ce897c212aa061eaf2ab4aa1e89f2d9bc264ae1 cited=262 pdf=
+   S2-ABS: 
+2003 | The Favorite/Long-Shot Bias in S&amp;P 500 and Ftse 100 Index Futures Options: The Return to Bets and the Cost of Insurance | Stewart D. Hodges; Robert George Tompkins; William T. Ziemba |  | doi:10.2139/ssrn.424421 | type=posted-content
+   ABS: This paper examines whether the favorite/long-shot bias that has been found in gambling markets (particularly horse racing) applies to options markets. We investigate this for the S&amp;P 500 futures, the FTSE 100 futures and the British Pound/US Dollar futures for the seventeen plus years from March 1985 to September 2002. Calls on the FTSE 100 with three months to expiration display a relationship between probabilities and average returns that are very similar to the favorite/long-shot bias in horse racing markets pointed out by Ali (1979), Snyder (1978) and Ziemba &amp; Hausch (1986). There are slight profits from deep in-the-money calls on the S&amp;P 500 futures and increasingly greater losses as the call options are out-of-the-money. For 3 month calls on the FTSE 100 futures, the favorite bias is not found, but a significant long-shot bias has existed for the deepest out of the money options. For call options in both markets, for the one month horizon, only a longshot bias is found. For the put options on both markets, and for both 3 month and 1 month horizons, we find evidence consistent with the hypothesis that investors tend to overpay for all put options as an expected cost of insurance. The patterns of average returns is analogous to the favorite/longshot bias in racing markets. For options on the British Pound/US Dollar, there does not appear to be any systematic favorite/long-shot bias for either calls or puts.
+   S2: d82bc4d417987787f0e214b73af2c9fa8fb7ce59 cited=28 pdf=https://doi.org/10.2139/ssrn.424421
+   S2-ABS: 
+2008 | The Favorite-Longshot Bias in S&amp;P 500 and FTSE 100 Index Futures Options: The Return to Bets and the Cost of Insurance | Robert G. Tompkins; William T. Ziemba; Stewart D. Hodges | Handbook of Sports and Lottery Markets | doi:10.1016/b978-044450744-0.50012-3 | type=book-chapter
+   ABS: 
+   S2: none HTTP Error 404: Not Found
+2009 | Option strategies: Good deals and margin calls | Pedro Santa-Clara; Alessio Saretto | Journal of Financial Markets | doi:10.1016/j.finmar.2009.01.002 | type=journal-article
+   ABS: 
+   S2: 7ce7704e569d36c1ea9f30a816f8fcacd591f2d5 cited=168 pdf=https://escholarship.org/content/qt0499w44p/qt0499w44p.pdf?t=krn8fl
+   S2-ABS: 
+2008 | Carry Trades and Currency Crashes | Markus K. Brunnermeier; Stefan Nagel; Lasse H. Pedersen | NBER Macroeconomics Annual | doi:10.1086/593088 | type=journal-article
+   ABS: 
+   S2: 6200cf1fc69d0c50073ca10e00f0a17f1c42b02d cited=1061 pdf=https://www.nber.org/papers/w14473.pdf
+   S2-ABS: 
+1988 | The equity risk premium a solution | Thomas A. Rietz | Journal of Monetary Economics | doi:10.1016/0304-3932(88)90172-9 | type=journal-article
+   ABS: 
+   S2: 19eb7d834c2fa4f2b3c10281e029e210fcdfd8e8 cited=1397 pdf=
+   S2-ABS: 
+2006 | Rare Disasters and Asset Markets in the Twentieth Century* | Robert J Barro | Quarterly Journal of Economics | doi:10.1162/qjec.121.3.823 | type=journal-article
+   ABS: 
+   S2: e31d7435874b69347cbbf60546108433d2523e66 cited=2158 pdf=https://dash.harvard.edu/bitstreams/7312037c-67b1-6bd4-e053-0100007fdf3b/download
+   S2-ABS: The potential for rare economic disasters explains a lot of asset-pricing puzzles. I calibrate disaster probabilities from the twentieth century global history, especially the sharp contractions associated with World War I, the Great Depression, and World War II. The puzzles that can be explained include the high equity premium, low risk-free rate, and volatile stock returns. Another mystery that may be resolved is why expected real interest rates were low in the United States during major wars, such as World War II. The model, an extension of work by Rietz, maintains the tractable framework of a representative agent, time-additive and isoelastic preferences, and complete markets. The results hold with i.i.d. shocks to productivity growth in a Lucas-tree type economy and also with the inclusion of capital formation.
+1980 | The ‘peso problem’ in testing the efficiency of forward exchange markets | William S. Krasker | Journal of Monetary Economics | doi:10.1016/0304-3932(80)90031-8 | type=journal-article
+   ABS: 
+   S2: 3aedfc6ecd7444a8146f39f00a89c0e2b163b600 cited=298 pdf=
+   S2-ABS: 
+2008 | Variance Risk Premiums | Peter Carr; Liuren Wu | Review of Financial Studies | doi:10.1093/rfs/hhn038 | type=journal-article
+   ABS: 
+   S2: ee61789ce93bff6274e17f46dbbd797b76a436e6 cited=1216 pdf=https://doi.org/10.2139/ssrn.577222
+   S2-ABS: 
+2009 | Understanding Index Option Returns | Mark Broadie; Mikhail Chernov; Michael Johannes | Review of Financial Studies | doi:10.1093/rfs/hhp032 | type=journal-article
+   ABS: 
+   S2: none HTTP Error 404: Not Found
+2015 | The Cost of Capital for Alternative Investments | JAKUB W. JUREK; ERIK STAFFORD | The Journal of Finance | doi:10.1111/jofi.12269 | type=journal-article
+   ABS: ABSTRACTTraditional risk factor models indicate that hedge funds capture pre‐fee alphas of 6% to 10% per annum over the period from 1996 to 2012. At the same time, the hedge fund return series is not reliably distinguishable from the returns of mechanical S&amp;P 500 put‐writing strategies. We show that the high excess returns to hedge funds and put‐writing are consistent with an equilibrium in which a small subset of investors specialize in bearing downside market risks. Required rates of return in such an equilibrium can dramatically exceed those suggested by traditional models, affecting inference about the attractiveness of these investments.
+   S2: none HTTP Error 404: Not Found
+2008 | Are Political Markets Really Superior to Polls as Election Predictors? | R. S. Erikson; C. Wlezien | Public Opinion Quarterly | doi:10.1093/poq/nfn010 | type=journal-article
+   ABS: 
+   S2: 4a0d9bd28954e1b4fb398a7f1e3afef8691e7a51 cited=152 pdf=
+   S2-ABS: 
+2004 | Prediction Markets | Justin Wolfers; Eric Zitzewitz | Journal of Economic Perspectives | doi:10.1257/0895330041371321 | type=journal-article
+   ABS: We analyze the extent to which simple markets can be used to aggregate disperse information into efficient forecasts of uncertain future events. Drawing together data from a range of prediction contexts, we show that market-generated forecasts are typically fairly accurate, and that they outperform most moderately sophisticated benchmarks. Carefully designed contracts can yield insight into the market's expectations about probabilities, means and medians, and also uncertainty about these parameters. Moreover, conditional markets can effectively reveal the market's beliefs about regression coefficients, although we still have the usual problem of disentangling correlation from causation. We discuss a number of market design issues and highlight domains in which prediction markets are most likely to be useful.
+   S2: 1e61693a6eedb2265f4ca339c0383fe74e95f9d2 cited=933 pdf=https://doi.org/10.3386/w10504
+   S2-ABS: 
+1979 | Some Evidence of the Efficiency of a Speculative Market | Mukhtar M. Ali | Econometrica | doi:10.2307/1914189 | type=journal-article
+   ABS: 
+   S2: 109f1b352bbd2c8f891eaaa2f9cc534d8b898642 cited=78 pdf=
+   S2-ABS: 
+1987 | Efficiency and Profitability in Exotic Bets | Peter Asch; Richard E. Quandt | Economica | doi:10.2307/2554443 | type=journal-article
+   ABS: 
+   S2: 9d8d675b74b2c0d508b53decd624c0c523473b76 cited=76 pdf=
+   S2-ABS: 
+2000 | Estimating Preferences under Risk: The Case of Racetrack Bettors | Bruno Jullien; Bernard Salanié | Journal of Political Economy | doi:10.1086/262127 | type=journal-article
+   ABS: 
+   S2: 7a5ce12045a03da5bdfd8b111725886d41621084 cited=299 pdf=https://doi.org/10.2139/ssrn.113709
+   S2-ABS: 
+2000 | The Favourite‐Longshot Bias and Market Efficiency in UK Football betting | Michael Cain; David Law; David Peel | Scottish Journal of Political Economy | doi:10.1111/1467-9485.00151 | type=journal-article
+   ABS: It is shown that the individual fixed‐odds betting market on UK football exhibits the same favourite‐longshot bias as that found in horse‐racing. The bias appears both in betting on results (home win, away win or draw) and in betting on specific scores, and there are certain trading rules which appear to be profitable. Poisson and Negative Binomial regressions are carried out to estimate the mean number of goals scored by a team in a match with given market odds for the various outcomes. Tables of odds for individual scores are derived and these appear to fit the actual outcomes far better than those of the bookmaker.
+   S2: 25ed3acdc1785a4b6b30efe379c8acd4590a281d cited=152 pdf=
+   S2-ABS: 
+2004 | Why are Gambling Markets Organised so Differently from Financial Markets? | Steven D. Levitt | The Economic Journal | doi:10.1111/j.1468-0297.2004.00207.x | type=journal-article
+   ABS: 
+   S2: b14cb4c38c75dc25315e7ab086c6b9467e6f86af cited=436 pdf=
+   S2-ABS: 
+1982 | Racetrack betting and informed behavior | Peter Asch; Burton G. Malkiel; Richard E. Quandt | Journal of Financial Economics | doi:10.1016/0304-405x(82)90012-5 | type=journal-article
+   ABS: 
+   S2: aa05ab16c0f3420233eff3f5d0937c5c3ebf38b5 cited=174 pdf=
+   S2-ABS: 
+2026 | Zero-Price Contracts and the Favorite-Longshot Bias in CPI Prediction Markets | David Krause |  | doi:10.2139/ssrn.7087538 | type=posted-content
+   ABS: This study examines the favorite-longshot bias in the Consumer Price Index (CPI) prediction markets on the Kalshi platform. Analyzing 95 contracts across 12 months with 58,138 price observations, we find no evidence of the classic favorite-longshot bias. Contracts priced at zero exhibited perfect calibration, winning 0% of the time. When excluding zero-price contracts, lowprobability contracts (prices between 0.01 and 0.28) showed slight overpricing with a bias of-0.08 (p &amp;lt; 0.001), while high-probability contracts (prices above 0.70) were well-calibrated with a bias of-0.03 (p = 0.589). The overall market outperformed random guessing by 26.6% (Brier Score = 0.1835). These findings suggest that CPI prediction markets are efficient at the extremes and do not exhibit the favorite-longshot bias commonly found in sports betting markets. We discuss implications for market design and the interpretation of prediction market prices as information aggregation mechanisms.
+   S2: none HTTP Error 404: Not Found
+2026 | Market Efficiency and the Favorite-Longshot Bias in Unemployment Prediction Markets | David Krause |  | doi:10.2139/ssrn.7110758 | type=posted-content
+   ABS: This paper examines whether the unemployment prediction markets on the Kalshi platform exhibit the classic favorite-longshot bias. Analyzing 287 unique contracts traded between July 2021 and March 2026, I find clear evidence of the classic favorite-longshot bias. Longshots, which are contracts priced below $0.30, show a statistically significant negative bias of-0.077 (p &amp;lt; 0.001), meaning these low-probability contracts are systematically overpriced relative to their actual win rate of just 4.0%. The overall market bias of-0.054 is also statistically significant (p = 0.006), suggesting a general tendency toward overpricing. Favorites, by contrast, are wellcalibrated with a bias of-0.028 that is not statistically significant (p = 0.364). Despite this bias, the market is remarkably efficient overall, with a Brier Score of 0.1106 representing a 55.8% improvement over random guessing. Calibration is strong across most price ranges, with significant deviations only at the lowest price intervals. These findings suggest that while unemployment prediction markets are highly informative, their prices for extreme outcomes should be interpreted with caution. I discuss implications for market design and for researchers and practitioners who use prediction market prices as forecasting inputs.
+   S2: none HTTP Error 404: Not Found
+2012 | EVIDENCE ON THE FAVORITE-LONGSHOT BIAS AS A SUPPLY-SIDE PHENOMENON | Matti Metsola | The Journal of Prediction Markets | doi:10.5750/jpm.v4i1.473 | type=journal-article
+   ABS: The favorite-longshot bias has been referred to as the most longstanding empirical regularity in literature concerning decision-making under uncertainty, as well as a central theme of the literature on betting. However, it has defied authoritative explanation to date. Several attempts have been offered to explain the bias. They can be divided to two main categories: demand-oriented and supply-oriented explanations. This article argues in favour of supply-side explanations. The study is based on comparison of bookmaker odds to betting exchange odds in three betting markets. The data obtained illustrate that the disparity between bookmaker odds and betting exchange prices increases rapidly as the implied probability of the event decreases. This provides an explanation of the favorite-longshot bias which is consistent with earlier empirical research, showing declining expected returns on bets as odds increase. In addition, this explanation is consistent with the evidence concerning the volume of bets actually received by bookmakers.
+   S2: 25e297d14c31d7c2b8eb221ec144cad7ffd4d22e cited=3 pdf=
+   S2-ABS: 
+2025 | Estimating expected loss rates in betting markets: theory and evidence | Tadgh Hegarty; Karl Whelan | Applied Economics | doi:10.1080/00036846.2025.2507979 | type=journal-article
+   ABS: 
+   S2: 2b6bb16e7b0ff1824627b39a508cbe5786e022c8 cited=2 pdf=https://www.tandfonline.com/doi/pdf/10.1080/00036846.2025.2507979?needAccess=true
+   S2-ABS: ABSTRACT Gamblers commonly use the overround – the sum of the inverses of the decimal odds – to estimate a bookmaker’s profit margin and this quantity has been used in various academic studies to proxy for bookmaker profitability. We show that if betting markets are efficient, in the sense of each bet on a contest having the same expected return, then this method of calculating returns on bets (and profits for bookmakers) is correct. However, if bookmakers set higher profit margins for bets with lower probabilities of winning (as implied by the evidence on favourite-longshot bias), then an equal-weighted average of loss rates across each of the available bets will be higher than predicted by this widely recommended calculation. We provide evidence from betting on soccer and tennis to illustrate that average loss rates across all available bets are consistently higher than predicted by the conventional calculation and that this difference is substantial.
+2023 | Calculating the Bookmaker's Margin Why Bets Lose More on Average than You are Warned | Karl Whelan; Tadgh Hegarty |  | doi:10.2139/ssrn.4374924 | type=posted-content
+   ABS: 
+   S2: 87962145a08192b45514452db5ecbb2a17c4da97 cited=2 pdf=https://doi.org/10.2139/ssrn.4374924
+   S2-ABS: 

@@ -1,0 +1,246 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/trGBJq5L1rw7+E7kFDCQnCyFVY8</id>
+  <title>arXiv Query: search_query=all:parlay&amp;id_list=&amp;start=0&amp;max_results=10</title>
+  <updated>2026-12-03T11:59:22Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:parlay&amp;start=0&amp;max_results=10&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>18</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2607.18299v3</id>
+    <title>LOPMM: A Low-Order Parlay Market Maker</title>
+    <updated>2026-10-05T23:34:21Z</updated>
+    <link href="https://arxiv.org/abs/2607.18299v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.18299v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Parlays - joint contracts on the simultaneous resolution of several events - are among the most heavily traded products in betting markets, but prediction markets have struggled to offer them natively. The family of parlays over $M$ binary events is exponentially large, and the mechanisms that could price it either cannot be computed at that scale or need to pay for the same information multiple times. We start from an empirical observation that reframes the obstacle. On Kalshi order flow, most of the trades are placed on low-order parlays. For example, on Kalshi 7 days of traded parlay data, $87.03\%$ of the trades have at most 13 legs and $95.13\%$ have at most 20, with trade counts bounded by geometrical decay in increasing leg numbers. Given this concentration, and the structural correlation between parlays that share legs, current designs waste most of either their computation or their subsidy.
+  We propose Low-Order Parlay Market Maker (LOPMM), which keeps a separate book for each combination of legs to stay tractable, then shares information from lower-order parlays into the higher-order ones containing them to reduce the market maker's loss. We formalize the observed concentration as a low-order flow condition. Empirically, LOPMM substantially reduces the cost of supporting parlay trading. On synthetic low-order flow, its losses remain close to that of running the base markets alone. On a replay of 83 Kalshi NBA games, independent parlay books lose \$174,050 in aggregate while LOPMM earns \$31 under the same liquidity parameter. Its computational cost depends on the order (m) of the requested parlay rather than the number (M) of base events, requiring $Θ(4^m)$ work per quote and $Θ(5^m)$ per full trade. We complement these empirical results with theoretical guarantees ...</summary>
+    <category term="cs.GT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-07-13T19:18:37Z</published>
+    <arxiv:primary_category term="cs.GT"/>
+    <author>
+      <name>Niusha Moshrefi</name>
+    </author>
+    <author>
+      <name>Ranvir Rana</name>
+    </author>
+    <author>
+      <name>Pramod Viswanath</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2603.26620v1</id>
+    <title>Optimal Parlay Wagering and Whitrow Asymptotics: A State-Price and Implicit-Cash Treatment</title>
+    <updated>2026-03-27T17:17:21Z</updated>
+    <link href="https://arxiv.org/abs/2603.26620v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.26620v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>For independent multi-outcome events under multiplicative parlay pricing, we give a short exact proof of the optimal Kelly strategy using the implicit-cash viewpoint. The proof is entirely eventwise. One first solves each event in isolation. The full simultaneous optimizer over the entire menu of singles, doubles, triples, and higher parlays is then obtained by taking the outer product of the one-event Kelly strategies. Equivalently, the optimal terminal wealth factorizes across events. This yields an immediate active-leg criterion: a parlay is active if and only if each of its legs is active in the corresponding one-event problem. The result recovers, in a more transparent state-price form, the log-utility equivalence between simultaneous multibetting and sequential Kelly betting.
+  We then study what is lost when one forbids parlays and allows only singles. In a low-edge regime and on a fixed active support, the exact parlay optimizer supplies the natural reference point. The singles-only problem is a first-order truncation of the factorized wealth formula. A perturbative expansion shows that the growth-rate loss from forbidding parlays is $\OO(\eps^4)$, while the optimal singles stakes deviate from the isolated one-event Kelly stakes only at cubic order. This yields a clean explanation of Whitrow's empirical near-proportionality phenomenon: the simultaneous singles-only optimizer is obtained from the isolated eventwise optimizer by an event-specific cubic shrinkage, so the portfolios agree through second order and differ only by a small blockwise drag.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.PM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-03-27T17:17:21Z</published>
+    <arxiv:comment>10 pages, 0 figures</arxiv:comment>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Christopher D. Long</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2603.22596v3</id>
+    <title>ParlayMarket: Automated Market Making for Parlay-style Joint Contracts</title>
+    <updated>2026-08-10T16:26:01Z</updated>
+    <link href="https://arxiv.org/abs/2603.22596v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.22596v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Prediction markets are powerful mechanisms for information aggregation, but existing designs are optimized for single-event contracts. Traders frequently express beliefs about joint outcomes - sports parlays, conditional forecasts, multi-scenario financial bets. Current platforms either prohibit such trades or rely on ad hoc mechanisms that ignore correlation structure, resulting in inefficient prices and fragmented liquidity. We introduce \textbf{\textit{ParlayMarket}}, an automated market-maker for parlay-style joint contracts. The mechanism maintains a shared pairwise exponential-family belief state, so all base and parlay prices are marginals of one coherent distribution. This compresses the $2^M$ outcome space into $O(M^2)$ sufficient statistics and allows one liquidity pool to support an exponentially large family. Our main result characterizes the resulting learning and loss dynamics. Under repeated trading, prices converge to the best pairwise approximation of the true joint distribution. The induced expected market-maker loss grows at most quadratically in the number of base events, rather than exponentially in the number of listed parlays; moreover, this quadratic dependence is worst-case optimal for dense pairwise dependence, since there are $O(M^2)$ independent correlation directions to learn. Parlay trades are essential to this guarantee: they provide direct constraints on joint outcomes and reduce steady-state error relative to learning from marginal trades alone. Experiments on synthetic correlated markets and historical Kalshi combo data confirm the predicted scaling and show that the mechanism remains effective in realistic market-making settings. Our results demonstrate that combinatorial expressiveness does not require combinatorial capital.</summary>
+    <category term="cs.CE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="econ.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-03-23T21:45:38Z</published>
+    <arxiv:primary_category term="cs.CE"/>
+    <author>
+      <name>Ranvir Rana</name>
+    </author>
+    <author>
+      <name>Viraj Nadkarni</name>
+    </author>
+    <author>
+      <name>Niusha Moshrefi</name>
+    </author>
+    <author>
+      <name>Pramod Viswanath</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2607.14430v1</id>
+    <title>Prices, Probabilities, and Parlays: Systematic Bias in Sports Prediction Markets</title>
+    <updated>2026-07-15T23:53:56Z</updated>
+    <link href="https://arxiv.org/abs/2607.14430v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.14430v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Prediction market prices are routinely interpreted as probabilities, both in academic work and in derivative products built atop these markets. We document two systematic ways this interpretation fails on Kalshi, a major U.S. event-contract exchange, using 23 million moneyline trades across major sport leagues. First, calibration, the agreement between quoted prices and realized event frequencies, is not a static property of a contract: fitting calibration models within time-to-expiry buckets, we find that parameters sit at their perfect-calibration reference values in the middle of a contract's life but depart sharply as expiry approaches. In the final ten minutes before settlement the empirical calibration curve becomes step-like, fitting a Prelec form with curvature parameter well above one, the opposite sign of the canonical lottery-choice fit, consistent with insurance-demand behavior by traders holding losing positions. Second, cross-game parlays on Kalshi are systematically overpriced relative to the product of their contemporaneous leg prices, with overpricing growing in leg count. This holds when the parlay legs are drawn from the TTE regime in which leg-level calibration is essentially perfect, indicating a separate, market-level markup at the parlay-pricing stage. Both deviations are systematic and therefore admit computational correction. Practical use of prediction-market prices as probabilities requires conditioning on time to expiry and on product type, not on price alone.</summary>
+    <category term="cs.SI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-07-15T23:53:56Z</published>
+    <arxiv:primary_category term="cs.SI"/>
+    <author>
+      <name>Niusha Moshrefi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1705.06476v4</id>
+    <title>ParlAI: A Dialog Research Software Platform</title>
+    <updated>2018-03-08T19:58:17Z</updated>
+    <link href="https://arxiv.org/abs/1705.06476v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1705.06476v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We introduce ParlAI (pronounced "par-lay"), an open-source software platform for dialog research implemented in Python, available at http://parl.ai. Its goal is to provide a unified framework for sharing, training and testing of dialog models, integration of Amazon Mechanical Turk for data collection, human evaluation, and online/reinforcement learning; and a repository of machine learning models for comparing with others' models, and improving upon existing architectures. Over 20 tasks are supported in the first release, including popular datasets such as SQuAD, bAbI tasks, MCTest, WikiQA, QACNN, QADailyMail, CBT, bAbI Dialog, Ubuntu, OpenSubtitles and VQA. Several models are integrated, including neural models such as memory networks, seq2seq and attentive LSTMs.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-05-18T08:54:47Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Alexander H. Miller</name>
+    </author>
+    <author>
+      <name>Will Feng</name>
+    </author>
+    <author>
+      <name>Adam Fisch</name>
+    </author>
+    <author>
+      <name>Jiasen Lu</name>
+    </author>
+    <author>
+      <name>Dhruv Batra</name>
+    </author>
+    <author>
+      <name>Antoine Bordes</name>
+    </author>
+    <author>
+      <name>Devi Parikh</name>
+    </author>
+    <author>
+      <name>Jason Weston</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2509.16264v3</id>
+    <title>ParlAI Vote: A Web Platform for Analyzing Gender and Political Bias in Large Language Models</title>
+    <updated>2025-12-02T07:59:17Z</updated>
+    <link href="https://arxiv.org/abs/2509.16264v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.16264v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present ParlAI Vote, an interactive web platform for exploring European Parliament debates and votes, and for testing LLMs on vote prediction and bias analysis. This web system connects debate topics, speeches, and roll-call outcomes, and includes rich demographic data such as gender, age, country, and political group. Users can browse debates, inspect linked speeches, compare real voting outcomes with predictions from frontier LLMs, and view error breakdowns by demographic group. Visualizing the EuroParlVote benchmark and its core tasks of gender classification and vote prediction, ParlAI Vote highlights systematic performance bias in state-of-the-art LLMs. It unifies data, models, and visual analytics in a single interface, lowering the barrier for reproducing findings, auditing behavior, and running counterfactual scenarios. This web platform also shows model reasoning, helping users see why errors occur and what cues the models rely on. It supports research, education, and public engagement with legislative decision-making, while making clear both the strengths and the limitations of current LLMs in political analysis.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.HC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-09-18T04:34:33Z</published>
+    <arxiv:comment>online demo: https://euro-parl-vote-demo.vercel.app/; Video: https://www.youtube.com/@Jinrui-sf2jg</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Wenjie Lin</name>
+    </author>
+    <author>
+      <name>Hange Liu</name>
+    </author>
+    <author>
+      <name>Yingying Zhuang</name>
+    </author>
+    <author>
+      <name>Xutao Mao</name>
+    </author>
+    <author>
+      <name>Jingwei Shi</name>
+    </author>
+    <author>
+      <name>Xudong Han</name>
+    </author>
+    <author>
+      <name>Tianyu Shi</name>
+    </author>
+    <author>
+      <name>Jinrui Yang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1401.7435v1</id>
+    <title>Mobile Services and ICT4D, To the Network Economy - Bridging the Digital Divide, Ethiopia's Case</title>
+    <updated>2014-01-29T08:48:28Z</updated>
+    <link href="https://arxiv.org/abs/1401.7435v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1401.7435v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper presents a development paradigm for Ethiopia, based on appropriate services and innovative use of mobile communications technologies via applications tailored for sectors like business, finance, healthcare, governance, education and infotainment. The experience of other developing countries like India and Kenya is cited so as to adapt those to the Ethiopian context. Notable application areas in the aforementioned sectors have been outlined. The ETC 'next generation network' is taken into consideration, with an emphasis on mobile service offering by the Telco itself and/or third party service providers. In addition, enabling technologies like mobile internet, location-based systems, open interfaces to large telecom networks, specifically service-oriented architecture (SOA), Parlay/JAIN and the like are discussed. The paper points out possible endeavors by such stakeholders like: telecom agencies and network operators; businesses, government and NGOs; entrepreneurs and innovators; technology companies and professionals; as well as researchers and academic institutions. ICT4D through mobile services and their role in bridging the digital divide by building a virtual 'network economy' is presented.</summary>
+    <category term="cs.CY" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2014-01-29T08:48:28Z</published>
+    <arxiv:comment>3rd Scientific Conference on Electrical Engineering, Organized by Ethiopian Society of Electrical Engineers and Electrical and Computer Engineering Department, Addis Ababa University, 22-23 August 2009. Keywords: mobile services, ICT4D, appropriate technologies, telecom in Ethiopia, development, Parlay/JAIN, techno-economics</arxiv:comment>
+    <arxiv:primary_category term="cs.CY"/>
+    <author>
+      <name>Naod Duga Jebessa</name>
+    </author>
+    <author>
+      <name>Henok Getachew Alemayehu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2305.19150v2</id>
+    <title>The Centralizing Effects of Private Order Flow on Proposer-Builder Separation</title>
+    <updated>2023-10-13T05:23:50Z</updated>
+    <link href="https://arxiv.org/abs/2305.19150v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2305.19150v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The current Proposer-Builder Separation (PBS) equilibrium has several builders with different backgrounds winning blocks consistently. This paper considers how that equilibrium will shift when transactions are sold privately via order flow auctions (OFAs) rather than forwarded directly to the public mempool. We discuss a novel model that highlights the augmented value of private order flow for integrated builder searchers. We show that private order flow is complementary to top-of-block opportunities, and therefore integrated builder-searchers are more likely to participate in OFAs and outbid non integrated builders. They will then parlay access to these private transactions into an advantage in the PBS auction, winning blocks more often and extracting higher profits than non-integrated builders. To validate our main assumptions, we construct a novel dataset pairing post-merge PBS outcomes with realized 12-second volatility on a leading CEX (Binance). Our results show that integrated builder-searchers are more likely to win in the PBS auction when realized volatility is high, suggesting that indeed such builders have an advantage in extracting top-of-block opportunities. Our findings suggest that modifying PBS to disentangle the intertwined dynamics between top-of-block extraction and private order flow would pave the way for a fairer and more decentralized Ethereum.</summary>
+    <category term="econ.TH" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-05-30T15:54:07Z</published>
+    <arxiv:primary_category term="econ.TH"/>
+    <author>
+      <name>Tivas Gupta</name>
+    </author>
+    <author>
+      <name>Mallesh M Pai</name>
+    </author>
+    <author>
+      <name>Max Resnick</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2204.04983v1</id>
+    <title>T- Hop: Tensor representation of paths in graph convolutional networks</title>
+    <updated>2022-04-11T09:53:27Z</updated>
+    <link href="https://arxiv.org/abs/2204.04983v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2204.04983v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We describe a method for encoding path information in graphs into a 3-d tensor. We show a connection between the introduced path representation scheme and powered adjacency matrices. To alleviate the heavy computational demands of working with the 3-d tensor, we propose to apply dimensionality reduction on the depth axis of the tensor. We then describe our the reduced 3-d matrix can be parlayed into a plausible graph convolutional layer, by infusing it into an established graph convolutional network framework such as MixHop.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-04-11T09:53:27Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Abdulrahman Ibraheem</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1911.02690v2</id>
+    <title>SIMMC: Situated Interactive Multi-Modal Conversational Data Collection And Evaluation Platform</title>
+    <updated>2020-01-30T19:07:39Z</updated>
+    <link href="https://arxiv.org/abs/1911.02690v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1911.02690v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>As digital virtual assistants become ubiquitous, it becomes increasingly important to understand the situated behaviour of users as they interact with these assistants. To this end, we introduce SIMMC, an extension to ParlAI for multi-modal conversational data collection and system evaluation. SIMMC simulates an immersive setup, where crowd workers are able to interact with environments constructed in AI Habitat or Unity while engaging in a conversation. The assistant in SIMMC can be a crowd worker or Artificial Intelligent (AI) agent. This enables both (i) a multi-player / Wizard of Oz setting for data collection, or (ii) a single player mode for model / system evaluation. We plan to open-source a situated conversational data-set collected on this platform for the Conversational AI research community.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-11-07T00:52:38Z</published>
+    <arxiv:comment>ASRU 2019 (demonstration)</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Paul A. Crook</name>
+    </author>
+    <author>
+      <name>Shivani Poddar</name>
+    </author>
+    <author>
+      <name>Ankita De</name>
+    </author>
+    <author>
+      <name>Semir Shafi</name>
+    </author>
+    <author>
+      <name>David Whitney</name>
+    </author>
+    <author>
+      <name>Alborz Geramifard</name>
+    </author>
+    <author>
+      <name>Rajen Subba</name>
+    </author>
+  </entry>
+</feed>

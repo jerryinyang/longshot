@@ -1,0 +1,2 @@
+sleeve,cells,cells_roi_pos,cells_hit_edge_pos,cells_roi_and_hit_edge_pos,cells_p_pos_ge_0_8,cells_ci_lo_pos,roi_min,roi_median,roi_max,hit_edge_median
+weather,72,2,72,2,0,0,-0.17949689822124232,-0.1087045836684658,0.015035829203059469,0.02136148614581538

@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/xti4A+qkO5tDzwwPUDueGrFt/cQ</id>
+  <title>arXiv Query: search_query=all:"optimistic oracle"&amp;id_list=&amp;start=0&amp;max_results=10</title>
+  <updated>2026-12-03T11:59:28Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22optimistic+oracle%22&amp;start=0&amp;max_results=10&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2609.01939v1</id>
+    <title>Bonded Recourse for Smart-Contract Settlement of Compensable Agent Side Effects</title>
+    <updated>2026-09-01T23:05:43Z</updated>
+    <link href="https://arxiv.org/abs/2609.01939v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.01939v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Autonomous agent runtimes execute tool actions that mutate databases, repositories, and cloud services across organizational boundaries. Authorization and local compensation cover pre-action admission and in-runtime rollback, but neither settles the residual harm left after a permitted action fails. We design Recourse, a smart-contract settlement protocol for compensable agent side effects that binds each admitted action to scope, recovery, evidence, payout, and collateral. Recourse separates ex ante eligibility from ex post objective settleability: typed receipts make objective residual claims computable under an optimistic-oracle challenge pattern, while subjective or incomplete claims route to ERC-792 arbitration or exclusion. We implement the contract suite, deploy it on Base Sepolia, build adapters against Postgres, Git, and cloud-compatible local sandboxes, and evaluate the system on a deterministic harness, sandbox traces, adversarial sweeps, and property-based fuzzing. Against authorization-only and local-compensation baselines, bonded coverage cuts uncompensated harm. The on-chain tier supplies neutral custody, public challenge, non-cooperative payout, and portable history under cross-organizational trust assumptions.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.MA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-01T23:05:43Z</published>
+    <arxiv:comment>9 pages, 3 figures, 8 tables. Accepted at BCCA 2026 (IEEE International Conference on Blockchain Computing and Applications)</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Laurent Bindschaedler</name>
+    </author>
+    <author>
+      <name>Quentin Botha</name>
+    </author>
+    <author>
+      <name>Christoph Siebenbrunner</name>
+    </author>
+  </entry>
+</feed>

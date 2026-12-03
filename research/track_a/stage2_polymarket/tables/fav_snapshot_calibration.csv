@@ -1,0 +1,13 @@
+category,n,upset_rate,implied
+crypto_other,220,0.0455,0.0272
+crypto_updown,2,0.0,0.023
+culture,175,0.0171,0.0301
+elections,207,0.0338,0.0324
+esports,15,0.2667,0.0748
+finance_econ,175,0.0514,0.0341
+geopolitics,199,0.0302,0.0271
+other,137,0.0073,0.0317
+politics,102,0.049,0.0335
+sports,64,0.1094,0.0531
+tech,197,0.0051,0.0239
+weather,180,0.1,0.0422

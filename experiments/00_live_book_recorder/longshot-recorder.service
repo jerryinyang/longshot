@@ -1,0 +1,23 @@
+[Unit]
+Description=Longshot FV-PTB read-only Polymarket book + external-signal recorder (Phase 5 Step 0)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/srv/longshot
+EnvironmentFile=-/srv/longshot-data/recorder.env
+ExecStart=/srv/longshot/.venv/bin/python -m longshot.recorder.main --config /srv/longshot/experiments/00_live_book_recorder/config.json
+Restart=always
+RestartSec=15
+# be a good neighbour on a shared production host
+Nice=15
+IOSchedulingClass=best-effort
+IOSchedulingPriority=7
+CPUQuota=60%
+MemoryMax=1G
+StandardOutput=null
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

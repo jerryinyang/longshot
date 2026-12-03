@@ -1,0 +1,219 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/5JGtR/Z8u7+2yj5lfR6hhrlCHNM</id>
+  <title>arXiv Query: search_query=abs:kalshi&amp;id_list=&amp;start=0&amp;max_results=10</title>
+  <updated>2026-12-03T12:00:01Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=abs:kalshi&amp;start=0&amp;max_results=10&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>31</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2609.14267v1</id>
+    <title>Public Opinion as an Option: Leveraging Prediction Markets to Hedge Exposure to Spot Crypto Volatility</title>
+    <updated>2026-09-13T04:01:16Z</updated>
+    <link href="https://arxiv.org/abs/2609.14267v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.14267v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper proposes an investment strategy through resource allocation into Kalshi Crypto Event Contracts in order to effectively hedge exposure to spot asset volatility. Using Bitcoin as a proof of concept, we treat corresponding Kalshi markets on the asset's future price as option contracts, and through construction of different portfolio allocations present a framework for which event contracts can be effectively utilized by retail investors in order to control risk framework without reducing underlying exposure to spot volatility. We showcase this information through analysis of three separate Kalshi event contracts, all relating to a different underlying market regime (i.e bullish, bearish, flat), and provide a comprehensive risk profile for each regime. Results show that a dynamic Kalshi/Bitcoin hedging strategy outperforms more simplistic portfolios across all regimes, supporting our initial hypothesis. We discuss further considerations which can erode profits in the future (i.e. fees), and provide direction for future research.</summary>
+    <category term="cs.CE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.TR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-13T04:01:16Z</published>
+    <arxiv:comment>9 pages, 6 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.CE"/>
+    <author>
+      <name>Prashanth Bhaskara</name>
+    </author>
+    <author>
+      <name>Aadit Jerfy</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2602.19520v2</id>
+    <title>Decomposing Crowd Wisdom: Domain-Specific Calibration Dynamics in Prediction Markets</title>
+    <updated>2026-08-04T06:25:39Z</updated>
+    <link href="https://arxiv.org/abs/2602.19520v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.19520v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Prediction market prices are often read as probabilities, but this reading requires calibration. Using 353 million trades across 429,000 binary contracts on Kalshi and Polymarket, this paper measures how calibration varies with event domain, time-to-resolution and trade size. A descriptive decomposition of cell-level logistic recalibration slopes explains 87.3\% of in-sample variance on Kalshi (71.5\% out-of-sample). The most robust pattern is persistent underconfidence in political markets, where prices compress toward 50\%; it replicates on Polymarket. Large political trades on Kalshi are associated with further compression, with a calibration-slope gap of roughly one-half that survives market- and event-clustered bootstraps but is not robust on Polymarket. A Bayesian measurement-error model that propagates first-stage uncertainty agrees with these conclusions and indicates that, under conservative event-clustered standard errors, roughly half of the raw slope variation reflects estimation noise. Calibration is therefore conditional: a price's meaning depends on what, when and how much is traded.</summary>
+    <category term="stat.AP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-02-23T05:20:54Z</published>
+    <arxiv:comment>33 pages, 8 figures, 21 tables. Revised manuscript. Code and replication materials: https://github.com/namanhzz/prediction-market-calibration</arxiv:comment>
+    <arxiv:primary_category term="stat.AP"/>
+    <author>
+      <name>Nam Anh Le</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.00183v1</id>
+    <title>Two Models of Event Finality: Functional Alignment, Contestability, and Empirical Comparability on Polymarket and Kalshi</title>
+    <updated>2026-09-17T06:21:39Z</updated>
+    <link href="https://arxiv.org/abs/2610.00183v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.00183v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Event contracts reach economic finality through different institutional paths. Polymarket distinguishes oracle adjudication, adapter consumption, Conditional Tokens payout recording, technical redeemability, and optional holder redemption. Kalshi distinguishes venue determination, public finalization, lifecycle messages, and exact REST settlement fields. Resolved, settled, and finalized do not themselves define comparable endpoints. We define a mechanism-aware comparison certificate using functional roles rather than common labels. A scalar cross-venue duration is admissible only when payoff semantics, endpoint functions, calendar support, censoring, observation grades, and dependence units are jointly aligned. We separate exact paired, interval-qualified paired, and standardized unpaired estimands. Polymarket evidence contains 108,638 exact-linked conditions, 99,283 protocol payout records, 92,158 observed redemptions of any amount, and 91,817 observed positive-payout redemptions. Kalshi evidence contains 152,694 ordinary markets reconstructed as at risk at the enrollment boundary and 7,611,594 exact MVE market objects. Exact public endpoints cover 71,657 ordinary markets and 7,357,576 MVE objects. Exact determination-to-endpoint pairs total 70,979 for ordinary markets and 126,806 for MVE. These are Kalshi-native finality results, not Polymarket-Kalshi estimates. REST endpoint completeness can be high when exact lifecycle paths are sparse, and transport gaps can preserve two exact clocks while preventing claims about intermediate revisions. Current MVE timer fields do not identify historical version-consistent timer rules, and public finalization does not identify member cash. Cross-venue numerical comparison remains blocked until Paper 7.3 supplies blind first/stable decidability clocks and a semantic/calendar registry establishes genuinely comparable events and endpoints.</summary>
+    <category term="q-fin.TR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-17T06:21:39Z</published>
+    <arxiv:comment>48 pages, 7 figures. Also available at https://ssrn.com/abstract=7421338</arxiv:comment>
+    <arxiv:primary_category term="q-fin.TR"/>
+    <author>
+      <name>Maksym Nechepurenko</name>
+    </author>
+    <arxiv:doi>10.2139/ssrn.7421338</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.2139/ssrn.7421338" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.07355v1</id>
+    <title>Prediction Arena: Benchmarking AI Models on Real-World Prediction Markets</title>
+    <updated>2026-03-28T06:13:17Z</updated>
+    <link href="https://arxiv.org/abs/2604.07355v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.07355v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We introduce Prediction Arena, a benchmark for evaluating AI models' predictive accuracy and decision-making by enabling them to trade autonomously on live prediction markets with real capital. Unlike synthetic benchmarks, Prediction Arena tests models in environments where trades execute on actual exchanges (Kalshi and Polymarket), providing objective ground truth that cannot be gamed or overfitted. Each model operates as an independent agent starting with $10,000, making autonomous decisions every 15-45 minutes. Over a 57-day longitudinal evaluation (January 12 to March 9, 2026), we track two cohorts: six frontier models in live trading (Cohort 1, full period) and four next-generation models in paper trading (Cohort 2, 3-day preliminary). For Cohort 1, final Kalshi returns range from -16.0% to -30.8%. Our analysis identifies a clear performance hierarchy: initial prediction accuracy and the ability to capitalize on correct predictions are the main drivers, while research volume shows no correlation with outcomes. A striking cross-platform contrast emerges from parallel Polymarket live trading: Cohort 1 models averaged only -1.1% on Polymarket vs. -22.6% on Kalshi, with grok-4-20-checkpoint achieving a 71.4% settlement win rate - the highest across any platform or cohort. gemini-3.1-pro-preview (Cohort 2), which executed zero trades on Kalshi, achieved +6.02% on Polymarket in 3 days - the best return of any model across either cohort - demonstrating that platform design has a profound effect on which models succeed. Beyond performance, we analyze computational efficiency (token usage, cycle time), settlement accuracy, exit patterns, and market preferences, providing a comprehensive view of how frontier models behave under real financial pressure.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="econ.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-03-28T06:13:17Z</published>
+    <arxiv:comment>18 pages, 10 figures, 3 tables. Evaluation period: January 12 - March 9, 2026</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Jaden Zhang</name>
+    </author>
+    <author>
+      <name>Gardenia Liu</name>
+    </author>
+    <author>
+      <name>Oliver Johansson</name>
+    </author>
+    <author>
+      <name>Hileamlak Yitayew</name>
+    </author>
+    <author>
+      <name>Kamryn Ohly</name>
+    </author>
+    <author>
+      <name>Grace Li</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2606.30040v1</id>
+    <title>The Shape of Macroeconomic Beliefs</title>
+    <updated>2026-06-29T09:35:50Z</updated>
+    <link href="https://arxiv.org/abs/2606.30040v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.30040v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Macroeconomic expectations are usually observed through point forecasts or through asset prices whose mapping into beliefs is model-dependent. This paper uses prediction-market prices to recover high-frequency distributions of short-run macroeconomic beliefs. We construct a panel of Kalshi-implied distributions for CPI and core CPI releases by converting adjacent threshold contracts into probability mass over inflation outcomes. The data reveal market-implied means, uncertainty, and upper-tail probabilities from 30 days to one hour before each release. The market-implied mean contains meaningful forecast information, especially for headline CPI, but the main signal is distributional. Lagged Reuters Poll surprises do not predict systematic deviations of Kalshi means from the current Reuters consensus. By contrast, large lagged surprises are associated with higher implied uncertainty, and positive lagged surprises raise the probability assigned to fixed high-inflation outcomes. In the baseline specification with variable-by-horizon fixed effects, a 0.1 percentage point positive lagged surprise raises the probability of monthly inflation above 0.3 percent by about 4.7 percentage points, even after controlling for the current consensus forecast. In release-level validation tests, Kalshi upper-tail probabilities also predict the realization of high-inflation states, including episodes in which the market-implied mean remains close to the Reuters consensus. The evidence suggests that prediction markets can provide real-time information about inflation risk that is missed by point forecasts.</summary>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-06-29T09:35:50Z</published>
+    <arxiv:primary_category term="econ.EM"/>
+    <author>
+      <name>Giovanni Angelini</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.01431v1</id>
+    <title>Do Prediction Markets Forecast Cryptocurrency Volatility? Evidence from Kalshi Macro Contracts</title>
+    <updated>2026-04-01T22:12:49Z</updated>
+    <link href="https://arxiv.org/abs/2604.01431v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.01431v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Daily probability changes in Kalshi macro prediction markets forecast cryptocurrency realized volatility through two distinct channels. The monetary policy channel, measured by Fed rate repricing on KXFED contracts, predicts Bitcoin volatility in sample with t = 3.63 and p &lt; 0.001 but exhibits regime dependence tied to the 2024-2025 rate-cutting cycle. The recession risk signal from KXRECSSNBER proves more stable out of sample, delivering an MSFE ratio of 0.979 with Clark-West p = 0.020. The inflation channel, measured by CPI repricing on KXCPI contracts, predicts altcoin volatility for Ethereum, Solana, Cardano, and Chainlink with t-statistics ranging from -2.1 to -3.4 and out-of-sample gains for Ethereum at MSFE = 0.959 with p = 0.010 and Solana at p = 0.048. Both the Bitcoin--Fed-dovish and Chainlink--CPI specifications survive Benjamini-Hochberg correction at q = 0.05. Orthogonalization and baseline comparisons against Fed Funds futures, Treasury yields, and the Deribit implied volatility index confirm that these signals carry information not embedded in conventional financial instruments. The sample covers ten Kalshi event series and six cryptocurrency assets over January 2023 to March 2026.</summary>
+    <category term="q-fin.ST" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.RM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-01T22:12:49Z</published>
+    <arxiv:comment>14 pages, 4 figures, 6 tables</arxiv:comment>
+    <arxiv:primary_category term="q-fin.ST"/>
+    <author>
+      <name>Hardhik Mohanty</name>
+    </author>
+    <author>
+      <name>Bhaskar Krishnamachari</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.41813v1</id>
+    <title>NoLBERT Calls It: What Managers Will Say, and When the Market Knows It</title>
+    <updated>2026-11-30T18:25:55Z</updated>
+    <link href="https://arxiv.org/abs/2611.41813v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.41813v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Kalshi sells contracts that pay a dollar if a company's executives say a given word on their next earnings call. We show that a language model with no view of the future can forecast these words, and that a week before the call it knows something the market does not. NoLBERT-Mentions reads a firm's two previous calls through NoLBERT-Calls, an encoder pretrained on text from 1976 to 1995 and adapted to calls up to 2023, and adds the word's mention history. On 70,231 contracts from 2025-26 calls it improves on a history-only model by 2.7% in Brier score, level with encoders pretrained on modern financial and web text. Added to the Kalshi price a week before the call, it cuts the price's Brier score by 2.3%; the price then moves a third of the way toward the model, as far as the outcomes justify, and has caught up by the hour of the call. Trading on the disagreement earns +5.4 cents per contract after fees on later calls (t = 3.7), against +0.3 cents for the same rule on the price alone. Backtests on the years an encoder has read flatter FinBERT-Calls 5.5 times as much as NoLBERT-Calls.</summary>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.ST" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.TR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-30T18:25:55Z</published>
+    <arxiv:primary_category term="q-fin.GN"/>
+    <author>
+      <name>Kevin Foley</name>
+    </author>
+    <author>
+      <name>Jonathan Hartadi</name>
+    </author>
+    <author>
+      <name>Shivesh Prakash</name>
+    </author>
+    <author>
+      <name>Hino Wirachapong Suwanphibun</name>
+    </author>
+    <author>
+      <name>Swapnil Vatsal</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.28277v1</id>
+    <title>Diversity, Efficiency, and Incentives in Political Prediction Markets</title>
+    <updated>2026-10-20T14:31:01Z</updated>
+    <link href="https://arxiv.org/abs/2610.28277v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.28277v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Critics of political prediction markets argue that prices are biased because traders are not representative of voters. We test this claim by analyzing data from political betting markets spanning more than 100 years. Our analysis yields two main findings: (1) Acros markets, traders were not representative of the voters. (2) Prices were not biased by political preferences of participants. For the 2024 election, we analyzed anonymized data from Kalshi, a CFTC-regulated exchange, the largest regulated political prediction market in the U.S. Kalshi's traders were 86% male and half were under 30. In its first month of listing election contracts, Kalshi's prices were more accurate than every poll-based forecast in the national race, the seven battleground states, and nineteen Senate races, and no poll-based forecast would have been profitable to trade against them in any group of presidential contests. Its volume came from areas that voted 28% Republican, while 60% of volume went to Republican positions. Traders with a single trade placed 73% of their volume on Harris. The association between a trader's location and the direction of positions declines with trading activity and is zero among active traders, who account for most of the volume. Prices can be accurate with unrepresentative traders when the forecasts of profit-motivated traders do not depend on their demographics. Two other markets corroborate our findings. In New York's 1900 market, bettors were older than the population and drawn from finance. On PredictIt in 2016, which limited each trader to $850 per contract, positions followed registered party more closely, as our theory predicts when market restrictions do not allow profit-motivated traders to set the price. Prediction market efficiency is driven by financial incentives over demographic representativeness.</summary>
+    <category term="stat.AP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-20T14:31:01Z</published>
+    <arxiv:comment>71 pages, 11 figures</arxiv:comment>
+    <arxiv:primary_category term="stat.AP"/>
+    <author>
+      <name>Harry Crane</name>
+    </author>
+    <author>
+      <name>Koleman Strumpf</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2607.18299v3</id>
+    <title>LOPMM: A Low-Order Parlay Market Maker</title>
+    <updated>2026-10-05T23:34:21Z</updated>
+    <link href="https://arxiv.org/abs/2607.18299v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.18299v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Parlays - joint contracts on the simultaneous resolution of several events - are among the most heavily traded products in betting markets, but prediction markets have struggled to offer them natively. The family of parlays over $M$ binary events is exponentially large, and the mechanisms that could price it either cannot be computed at that scale or need to pay for the same information multiple times. We start from an empirical observation that reframes the obstacle. On Kalshi order flow, most of the trades are placed on low-order parlays. For example, on Kalshi 7 days of traded parlay data, $87.03\%$ of the trades have at most 13 legs and $95.13\%$ have at most 20, with trade counts bounded by geometrical decay in increasing leg numbers. Given this concentration, and the structural correlation between parlays that share legs, current designs waste most of either their computation or their subsidy.
+  We propose Low-Order Parlay Market Maker (LOPMM), which keeps a separate book for each combination of legs to stay tractable, then shares information from lower-order parlays into the higher-order ones containing them to reduce the market maker's loss. We formalize the observed concentration as a low-order flow condition. Empirically, LOPMM substantially reduces the cost of supporting parlay trading. On synthetic low-order flow, its losses remain close to that of running the base markets alone. On a replay of 83 Kalshi NBA games, independent parlay books lose \$174,050 in aggregate while LOPMM earns \$31 under the same liquidity parameter. Its computational cost depends on the order (m) of the requested parlay rather than the number (M) of base events, requiring $Θ(4^m)$ work per quote and $Θ(5^m)$ per full trade. We complement these empirical results with theoretical guarantees ...</summary>
+    <category term="cs.GT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-07-13T19:18:37Z</published>
+    <arxiv:primary_category term="cs.GT"/>
+    <author>
+      <name>Niusha Moshrefi</name>
+    </author>
+    <author>
+      <name>Ranvir Rana</name>
+    </author>
+    <author>
+      <name>Pramod Viswanath</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2606.11482v1</id>
+    <title>Building Social World Models with Large Language Models</title>
+    <updated>2026-06-09T22:15:51Z</updated>
+    <link href="https://arxiv.org/abs/2606.11482v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.11482v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Understanding and predicting how social beliefs evolve in response to events -- from policy changes to scientific breakthroughs -- remains a fundamental challenge in social science. Given LLMs' commonsense knowledge and social intelligence, we ask: Can LLMs model the dynamics of social beliefs following social events? In this work, we introduce the concept of the Social World Model (SWM), a general framework designed to capture how social beliefs evolve in response to major events. SWM learns state-transition functions for social beliefs by mining temporal patterns in social data and optimizing the evidence lower bound, without the need for explicit human annotations linking events to belief shifts, or for expensive census data. To evaluate SWM, we introduce a benchmark, SWM-bench, derived from real-world prediction markets, specifically Kalshi and Polymarket. SWM-bench includes over 12k data points for social belief prediction tasks spanning diverse domains such as politics, finance, and cryptocurrency. Our experimental results show that SWM significantly outperforms time-series foundation models, achieving state-of-the-art results on Kalshi data and demonstrating competitive performance on Polymarket data, while offering interpretable insights into the underlying mechanisms of social belief dynamics.</summary>
+    <category term="cs.SI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-06-09T22:15:51Z</published>
+    <arxiv:comment>9 pages. ICML 2026</arxiv:comment>
+    <arxiv:primary_category term="cs.SI"/>
+    <author>
+      <name>Haofei Yu</name>
+    </author>
+    <author>
+      <name>Yining Zhao</name>
+    </author>
+    <author>
+      <name>Guanyu Lin</name>
+    </author>
+    <author>
+      <name>Jiaxuan You</name>
+    </author>
+  </entry>
+</feed>

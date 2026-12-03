@@ -1,0 +1,156 @@
+"""Stage 1: merge the pillar matrices into one annotated literature matrix (CSV + Markdown).
+
+Canonicalizes cross-pillar duplicates by normalized DOI / arXiv / SSRN identifier or
+normalized (title, year), merges pillar tags cleanly, normalizes evidence_depth labels
+(`metadata_only` -> `metadata`), retains the deeper evidence_depth record on collision,
+and audits local PDF availability in `stage1_literature/papers/` without inflating
+`evidence_depth`.
+"""
+import glob, json, os, re
+import pandas as pd
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+L = os.path.join(ROOT, "stage1_literature")
+DEPTH_RANK = {"fulltext": 5, "documentation": 4, "abstract": 3, "secondary": 2, "metadata": 1}
+PILLAR_RANK = {"A": 0, "B": 1, "C": 2, "D": 3}
+
+
+def norm_depth(v):
+    s = str(v or "").strip().lower()
+    if s == "metadata_only":
+        return "metadata"
+    return s
+
+
+def norm_id_key(url_or_doi):
+    if not isinstance(url_or_doi, str) or not url_or_doi.strip():
+        return ""
+    s = url_or_doi.lower()
+    m = re.search(r"(10\.\d{4,9}/[^\s;,\]]+)", s)
+    if m:
+        return "doi:" + m.group(1).rstrip(".")
+    m = re.search(r"nber\.org/papers/(w\d+)", s)
+    if m:
+        return "doi:10.3386/" + m.group(1)
+    m = re.search(r"arxiv\.org/(?:abs|pdf)/(\d{4}\.\d{4,5})", s)
+    if m:
+        return "arxiv:" + m.group(1)
+    m = re.search(r"ssrn\.com/abstract=(\d+)|abstract_id=(\d+)", s)
+    if m:
+        return "ssrn:" + (m.group(1) or m.group(2))
+    return ""
+
+
+def norm_title(t):
+    return re.sub(r"[^a-z0-9]+", " ", str(t or "").lower()).strip()
+
+
+rows = []
+for f in ("pillar_AB_matrix.jsonl", "pillar_CD_matrix.jsonl"):
+    for line in open(os.path.join(L, f)):
+        if line.strip():
+            r = json.loads(line)
+            for k, v in list(r.items()):
+                if isinstance(v, list):
+                    r[k] = "; ".join(map(str, v))
+            r["evidence_depth"] = norm_depth(r.get("evidence_depth"))
+            rows.append(r)
+
+d = pd.DataFrame(rows)
+d["_id_key"] = d["url_or_doi"].map(norm_id_key)
+d["_title_key"] = d["title"].map(norm_title) + "|" + d["year"].astype(str)
+# Use normalized title+year when identical across records; also link identical DOIs/NBER IDs.
+# Union-find ensures DOI matches and title+year matches collapse into one canonical group.
+parent = list(range(len(d)))
+
+
+def find(x):
+    while parent[x] != x:
+        parent[x] = parent[parent[x]]
+        x = parent[x]
+    return x
+
+
+def union(a, b):
+    ra, rb = find(a), find(b)
+    if ra != rb:
+        parent[rb] = ra
+
+
+seen = {}
+for idx, r in d.iterrows():
+    for k in (r["_id_key"], r["_title_key"]):
+        if k:
+            if k in seen:
+                union(seen[k], idx)
+            else:
+                seen[k] = idx
+
+d["_group"] = [find(i) for i in range(len(d))]
+d["_depth_rank"] = d["evidence_depth"].map(lambda x: DEPTH_RANK.get(x, 0))
+d["_pillar_rank"] = d["pillar"].map(lambda x: PILLAR_RANK.get(str(x), 9))
+
+pdfs = {os.path.splitext(os.path.basename(p))[0]: os.path.basename(p)
+        for p in glob.glob(os.path.join(L, "papers", "*.pdf"))}
+
+merged = []
+for _, g in d.groupby("_group", sort=False):
+    g = g.sort_values(["_depth_rank", "_pillar_rank", "id"], ascending=[False, True, True])
+    best = g.iloc[0].to_dict()
+    pillars = sorted(set(g["pillar"].dropna().astype(str)), key=lambda x: PILLAR_RANK.get(x, 9))
+    ids = list(dict.fromkeys(g["id"].dropna().astype(str)))
+    best["pillar"] = pillars[0]
+    best["pillars"] = "; ".join(pillars)
+    best["alias_ids"] = "; ".join(i for i in ids if i != best["id"])
+    # Fill any empty metadata fields from secondary duplicate records
+    for col in ("url_or_doi", "dataset", "venue"):
+        if not str(best.get(col) or "").strip():
+            for _, alt in g.iloc[1:].iterrows():
+                if str(alt.get(col) or "").strip():
+                    best[col] = alt[col]
+                    break
+    matched_pdf = next((pdfs[i] for i in ids if i in pdfs), "")
+    best["local_pdf"] = matched_pdf
+    merged.append(best)
+
+out = pd.DataFrame(merged).drop(columns=["_id_key", "_title_key", "_group", "_depth_rank", "_pillar_rank"])
+out = out.sort_values(["pillar", "year", "id"]).reset_index(drop=True)
+out.to_csv(os.path.join(L, "literature_matrix.csv"), index=False)
+
+cols = ["id", "pillars", "alias_ids", "authors", "year", "title", "venue", "source_tier", "domain", "dataset",
+        "core_finding_longshots", "mechanism", "sign_for_longshot_buyer", "transferability_to_polymarket",
+        "evidence_depth", "local_pdf", "url_or_doi"]
+
+n_pdf = int((out.local_pdf != "").sum())
+n_pdf_ft = int(((out.local_pdf != "") & (out.evidence_depth == "fulltext")).sum())
+n_pdf_abs = int(((out.local_pdf != "") & (out.evidence_depth == "abstract")).sum())
+n_merged = int(out.pillars.str.contains(";").sum())
+n_alias = int((out.alias_ids != "").sum())
+
+with open(os.path.join(L, "literature_matrix.md"), "w") as f:
+    f.write("# Annotated literature matrix\n\n"
+            f"Generated by `scripts/00_lit_matrix.py` from `pillar_AB_matrix.jsonl` and `pillar_CD_matrix.jsonl` "
+            f"({len(d)} raw records deduplicated into **{len(out)} unique sources**; {n_merged} cross-pillar duplicates merged, including {n_alias} with distinct pillar IDs).\n"
+            "`evidence_depth` records how much of each source was actually read (`metadata_only` normalized to `metadata`). "
+            f"`local_pdf` tracks the {n_pdf} open-access PDFs archived in `stage1_literature/papers/` "
+            f"({n_pdf_ft} read in full text; {n_pdf_abs} archived locally with abstract-level annotation, not inflated to `fulltext`).\n\n")
+    f.write(pd.crosstab(out.pillar, out.source_tier, margins=True).to_markdown() + "\n\n")
+    f.write(pd.crosstab(out.pillar, out.sign_for_longshot_buyer, margins=True).to_markdown() + "\n\n")
+    f.write(pd.crosstab(out.pillar, out.evidence_depth, margins=True).to_markdown() + "\n")
+    for p, g in out.groupby("pillar"):
+        f.write(f"\n## Pillar {p}\n\n")
+        for r in g.itertuples():
+            f.write(f"### {r.id}\n")
+            for c in cols[1:]:
+                v = getattr(r, c, "")
+                if pd.notna(v) and str(v).strip():
+                    f.write(f"- **{c}**: {str(v).strip()}\n")
+            f.write("\n")
+
+print(
+    f"raw={len(d)} unique={len(out)} merged_dups={n_merged} pdfs={n_pdf} (ft={n_pdf_ft}, abs={n_pdf_abs})",
+    "\npillar:", out.pillar.value_counts().to_dict(),
+    "\nsource_tier:", out.source_tier.value_counts().to_dict(),
+    "\nsign:", out.sign_for_longshot_buyer.value_counts().to_dict(),
+    "\ndepth:", out.evidence_depth.value_counts().to_dict(),
+)

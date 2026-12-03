@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/YFHLmP6rhIORVptd09sahc40MAM</id>
+  <title>arXiv Query: search_query=&amp;id_list=2510.15612&amp;start=0&amp;max_results=10</title>
+  <updated>2026-12-03T12:01:11Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=10&amp;id_list=2510.15612" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2510.15612v5</id>
+    <title>SoK: Market Microstructure for Decentralized Prediction Markets (DePMs)</title>
+    <updated>2026-11-17T19:17:02Z</updated>
+    <link href="https://arxiv.org/abs/2510.15612v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.15612v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Decentralized prediction markets (DePMs) allow open participation in event-based wagering without fully relying on centralized intermediaries. We review the history of DePMs which date back to 2011 and includes hundreds of proposals. Perhaps surprising, modern DePMs like Polymarket deviate materially from earlier designs like Truthcoin and Augur v1. We use our review to present a modular workflow comprising eight stages: underlying infrastructure, market topic, share structure and pricing, market initialization, trading, market resolution, settlement, and archiving. For each module, we enumerate the design variants, analyzing trade-offs around decentralization, expressiveness, and manipulation resistance. We also identify open problems for researchers interested in this ecosystem.</summary>
+    <category term="cs.CE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.TR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-10-17T12:59:47Z</published>
+    <arxiv:primary_category term="cs.CE"/>
+    <author>
+      <name>Nahid Rahman</name>
+    </author>
+    <author>
+      <name>Joseph Al-Chami</name>
+    </author>
+    <author>
+      <name>Jeremy Clark</name>
+    </author>
+  </entry>
+</feed>

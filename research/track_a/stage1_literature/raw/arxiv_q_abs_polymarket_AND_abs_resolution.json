@@ -1,0 +1,209 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/R4WZjkZmxa9dhm5UDCAleinKfbA</id>
+  <title>arXiv Query: search_query=abs:polymarket AND abs:resolution&amp;id_list=&amp;start=0&amp;max_results=10</title>
+  <updated>2026-12-03T11:59:34Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=abs:polymarket+AND+abs:resolution&amp;start=0&amp;max_results=10&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>16</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2602.19520v2</id>
+    <title>Decomposing Crowd Wisdom: Domain-Specific Calibration Dynamics in Prediction Markets</title>
+    <updated>2026-08-04T06:25:39Z</updated>
+    <link href="https://arxiv.org/abs/2602.19520v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.19520v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Prediction market prices are often read as probabilities, but this reading requires calibration. Using 353 million trades across 429,000 binary contracts on Kalshi and Polymarket, this paper measures how calibration varies with event domain, time-to-resolution and trade size. A descriptive decomposition of cell-level logistic recalibration slopes explains 87.3\% of in-sample variance on Kalshi (71.5\% out-of-sample). The most robust pattern is persistent underconfidence in political markets, where prices compress toward 50\%; it replicates on Polymarket. Large political trades on Kalshi are associated with further compression, with a calibration-slope gap of roughly one-half that survives market- and event-clustered bootstraps but is not robust on Polymarket. A Bayesian measurement-error model that propagates first-stage uncertainty agrees with these conclusions and indicates that, under conservative event-clustered standard errors, roughly half of the raw slope variation reflects estimation noise. Calibration is therefore conditional: a price's meaning depends on what, when and how much is traded.</summary>
+    <category term="stat.AP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-02-23T05:20:54Z</published>
+    <arxiv:comment>33 pages, 8 figures, 21 tables. Revised manuscript. Code and replication materials: https://github.com/namanhzz/prediction-market-calibration</arxiv:comment>
+    <arxiv:primary_category term="stat.AP"/>
+    <author>
+      <name>Nam Anh Le</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2508.03474v1</id>
+    <title>Unravelling the Probabilistic Forest: Arbitrage in Prediction Markets</title>
+    <updated>2025-08-05T14:06:50Z</updated>
+    <link href="https://arxiv.org/abs/2508.03474v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2508.03474v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Polymarket is a prediction market platform where users can speculate on future events by trading shares tied to specific outcomes, known as conditions. Each market is associated with a set of one or more such conditions. To ensure proper market resolution, the condition set must be exhaustive -- collectively accounting for all possible outcomes -- and mutually exclusive -- only one condition may resolve as true. Thus, the collective prices of all related outcomes should be \$1, representing a combined probability of 1 of any outcome. Despite this design, Polymarket exhibits cases where dependent assets are mispriced, allowing for purchasing (or selling) a certain outcome for less than (or more than) \$1, guaranteeing profit. This phenomenon, known as arbitrage, could enable sophisticated participants to exploit such inconsistencies.
+  In this paper, we conduct an empirical arbitrage analysis on Polymarket data to answer three key questions: (Q1) What conditions give rise to arbitrage (Q2) Does arbitrage actually occur on Polymarket and (Q3) Has anyone exploited these opportunities. A major challenge in analyzing arbitrage between related markets lies in the scalability of comparisons across a large number of markets and conditions, with a naive analysis requiring $O(2^{n+m})$ comparisons. To overcome this, we employ a heuristic-driven reduction strategy based on timeliness, topical similarity, and combinatorial relationships, further validated by expert input.
+  Our study reveals two distinct forms of arbitrage on Polymarket: Market Rebalancing Arbitrage, which occurs within a single market or condition, and Combinatorial Arbitrage, which spans across multiple markets. We use on-chain historical order book data to analyze when these types of arbitrage opportunities have existed, and when they have been executed by users. We find a realized estimate of 40 million USD of profit extracted.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.TR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-08-05T14:06:50Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Oriol Saguillo</name>
+    </author>
+    <author>
+      <name>Vahid Ghafouri</name>
+    </author>
+    <author>
+      <name>Lucianna Kiffer</name>
+    </author>
+    <author>
+      <name>Guillermo Suarez-Tangil</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.15674v1</id>
+    <title>Can LLMs Help Decentralized Dispute Arbitration? A Case Study of UMA-Resolved Markets on Polymarket</title>
+    <updated>2026-04-17T03:54:02Z</updated>
+    <link href="https://arxiv.org/abs/2604.15674v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.15674v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Web3 prediction markets, exemplified by Polymarket, have gained prominence for leveraging collective intelligence to forecast a wide range of social, political, and sports events. However, among the thousands of prediction market events, consensus disputes still arise due to imperfections in market mechanisms. On Polymarket alone, the trading volume involving disputed events has reached $972,370,804.71, underscoring the critical need for objective and efficient dispute resolution. In this study, we introduce large language models (LLMs) to: (1) evaluate whether web-enabled LLMs can reproduce the decision quality of UMA's on-chain voting process once a dispute has been raised, and (2) predict, based on event rules, which market events are likely to face future disputes before they occur. Our findings show that LLMs are unable to reliably predict which events will become disputed in advance; however, once a dispute is initiated, web-enabled LLMs achieve 89.58% agreement with UMA's final resolutions and demonstrate strong stability.</summary>
+    <category term="cs.CY" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-17T03:54:02Z</published>
+    <arxiv:primary_category term="cs.CY"/>
+    <author>
+      <name>Junhao Wen</name>
+    </author>
+    <author>
+      <name>Juncen Zhou</name>
+    </author>
+    <author>
+      <name>Junjie Huang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.37669v1</id>
+    <title>Market Attention and Information Quality in On-Chain Prediction Markets: Evidence from Polymarket</title>
+    <updated>2026-08-04T13:01:37Z</updated>
+    <link href="https://arxiv.org/abs/2610.37669v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.37669v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper asks whether the leading on-chain prediction market, Polymarket, behaves more as an information market, in which monetary stakes compress dispersed beliefs into a price that tracks the truth, or more as an attention market, in which capital flows toward the most visible contracts rather than the most informative ones. Using trade-level data from Polymarket's central-limit-order-book (CLOB) markets from January 2024 through March 2026, and a one-sided exchange-contract convention that avoids double-counting maker and taker fills, we study the top 1,000 markets by taker-side dollar volume. For each, we build an attention score from the within-sample percentile ranks of volume, transaction count, and active trader wallets, and an information-quality score on resolved Yes/No markets equal to one minus the absolute distance between the YES-token price seven days before resolution and the realised outcome. Placing markets on this attention/information plane answers the question in favour of the information-market reading: 68.2% of analysis-sample volume sits in well-calibrated markets (average 7-day error of 0.03, falling to 0.02 one day before resolution), spread across 515 of 679 contracts. A narrower, identifiable cluster of 19 high-attention/low-information contracts captures 22.1% of analysis-sample volume, but 79% of that mass is the 2024 US Presidential Election, the single closest macro-political event of the window. Polymarket is therefore primarily an information aggregator; the attention component is real but small and concentrated in a handful of headline contracts whose outcomes are hardest to forecast ex ante.</summary>
+    <category term="cs.GT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-08-04T13:01:37Z</published>
+    <arxiv:primary_category term="cs.GT"/>
+    <author>
+      <name>Davide Mancino</name>
+    </author>
+    <author>
+      <name>Hasret Ozan Sevim</name>
+    </author>
+    <author>
+      <name>Luca Pennella</name>
+    </author>
+    <author>
+      <name>Huy Hoang Le</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.15373v1</id>
+    <title>Resolution Is Not Settlement, Part II: Protocol Finality and Observed Redemption on Polymarket</title>
+    <updated>2026-09-14T10:58:51Z</updated>
+    <link href="https://arxiv.org/abs/2609.15373v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.15373v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>An Oracle result is not yet a protocol payout, a redeemable position is not yet collateral in a holder's account, and a redemption event is not a complete measure of economic entitlement. This companion paper develops an event-sourced framework for Polymarket conditions from preparation through protocol finality and observed holder realization.
+  The empirical design uses three Conditional Tokens Framework event families derived from a pinned contract application binary interface (ABI): ConditionPreparation, ConditionResolution, and PayoutRedemption. It separates the contract-wide acquisition universe from the frozen Polymarket adapter-question cohort. The exact bridge contains 108,638 linked conditions. Of these, 99,283 have an observed protocol-resolution event by the fixed snapshot at Polygon block 90,114,204 (2026-07-12T17:11:41Z).
+  Among resolved exact-linked conditions, 92,158 have an observed redemption of any amount and 91,817 have an observed positive-payout redemption; condition-specific Kaplan-Meier medians from first protocol resolution are 182 and 200 seconds respectively. The exact-linked payout taxonomy contains 53,847 canonical (0,1) vectors, 45,024 canonical (1,0) vectors, 410 fifty-fifty vectors, two other valid vectors, and 9,355 conditions with no observed resolution. Cross-contract Oracle-adapter-protocol ordering is reported conservatively: 823 conditions have an interval-qualified terminal generation, 48 have multiple candidate generations, 91,638 have no compatible terminal generation in the frozen evidence, and 16,129 are right-censored or otherwise unevaluable.
+  The formal results show that Oracle finality does not identify protocol finality, protocol finality does not identify holder realization, and redemption events alone do not identify the fraction of entitlement redeemed without an independent balance-consistent entitlement denominator.</summary>
+    <category term="q-fin.TR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-14T10:58:51Z</published>
+    <arxiv:comment>46 pages, 5 figures. Part II of two. SSRN: https://ssrn.com/abstract=7344081</arxiv:comment>
+    <arxiv:primary_category term="q-fin.TR"/>
+    <author>
+      <name>Maksym Nechepurenko</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.23517v4</id>
+    <title>Combinatorial Arbitrage in Prediction Markets</title>
+    <updated>2026-10-25T22:55:00Z</updated>
+    <link href="https://arxiv.org/abs/2610.23517v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.23517v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We develop a framework to identify and quantify arbitrage across logically related prediction-market contracts. We prove that prices outside the convex hull of admissible payoff vectors admit arbitrage and identify optimal arbitrage portfolios through integer programming. Using venue metadata and semantic analysis of resolution criteria, we recover 1.9 million logical relations and compile them into constraint systems covering more than 255,000 contracts. We replay full-depth Polymarket order books to simulate an arbitrageur executing these portfolios against resting orders. Among settled portfolios, an ideal arbitrageur that takes the full displayed depth of every opportunity and reuses its capital at resolution earns a risk-free return of 3.5% a week after spreads and fees. We find that arbitrage opportunities persist longer and attract less observed participation where relation discovery and execution are more costly.</summary>
+    <category term="q-fin.TR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.CP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-16T14:22:23Z</published>
+    <arxiv:comment>47 pages, 10 figures, 10 tables</arxiv:comment>
+    <arxiv:primary_category term="q-fin.TR"/>
+    <author>
+      <name>Hongjian Shi</name>
+    </author>
+    <author>
+      <name>Daojing Zhai</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2602.05181v1</id>
+    <title>Prediction Laundering: The Illusion of Neutrality, Transparency, and Governance in Polymarket</title>
+    <updated>2026-02-05T01:19:25Z</updated>
+    <link href="https://arxiv.org/abs/2602.05181v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.05181v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The growing reliance on prediction markets as epistemic infrastructures has positioned platforms like Polymarket as providers of objective, real-time probabilistic truth, yet the signals they produce often obscure uncertainty, strategic manipulation, and capital asymmetries, encouraging misplaced epistemic trust. This paper presents a qualitative sociotechnical audit of Polymarket (N = 27), combining digital ethnography, interpretive walkthroughs, and semi-structured interviews to examine how probabilistic authority is produced and contested. We introduce the concept of Prediction Laundering, drawing on MacFarlanes framework of knowledge transmission, to describe how subjective, high-uncertainty bets, strategic hedges, and capital-heavy whale activity are stripped of their original noise through algorithmic aggregation. We trace a four-stage laundering lifecycle: Structural Sanitization, where a centralized ontology scripts the bet-able future; Probabilistic Flattening, which collapses heterogeneous motives into a single signal; Architectural Masking, which conceals capital-driven influence behind apparent consensus; and Epistemic Hardening, which erases governance disputes to produce an objective historical fact. We show that this process induces epistemic vertigo and accountability gaps by offloading truth-resolution to off-platform communities such as Discord. Challenging narratives of frictionless collective intelligence, we demonstrate Epistemic Stratification, in which technical elites audit underlying mechanisms while the broader public consumes a sanitized, capital-weighted signal, and we conclude by advocating Friction-Positive Design that surfaces the social and financial frictions inherent in synthetic truth production.</summary>
+    <category term="cs.CY" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-02-05T01:19:25Z</published>
+    <arxiv:primary_category term="cs.CY"/>
+    <author>
+      <name>Yasaman Rohanifar</name>
+    </author>
+    <author>
+      <name>Syed Ishtiaque Ahmed</name>
+    </author>
+    <author>
+      <name>Sharifa Sultana</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2510.15612v5</id>
+    <title>SoK: Market Microstructure for Decentralized Prediction Markets (DePMs)</title>
+    <updated>2026-11-17T19:17:02Z</updated>
+    <link href="https://arxiv.org/abs/2510.15612v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.15612v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Decentralized prediction markets (DePMs) allow open participation in event-based wagering without fully relying on centralized intermediaries. We review the history of DePMs which date back to 2011 and includes hundreds of proposals. Perhaps surprising, modern DePMs like Polymarket deviate materially from earlier designs like Truthcoin and Augur v1. We use our review to present a modular workflow comprising eight stages: underlying infrastructure, market topic, share structure and pricing, market initialization, trading, market resolution, settlement, and archiving. For each module, we enumerate the design variants, analyzing trade-offs around decentralization, expressiveness, and manipulation resistance. We also identify open problems for researchers interested in this ecosystem.</summary>
+    <category term="cs.CE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.TR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-10-17T12:59:47Z</published>
+    <arxiv:primary_category term="cs.CE"/>
+    <author>
+      <name>Nahid Rahman</name>
+    </author>
+    <author>
+      <name>Joseph Al-Chami</name>
+    </author>
+    <author>
+      <name>Jeremy Clark</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.10400v2</id>
+    <title>Resolution-Aware Perpetual Futures on Binary Prediction Markets: Failure Modes and Mechanical Stress Tests Using Polymarket Data</title>
+    <updated>2026-07-29T09:54:19Z</updated>
+    <link href="https://arxiv.org/abs/2605.10400v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.10400v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study whether crypto-style perpetual-futures mechanics can be applied to a binary event claim that ultimately pays 0 or 1. A synthetic long entered at price p0 with collateral xp0/L has terminal equity -xp0(1-1/L) when the claim pays 0, if the position survives to resolution without a top-up, close, or conversion. Thus any L &gt; 1 creates an adverse-outcome account shortfall under these conditions, independent of the pre-resolution mark. We also derive a funding trilemma: basis-only funding loses relative force near a boundary, while uniform relative-basis correction requires unbounded transfers and conflicts with payer solvency or participation. We then apply a mechanical stress test to observed Polymarket paths from 21-27 April 2026. Of 61,087 enriched candidate markets, 13,298 pass the stated adequacy gates. Two structural diagnostics pass, but three of five pre-specified materiality tests fail. Dynamic margin and leverage compression pre-empt more observed paths than the static baseline, pooled drawdown falls by only 5.1 percent, and a staged halt reduces final-hour liquidations mechanically while leaving terminal shortfall incidence slightly worse. The contribution is a corrected non-portability analysis, a reusable observed-path replay design, and negative design lessons; the results do not establish equilibrium performance or deployment safety.</summary>
+    <category term="q-fin.TR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.RM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-11T11:41:44Z</published>
+    <arxiv:comment>18 pages, 1 figure, 12 tables. Major revision (series release r2.1.0): corrected the terminal account identity and boundary-funding argument; reframed the contribution around non-portability and negative mechanical stress-test results; reconciled sample denominators and terminology. No new empirical run</arxiv:comment>
+    <arxiv:primary_category term="q-fin.TR"/>
+    <author>
+      <name>Maksym Nechepurenko</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.00459v1</id>
+    <title>Information Leakage at Population Scale: An Evaluation of the Polymarket Insider-Relevant Subpopulation, 2020-2026</title>
+    <updated>2026-05-01T06:45:23Z</updated>
+    <link href="https://arxiv.org/abs/2605.00459v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.00459v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We carry the deadline-resolved Information Leakage Score (ILS-dl) framework of Nechepurenko (2026a, 2026b) from a single-case proof of concept to a population-scale evaluation across 12,708 Polymarket markets, October 2020 to April 2026. We frame the paper as a scope-discovery study: scaling reveals that the framework's effective domain is materially narrower than initial framing suggested, and the principal obstacle is not score computation but resolution semantics.
+  We report four findings. First, only 88 of 12,708 candidate markets (0.7%) yield computable ILS-dl values; only 1 of 32 markets in the ForesightFlow Insider Cases (FFIC) inventory is in scope, and 14 of 32 FFIC markets are flagged unclassifiable due to genuine resolution-criterion ambiguity. Second, only 12 of the 88 computed markets (13.6%) satisfy anchor-sensitivity, and an independent-second-pass T_event validation reaches 57.8% exact-date agreement, below the 90% ex-ante criterion. Third, raw ILS-dl medians are negative across all six (sub-bucket by period) cells, but a hazard-decay baseline correction we introduce yields a heterogeneous result: regulatory_formal post-2024 shifts to near-zero (-0.21 to -0.02), while regulatory_announcement post-2024 retains a 95% bootstrap CI entirely below zero. Fourth, the constant-hazard exponential of Nechepurenko (2026b) is rejected in favor of Weibull on the pooled post-2024 cell, but a per-subcategory check confirms the preference reflects category mixture rather than within-cell duration dependence.
+  The implication is that detection of informed flow requires methodological refinement on the resolution-typology and score-baseline axes, not only on the score-computation axis where prior work concentrated.</summary>
+    <category term="q-fin.TR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-01T06:45:23Z</published>
+    <arxiv:comment>47 pages, 14 tables, 4 appendices. Datasets and code released at https://github.com/ForesightFlow under CC-BY-4.0 / MIT</arxiv:comment>
+    <arxiv:primary_category term="q-fin.TR"/>
+    <author>
+      <name>Maksym Nechepurenko</name>
+    </author>
+  </entry>
+</feed>

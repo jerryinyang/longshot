@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/EP3FnxrYoPmU4Nb8iEAZgqc5BsA</id>
+  <title>arXiv Query: search_query=&amp;id_list=0803.1364&amp;start=0&amp;max_results=10</title>
+  <updated>2026-12-03T12:01:47Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=10&amp;id_list=0803.1364" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/0803.1364v2</id>
+    <title>Diversification and limited information in the Kelly game</title>
+    <updated>2008-07-07T10:04:36Z</updated>
+    <link href="https://arxiv.org/abs/0803.1364v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0803.1364v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  Financial markets, with their vast range of different investment opportunities, can be seen as a system of many different simultaneous games with diverse and often unknown levels of risk and reward. We introduce generalizations to the classic Kelly investment game [Kelly (1956)] that incorporates these features, and use them to investigate the influence of diversification and limited information on Kelly-optimal portfolios. In particular we present approximate formulas for optimizing diversified portfolios and exact results for optimal investment in unknown games where the only available information is past outcomes.</summary>
+    <category term="q-fin.PM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.data-an" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.soc-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.AP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2008-03-10T08:57:31Z</published>
+    <arxiv:comment>11 pages, 4 figures</arxiv:comment>
+    <arxiv:primary_category term="q-fin.PM"/>
+    <arxiv:journal_ref>Physica A 387, 6151-6158 (2008)</arxiv:journal_ref>
+    <author>
+      <name>Matus Medo</name>
+    </author>
+    <author>
+      <name>Yury M. Pis'mak</name>
+    </author>
+    <author>
+      <name>Yi-Cheng Zhang</name>
+    </author>
+    <arxiv:doi>10.1016/j.physa.2008.07.007</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.physa.2008.07.007" title="doi"/>
+  </entry>
+</feed>

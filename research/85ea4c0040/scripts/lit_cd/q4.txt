@@ -1,0 +1,15 @@
+Optimal betting strategies for simultaneous games
+optimizing allocations of a bettor's wealth when wagering on horse races
+Portfolio choice and the Bayesian Kelly criterion
+Identifying and cultivating superforecasters
+Two reasons to make aggregated probability forecasts more extreme
+Pinnacle closing odds bettors profitability
+Asset pricing and sports betting Moskowitz
+favorite-longshot bias betting exchange Betfair
+prediction market language model forecasting Polymarket
+Trading strategies and market microstructure evidence from a prediction market
+implied volatility FDA advisory committee biotech
+Ilmanen expected returns variance risk premium selling volatility
+Why does the stock market underreact or overreact excess belief movement prediction markets
+interest rate time value long-dated prediction market contracts bias
+Grossman Zhou optimal investment strategies controlling drawdowns

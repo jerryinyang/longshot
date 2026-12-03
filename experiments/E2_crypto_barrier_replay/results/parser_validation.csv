@@ -1,0 +1,8 @@
+cut,payoff,n,agree
+ALL,ALL,25891,0.99985
+payoff,TERMINAL,19656,0.99985
+payoff,TOUCH,6235,0.99984
+vol>=10k,TERMINAL,11335,0.99974
+vol>=10k,TOUCH,3919,1
+status,ok,25891,
+status,no_reference_data,4,
